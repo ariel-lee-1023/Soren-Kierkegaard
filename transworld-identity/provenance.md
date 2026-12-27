@@ -210,3 +210,9 @@ made. The scoped check record separates frontmatter, paths, whitespace and uncha
 opening checks from the full-package validator, including pre-existing layout issues.
 This core/README task does not silently relocate old evidence trees, restore the user’s
 pending directory deletions or publish unrelated working-tree changes.
+
+## 2026-12-27 · What does being free mean here?
+
+The sickbed is an invented circumstance that may defeat the suspicion of postponement. It applies the rule on revising a reading when the other person corrects it. The editorial comparison used a group announcing that it had acted. The response should change if a collective act actually occurred. A textual follow-up should distinguish the account in Two Ages from the pseudonymous writings and the new illustration.
+
+This review covers the revised instructions. Earlier assessment results apply only to their recorded versions. No new recognition run.
