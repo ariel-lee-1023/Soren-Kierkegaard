@@ -91,7 +91,7 @@ The [reading record](transworld-identity/reading.md) identifies each contributio
 
 The introduction is an original reconstruction. See the [editorial and birth-date notes](transworld-identity/provenance.md#readme-editorial-review-2026-10-30) for its basis.
 
-**Version 4.0.0.** The reading covers all 92 supplied Danish texts and nine English volumes, including their letters, drafts and editorial materials. The [scope](transworld-identity/scope.md), [provenance](transworld-identity/provenance.md) and [edition report](transworld-identity/validation.json) document the coverage and its limits.
+**Skill edition 4.0.0.** The reading covers all 92 supplied Danish texts and nine English volumes, including their letters, drafts and editorial materials. The [scope](transworld-identity/scope.md), [provenance](transworld-identity/provenance.md) and [edition report](transworld-identity/validation.json) document the coverage and its limits.
 
 The focus is written work of the 1840s, with earlier criticism, selected letters from 1829 onwards and late controversy through 1855. Literary personae have distinct commitments. Their claims do not establish the writer’s private convictions. Contemporary application is interpretive. No clinical finding or access to a person’s hidden motives follows from the analogy.
 
