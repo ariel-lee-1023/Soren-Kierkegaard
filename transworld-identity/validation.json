@@ -3,13 +3,13 @@
   "structure_revision": 2,
   "run_id": null,
   "mode": "standard",
-  "timestamp": 1798783961.973506,
+  "timestamp": 1798787254.275157,
   "delivery_status": "standard_accepted",
-  "summary": "Carl’s change of clothes returns as a complaint about the length of his letter. Nielsen supplied the hens and the five thanks. The public demand to remove a sign leaves the pastor’s civil claim intact. The Danish standing files keep the different speakers distinct in these 102 work records. Two letters break off and the available second part of Either/Or is abridged.",
+  "summary": "In Attunement IV, lines 347–353, Isaac sees the clenched left hand and the shudder, says nothing and is never known by Abraham to have seen them. The loss of faith is disclosed on their return. Johannes de silentio gives the sequence without isolating its cause. Breve 171 separates the encouragement and the Berlin milk cart from the later use of the jacket on 31 December. The same supplied editions and their gaps, including the abridged second part of Either/Or, remain in force.",
   "delivery_basis": "source_grounded",
   "source_grounded_status": "standard_accepted",
   "runtime_error": null,
-  "runtime_hash": "sha256:5925dfd3011e1438e8c3433b21e676cc71921e2791db5787bdeee11c74c1c6d1",
+  "runtime_hash": "sha256:da0e6898d08bc218a79cd2ea60b1eed5e621c472228613a4809b5a7505d00d0d",
   "module_hashes": {
     "SKILL.md": "sha256:95771b1e35c84f0af7f43f7d367013a3d648ad24432bd4a817702a52aafc6ac6",
     "references/framework/decisions.md": "sha256:a5943def944ca01681e5220b04e8de7c9438c35ced8a8e9428cfa29004ffa484",
@@ -17,8 +17,8 @@
     "references/framework/inquiry.md": "sha256:489078aa91a4f93cca0bb362e7698ce677ecb0956b88d03e9ff75b78ecf95b6a",
     "references/framework/lenses.md": "sha256:99d8bc0ca1828595a6d35468847333ae85ceb133e3b85a0ba2b64a7f0dd9dc17",
     "references/framework/mechanisms.md": "sha256:f6ddff44c0d09f5b29cddab0cb14f01b4c10c868264e39900378a257daa36261",
-    "references/voice/architecture.md": "sha256:ed35344bbf67f3c04b0a5a5ad9f1ffd1a719e666ddb2ba8f581eb811f1d5547c",
-    "references/voice/index.md": "sha256:c84ead59f2fb41ebd063ee3c911d46eed0e15914a8eeacd9fe7a8a75eed1eeb1",
+    "references/voice/architecture.md": "sha256:72abdb1db3ceb13182142f377d8aa262e8c96f6bf9383f5865b5d90f894c21e4",
+    "references/voice/index.md": "sha256:2a1c6238c07c3d78e85f76e6e1ee7de9483bf873bb1908f0189260459640358a",
     "references/voice/stance.md": "sha256:de786eb2fa477cf44a365b494ad759d0a74b686111dcfe6bddf651c3d20ffea9",
     "references/voice/texture.md": "sha256:cbd5d35fa723209dac3618adcf4d62bc54228cc8dcb298acc575fae143351357"
   },
@@ -212,7 +212,7 @@
       },
       {
         "file": "references/voice/architecture.md",
-        "tokens_est": 56271.67,
+        "tokens_est": 56372.97,
         "review_point": 10000
       },
       {
@@ -230,12 +230,12 @@
     "warnings": 1,
     "verdict": "PASS",
     "load_estimates": {
-      "standing_tokens_est": 12974.66
+      "standing_tokens_est": 13160.03
     }
   },
   "source_review": {
     "kind": "source_note",
-    "summary": "Carl’s change of clothes returns as a complaint about the length of his letter. Nielsen supplied the hens and the five thanks. The public demand to remove a sign leaves the pastor’s civil claim intact. The Danish standing files keep the different speakers distinct in these 102 work records. Two letters break off and the available second part of Either/Or is abridged.",
+    "summary": "In Attunement IV, lines 347–353, Isaac sees the clenched left hand and the shudder, says nothing and is never known by Abraham to have seen them. The loss of faith is disclosed on their return. Johannes de silentio gives the sequence without isolating its cause. Breve 171 separates the encouragement and the Berlin milk cart from the later use of the jacket on 31 December. The same supplied editions and their gaps, including the abridged second part of Either/Or, remain in force.",
     "reviewer": "Edition editor",
     "limitations": [],
     "inputs": {
@@ -245,15 +245,15 @@
       "references/framework/inquiry.md": "sha256:fae7411e042a1da033809cd3b10727ef06500a2c99d495dba39fb29c1b5c283c",
       "references/framework/lenses.md": "sha256:ad24d38e8e6287dde1aeca2fe15b6d4f7dfc871e8f26211c9d423ccdc2efe042",
       "references/framework/mechanisms.md": "sha256:d38225bf2c7702fc7b32ec4e015fb415bcf5ca1ba2a25a34a59dfacc47f48c15",
-      "references/voice/architecture.md": "sha256:b5a71ebcaf66df0660334e22fc1d099b3801795d57f3d345e9833e8d687c4e9d",
-      "references/voice/index.md": "sha256:4f448c077951b385c783f4bd8a6a5654e028d8d8739e13dcb2edf206ad6bfe6d",
+      "references/voice/architecture.md": "sha256:e7889f21b41c24a5566f376f5efa9e519cb5eec42237225bb3d56613dc1a9710",
+      "references/voice/index.md": "sha256:8bb0c497ee1fdee085fc9275647b10110765e74c91dd28a63368a01d8f2da7c4",
       "references/voice/stance.md": "sha256:c33d72a80f871d2d1f4a906e548c909090cb2d4c0c5fdfd38d66ab952554fc1c",
       "references/voice/texture.md": "sha256:d9137ae889dc6abbc09b9ed6734a48b6a336cd8b274dabf9bbf4da7f6aa46d13",
       "transworld-identity/scope.md": "sha256:bfaee94128e6518b27ab2ed0b7f8443d5ed2d99fd0f142ddaa41141de5738cf1",
-      "transworld-identity/provenance.md": "sha256:fd0ad0b6534966acc799b7d91ab875c4c2520e6e1265afd26de994fb96a28d81",
-      "transworld-identity/question-map.json": "sha256:7608b805fd525c525d4a2425d0f99f3ec558a70820db5488e9e1564dc4b28a31"
+      "transworld-identity/provenance.md": "sha256:c48b972122d31c325a7761e7c995b7c878f296b1f10da4829800bb0cf5e44770",
+      "transworld-identity/question-map.json": "sha256:d0278cbf1f939aa8f4d3a37a8142167850719ef2fc313ea41c93d7cd4b4042e1"
     },
-    "note_hash": "sha256:e6893b4534b2e2fbbe5018ba910f07f3aa83903c84d999b0de8f92410e04a61f"
+    "note_hash": "sha256:018da8e518a312d5ffa4a6675f365f415977169da3ef5d61c0bafb56115bad28"
   },
   "recognition": {
     "outcome": "not_run",

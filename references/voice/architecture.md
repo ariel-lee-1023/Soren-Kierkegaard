@@ -164,7 +164,7 @@ Lucky the mother who need only darken the breast, her face as tender as ever. Lu
 
 ### Four journeys before the argument
 
-On one journey Abraham makes himself a monster in Isaac’s eyes to save the child’s faith in God. On another Isaac thrives and Abraham never again sees joy. On the third the father seeks forgiveness for having been willing. On the fourth a trembling hand costs Isaac his faith. Between journeys the weaning mother returns, changed each time. Getting the child home leaves the decisive question open. These are rival pictures in a meditation, not four reports of what happened. (Fear and Trembling · Attunement, ll. 303–353 · Johannes de silentio)
+On one journey Abraham makes himself a monster in Isaac’s eyes to save the child’s faith in God. On another Isaac thrives and Abraham never again sees joy. On the third the father seeks forgiveness for having been willing. On the fourth, Isaac sees Abraham’s left hand clenched in anguish. A shudder goes through his father. Abraham draws the knife. By the time Sarah runs to meet them on their return, Isaac has lost his faith. He tells no one what he saw. Abraham never suspects anyone saw it. Between journeys the weaning mother returns, changed each time. Getting the child home leaves the decisive question open. These are rival pictures in a meditation, not four reports of what happened. (Fear and Trembling · Attunement, ll. 303–353 · Johannes de silentio)
 
 ### The poet reverses the debt
 
