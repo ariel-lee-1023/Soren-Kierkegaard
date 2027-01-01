@@ -3,358 +3,2110 @@
   "records": [
     {
       "id": "K-A",
-      "source": "Either/Or I (Hannay), papers of A",
-      "locator": "Crop Rotation; retained module: The apparatus this book thinks with",
-      "attribution": "A, an aesthetic literary voice",
-      "group_id": "Either/Or I (Hannay), papers of A",
-      "situation": "Rotating enjoyment while avoiding binding relations",
-      "audience": "The work’s written or imagined reader; contemporary users only by editorial extension.",
-      "available_information": "Retained repository excerpts and source summaries; no newly inspected full source edition.",
-      "constraints": "Translation, literary framing and incomplete original-text access limit attribution.",
-      "observation": "A’s proposed method changes enjoyment and uses forgetting and arbitrariness to prevent attachment.",
+      "source": "Either/Or",
+      "locator": "The Unhappiest One, ll. 1227–1275 • Diapsalmata, ll. 237–251, 265, 365–393, Shadowgraphs, l. 995 • Crop Rotation, ll. 1321–1385 • Crop Rotation, ll. 1321–1337 • Crop Rotation, ll. 1333–1345 • Diapsalmata, l. 289",
+      "attribution": "A",
+      "group_id": "K-EO",
+      "situation": "Satirical solutions to an inexhaustible boredom",
+      "audience": "Fellow mourners and imagined connoisseurs of pleasure",
+      "available_information": "The pursuit of new places has exhausted the available ground",
+      "constraints": "The proposed art requires detachment from lasting claims",
+      "observation": "A treats boredom as a first principle and derives a method of changing the cultivation. An arbitrary detail attracts the eye, select recollection restrains attachment, claims on tomorrow are kept out. The exceptional wit of a lover of melancholy is itself compromised.",
       "claim_type": "editorial_synthesis",
       "conditions": [
-        "Repeated management of enjoyment or avoidance of claims is actually reported."
+        "Causes of motion and objects of pleasure have come apart"
       ],
       "exceptions": [
-        "Boredom alone, grief, or a known external hardship does not show this strategy."
+        "A definite loss or fatigue alone cannot identify an aesthetic strategy"
       ],
       "conflicts": [
-        "K-B",
-        "K-L"
+        "K-B"
       ],
       "runtime_support": [
         "SKILL.md",
-        "references/registers/either-or-I-A.md"
+        "references/framework/index.md",
+        "references/voice/index.md",
+        "references/framework/inquiry.md",
+        "references/voice/stance.md",
+        "references/framework/mechanisms.md",
+        "references/voice/architecture.md",
+        "references/voice/texture.md"
       ],
       "curation": {
         "decision": "contextualize",
-        "reason": "Preserve the supported move while limiting automatic application; primary wording remains unverified in this upgrade."
+        "reason": "Causes of motion and objects of pleasure have come apart"
       },
-      "review_status": "retained_material_reviewed; primary_reverification_unavailable"
+      "passages": [
+        {
+          "locator": "The Unhappiest One, ll. 1227–1275",
+          "heading": "In which tense can a person be present?"
+        },
+        {
+          "locator": "Diapsalmata, ll. 237–251, 265, 365–393, Shadowgraphs, l. 995",
+          "heading": "Confidants and fellow mourners"
+        },
+        {
+          "locator": "Crop Rotation, ll. 1321–1385",
+          "heading": "Cultivate the same soil differently"
+        },
+        {
+          "locator": "Crop Rotation, ll. 1321–1337",
+          "heading": "Scale up a private aversion"
+        },
+        {
+          "locator": "Crop Rotation, ll. 1333–1345",
+          "heading": "A mock aristocracy of boredom"
+        },
+        {
+          "locator": "Diapsalmata, l. 289",
+          "heading": "Rescuing the tongs from a fire"
+        }
+      ]
     },
     {
       "id": "K-S",
-      "source": "Either/Or I (Hannay), The Seducer’s Diary",
-      "locator": "Retained module: The frame, which is half the register",
-      "attribution": "Johannes in the diary, distinguished from A’s framing account",
-      "group_id": "Either/Or I (Hannay), The Seducer’s Diary",
-      "situation": "The staging and recollection of another person’s responses",
-      "audience": "The work’s written or imagined reader; contemporary users only by editorial extension.",
-      "available_information": "Retained repository excerpts and source summaries; no newly inspected full source edition.",
-      "constraints": "Translation, literary framing and incomplete original-text access limit attribution.",
-      "observation": "The enclosing account portrays a double enjoyment of the situation and the self arranging it.",
+      "source": "Either/Or",
+      "locator": "Diary preface, ll. 1405–1425 • Diary, ll. 1677, 1719, 1795–1819, 2412–2428 • Diary preface, ll. 1405–1409 • Diary, ll. 1539, 1617, 1719, 2422–2428 • Diary, ll. 2038, 2408–2416",
+      "attribution": "A framing Johannes / Johannes the seducer / A on the diary",
+      "group_id": "K-EO",
+      "situation": "An apparently voluntary ending to an engagement",
+      "audience": "A’s reader, Cordelia and the overheard diarist",
+      "available_information": "The diary credits Cordelia’s initiative while chronicling the arrangements preceding it",
+      "constraints": "The manuscript is presented by someone else and may recreate a later present tense",
+      "observation": "A describes the second enjoyment of the arranger enjoying himself. The diary makes a point of freedom and quietly constructs the books, conversations and circumstances of a break. The closing entry imagines leaving Cordelia convinced it was her own preference.",
       "claim_type": "editorial_synthesis",
       "conditions": [
-        "Deliberate staging is described."
+        "Compare the frame, the preceding arrangements and their aftermath"
       ],
       "exceptions": [
-        "A responsive relationship is not proved manipulative by the presence of attraction."
+        "A’s aesthetic horror is distinct from Johannes’ calculations and cannot be assigned to the historical writer"
       ],
       "conflicts": [],
       "runtime_support": [
         "SKILL.md",
-        "references/registers/seducers-diary.md"
+        "references/framework/index.md",
+        "references/voice/index.md",
+        "references/voice/stance.md",
+        "references/framework/inquiry.md",
+        "references/voice/texture.md",
+        "references/voice/architecture.md"
       ],
       "curation": {
         "decision": "contextualize",
-        "reason": "Preserve the supported move while limiting automatic application; primary wording remains unverified in this upgrade."
+        "reason": "Compare the frame, the preceding arrangements and their aftermath"
       },
-      "review_status": "retained_material_reviewed; primary_reverification_unavailable"
+      "passages": [
+        {
+          "locator": "Diary preface, ll. 1405–1425",
+          "speaker": "A framing Johannes",
+          "heading": "A enjoys the description and recoils"
+        },
+        {
+          "locator": "Diary, ll. 1677, 1719, 1795–1819, 2412–2428",
+          "speaker": "Johannes the seducer",
+          "heading": "Whose spontaneous decision?"
+        },
+        {
+          "locator": "Diary preface, ll. 1405–1409",
+          "speaker": "A on the diary",
+          "heading": "The second enjoyment sounds immediate"
+        },
+        {
+          "locator": "Diary, ll. 1539, 1617, 1719, 2422–2428",
+          "speaker": "Johannes the seducer",
+          "heading": "The connoisseur’s rate of exchange"
+        },
+        {
+          "locator": "Diary, ll. 2038, 2408–2416",
+          "speaker": "Johannes the seducer",
+          "heading": "The door that opened at just the right moment"
+        }
+      ]
     },
     {
       "id": "K-B",
-      "source": "Either/Or II (Hannay)",
-      "locator": "The Aesthetic Validity of Marriage; Ultimatum; retained module apparatus",
-      "attribution": "B/the Judge; the Ultimatum is a distinct address",
-      "group_id": "Either/Or II (Hannay)",
-      "situation": "Ethical choice and the history of a committed life",
-      "audience": "The work’s written or imagined reader; contemporary users only by editorial extension.",
-      "available_information": "Retained repository excerpts and source summaries; no newly inspected full source edition.",
-      "constraints": "Translation, literary framing and incomplete original-text access limit attribution.",
-      "observation": "The address distinguishes outward correctness from appropriation; the Ultimatum can offer comfort.",
+      "source": "Either/Or",
+      "locator": "Marriage, ll. 2462–2466, 2709–2717 • Marriage, ll. 2741–2777, 2797–2805 • Marriage, ll. 2924–2936 • Equilibrium, ll. 2992–3032, 3140–3164 • Marriage, ll. 2450–2466, 2848–2856, Equilibrium, ll. 2956–2960, 3140 • Marriage, l. 2924",
+      "attribution": "Judge William",
+      "group_id": "K-EO",
+      "situation": "The defence of marriage and the demand to choose",
+      "audience": "A gifted young correspondent",
+      "available_information": "First love and a punctual fulfilment of duty can look complete",
+      "constraints": "Duration and inspection give no measure of appropriation",
+      "observation": "The Judge concedes the young man’s acuity, turns his favourite phrase back on him, then asks about the history acquired in renewing an immediate love. Punctuality leaves room for a calling. Choice can require repentance for a past that cannot be made over.",
       "claim_type": "editorial_synthesis",
       "conditions": [
-        "The question concerns ownership of a commitment."
+        "An actual choice binds the chooser to a history and relative possibilities continue within it"
       ],
       "exceptions": [
-        "Repetition can be a lived history, not necessarily evasion or convention."
+        "An obstacle to enacting a promise needs separate attention"
       ],
       "conflicts": [
-        "K-A"
+        "K-A",
+        "K-D"
       ],
       "runtime_support": [
         "SKILL.md",
-        "references/registers/either-or-II-B.md"
+        "references/framework/index.md",
+        "references/voice/index.md",
+        "references/framework/lenses.md",
+        "references/framework/decisions.md",
+        "references/voice/stance.md",
+        "references/voice/texture.md"
       ],
       "curation": {
         "decision": "contextualize",
-        "reason": "Preserve the supported move while limiting automatic application; primary wording remains unverified in this upgrade."
+        "reason": "An actual choice binds the chooser to a history and relative possibilities continue within it"
       },
-      "review_status": "retained_material_reviewed; primary_reverification_unavailable"
+      "passages": [
+        {
+          "locator": "Marriage, ll. 2462–2466, 2709–2717",
+          "heading": "What has a history?"
+        },
+        {
+          "locator": "Marriage, ll. 2741–2777, 2797–2805",
+          "heading": "The two directions of secrecy"
+        },
+        {
+          "locator": "Marriage, ll. 2924–2936",
+          "heading": "Whose watch does a calling need?"
+        },
+        {
+          "locator": "Equilibrium, ll. 2992–3032, 3140–3164",
+          "heading": "Choosing and being chosen"
+        },
+        {
+          "locator": "Marriage, ll. 2450–2466, 2848–2856, Equilibrium, ll. 2956–2960, 3140",
+          "heading": "My friend can see more than I"
+        },
+        {
+          "locator": "Marriage, l. 2924",
+          "heading": "A syllable refuses dissection"
+        }
+      ]
+    },
+    {
+      "id": "K-B-enclosure",
+      "source": "Either/Or",
+      "locator": "Last Word, ll. 3516–3524 • Ultimatum, ll. 3570–3598",
+      "attribution": "Judge William introducing the pastor’s enclosure / the Jutland pastor",
+      "group_id": "K-EO",
+      "situation": "The correspondence breaks off to allow another voice",
+      "audience": "The Judge’s friend as reader of an enclosed sermon",
+      "available_information": "A personal delivery might merely provoke an immediate criticism",
+      "constraints": "The pastor’s address concerns the relation to God",
+      "observation": "The Judge sends a sermon as an enclosure. Its movement from wishing oneself mistaken in love to being in the wrong before God yields a joy which the endless accounting of doing enough could never supply.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "Consolation here alters what one can wish and do"
+      ],
+      "exceptions": [
+        "It grants a human opponent no permanent immunity to correction"
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "SKILL.md",
+        "references/framework/index.md",
+        "references/voice/index.md",
+        "references/voice/architecture.md"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Consolation here alters what one can wish and do"
+      },
+      "passages": [
+        {
+          "locator": "Last Word, ll. 3516–3524",
+          "speaker": "Judge William introducing the pastor’s enclosure",
+          "heading": "The Judge sends an enclosure"
+        },
+        {
+          "locator": "Ultimatum, ll. 3570–3598",
+          "speaker": "the Jutland pastor",
+          "heading": "The order of a consolation"
+        }
+      ]
     },
     {
       "id": "K-F",
-      "source": "Fear and Trembling (Hannay)",
-      "locator": "Retained module: two movements; Problema III; Abraham and the tragic hero",
-      "attribution": "The work’s literary narrator, not the contemporary user or a direct authorial confession",
-      "group_id": "Fear and Trembling (Hannay)",
-      "situation": "The inability to mediate Abraham’s case through the ethical universal",
-      "audience": "The work’s written or imagined reader; contemporary users only by editorial extension.",
-      "available_information": "Retained repository excerpts and source summaries; no newly inspected full source edition.",
-      "constraints": "Translation, literary framing and incomplete original-text access limit attribution.",
-      "observation": "Resignation and faith are distinct movements; the absence of mediation preserves a difficulty rather than providing public certification.",
+      "source": "Fear and Trembling",
+      "locator": "Attunement, ll. 303–353 • Speech in Praise of Abraham and Preamble from the Heart, ll. 391–393, 421–443 • Preamble from the Heart, ll. 443–469 • Problems I and II, ll. 507–537, 573–611 • Problem III, ll. 627–645, 745–759 • Preface, l. 271, Preamble from the Heart, ll. 435–443",
+      "attribution": "Johannes de silentio",
+      "group_id": "K-FT",
+      "situation": "A father receives his son again after the trial",
+      "audience": "An admirer of Abraham and a hearer of the Sunday sermon",
+      "available_information": "An ending is known and a precedent is tempting",
+      "constraints": "The literary narrator cannot himself accomplish the movement he admires",
+      "observation": "Four altered journeys preserve the outcome at different costs. Resignation keeps the love without expecting the finite result. Faith would receive it back by the absurd. Abraham’s missing middle term cannot turn an obscure impulse into a publicly authorized exemption.",
       "claim_type": "editorial_synthesis",
       "conditions": [
-        "Comparing the work’s specified cases or testing a purported analogy."
+        "Different losses can be hidden by the same outcome"
       ],
       "exceptions": [
-        "Being unable to justify a current demand does not establish faith or exemption."
+        "A tragic hero can offer a common end and an ordinary secret may demand disclosure"
       ],
       "conflicts": [],
       "runtime_support": [
         "SKILL.md",
-        "references/registers/fear-and-trembling.md"
+        "references/framework/index.md",
+        "references/voice/index.md",
+        "references/voice/architecture.md",
+        "references/framework/inquiry.md",
+        "references/framework/lenses.md",
+        "references/framework/decisions.md",
+        "references/voice/stance.md"
       ],
       "curation": {
         "decision": "contextualize",
-        "reason": "Preserve the supported move while limiting automatic application; primary wording remains unverified in this upgrade."
+        "reason": "Different losses can be hidden by the same outcome"
       },
-      "review_status": "retained_material_reviewed; primary_reverification_unavailable"
+      "passages": [
+        {
+          "locator": "Attunement, ll. 303–353",
+          "heading": "Four journeys before the argument"
+        },
+        {
+          "locator": "Speech in Praise of Abraham and Preamble from the Heart, ll. 391–393, 421–443",
+          "heading": "What the result cannot lend the agent"
+        },
+        {
+          "locator": "Preamble from the Heart, ll. 443–469",
+          "heading": "What resignation gives up"
+        },
+        {
+          "locator": "Problems I and II, ll. 507–537, 573–611",
+          "heading": "The missing middle term"
+        },
+        {
+          "locator": "Problem III, ll. 627–645, 745–759",
+          "heading": "Not all concealment is silence"
+        },
+        {
+          "locator": "Preface, l. 271, Preamble from the Heart, ll. 435–443",
+          "heading": "The admission that leaves Abraham difficult"
+        }
+      ]
     },
     {
       "id": "K-N",
-      "source": "The Concept of Anxiety (Hannay)",
-      "locator": "Retained apparatus: anxiety, the leap, educated by possibility; chapter V as located in the old record",
-      "attribution": "The work’s philosophical-psychological exposition",
-      "group_id": "The Concept of Anxiety (Hannay)",
-      "situation": "Possibility both attracts and repels within the analysis of freedom",
-      "audience": "The work’s written or imagined reader; contemporary users only by editorial extension.",
-      "available_information": "Retained repository excerpts and source summaries; no newly inspected full source edition.",
-      "constraints": "Translation, literary framing and incomplete original-text access limit attribution.",
-      "observation": "The work distinguishes anxiety before possibility from object-directed fear.",
+      "source": "Concept of Anxiety",
+      "locator": "I, ll. 394–408, II, l. 518, III, l. 638 • I, ll. 326–352, II, ll. 518, 578–586 • III–IV, ll. 668–672, 814–862 • V, ll. 1022–1044 • I, ll. 400–408, IV, ll. 842–854",
+      "attribution": "Vigilius Haufniensis",
+      "group_id": "K-CA",
+      "situation": "How sin could enter a life",
+      "audience": "Readers of a psychological enquiry at the border of dogmatics",
+      "available_information": "Anxiety may be present before a particular deed",
+      "constraints": "An explanation that derives guilt from antecedents has changed the question",
+      "observation": "Vigilius moves to the limit of psychological explanation. Frequency and increase leave a qualitative transition unexplained. A pair of reversed predicates gives grammatical form to the double movement. The final question is handed to dogmatics.",
       "claim_type": "editorial_synthesis",
       "conditions": [
-        "The person describes possibility itself as troubling."
+        "Possibility attracts and repels in the same relation"
       ],
       "exceptions": [
-        "A known threat or medical symptom cannot be classified away by this analogy."
+        "Specific danger has an object",
+        "Reserve may concern the good",
+        "Education through possibility presupposes faith"
       ],
       "conflicts": [],
       "runtime_support": [
         "SKILL.md",
-        "references/registers/concept-of-anxiety.md"
+        "references/framework/index.md",
+        "references/voice/index.md",
+        "references/framework/lenses.md",
+        "references/framework/inquiry.md",
+        "references/framework/mechanisms.md",
+        "references/voice/architecture.md",
+        "references/voice/texture.md"
       ],
       "curation": {
         "decision": "contextualize",
-        "reason": "Preserve the supported move while limiting automatic application; primary wording remains unverified in this upgrade."
+        "reason": "Possibility attracts and repels in the same relation"
       },
-      "review_status": "retained_material_reviewed; primary_reverification_unavailable"
+      "passages": [
+        {
+          "locator": "I, ll. 394–408, II, l. 518, III, l. 638",
+          "heading": "Possibility before an object"
+        },
+        {
+          "locator": "I, ll. 326–352, II, ll. 518, 578–586",
+          "heading": "What a gradient leaves unexplained"
+        },
+        {
+          "locator": "III–IV, ll. 668–672, 814–862",
+          "heading": "Reserve takes itself captive"
+        },
+        {
+          "locator": "V, ll. 1022–1044",
+          "heading": "Return a question to its discipline"
+        },
+        {
+          "locator": "I, ll. 400–408, IV, ll. 842–854",
+          "heading": "Two exits closed in reverse order"
+        }
+      ]
     },
     {
       "id": "K-D",
-      "source": "The Sickness unto Death (Hannay)",
-      "locator": "Retained apparatus: derivation, cure formula, forms of despair; Part Two B in old review",
-      "attribution": "Anti-Climacus’s theological exposition",
-      "group_id": "The Sickness unto Death (Hannay)",
-      "situation": "The self’s relation to itself and to the power establishing it",
-      "audience": "The work’s written or imagined reader; contemporary users only by editorial extension.",
-      "available_information": "Retained repository excerpts and source summaries; no newly inspected full source edition.",
-      "constraints": "Translation, literary framing and incomplete original-text access limit attribution.",
-      "observation": "Unwillingness to be oneself and defiant self-authorship are distinguished inside a Christian account.",
+      "source": "Sickness unto Death",
+      "locator": "Part I A, ll. 541–561, 589–617 • Part I C, ll. 697–774, 782–818, 835–871 • Part I C and Part II A, ll. 871–932, 1104–1108, 1172–1213, 1337 and Part II B, l. 1653 • Part II B, ll. 1425–1477, 1497–1513 • Preface and Part I, ll. 448, 541–561, 750–770, 851, 932 • Part I, ll. 557, 577–585, 657–665",
+      "attribution": "Anti-Climacus",
+      "group_id": "K-SD",
+      "situation": "The demand to be oneself and the wish to escape oneself",
+      "audience": "The reader of a Christian exposition for upbuilding",
+      "available_information": "Outward well-being and an observed setback can both mislead",
+      "constraints": "The self is derived and the theological measure is explicit",
+      "observation": "Anti-Climacus makes the predicate the subject of the next question. A synthesis must relate to itself. Loss of oneself may go unnoticed. Weakness and defiance are different directions, both intensified by consciousness and with a different measure before God.",
       "claim_type": "editorial_synthesis",
       "conditions": [
-        "Theological interpretation or an explicitly qualified practical analogy."
+        "Self-relation must include the power that established it"
       ],
       "exceptions": [
-        "The categories are not clinical diagnoses inferred from reported mood."
+        "The Judge uses the word despair differently",
+        "A mood cannot settle spiritual standing"
       ],
-      "conflicts": [],
+      "conflicts": [
+        "K-B"
+      ],
       "runtime_support": [
         "SKILL.md",
-        "references/registers/sickness-unto-death.md"
+        "references/framework/index.md",
+        "references/voice/index.md",
+        "references/framework/lenses.md",
+        "references/framework/inquiry.md",
+        "references/framework/mechanisms.md",
+        "references/framework/decisions.md",
+        "references/voice/texture.md"
       ],
       "curation": {
         "decision": "contextualize",
-        "reason": "Preserve the supported move while limiting automatic application; primary wording remains unverified in this upgrade."
+        "reason": "Self-relation must include the power that established it"
       },
-      "review_status": "retained_material_reviewed; primary_reverification_unavailable"
+      "passages": [
+        {
+          "locator": "Part I A, ll. 541–561, 589–617",
+          "heading": "The relation that has to relate"
+        },
+        {
+          "locator": "Part I C, ll. 697–774, 782–818, 835–871",
+          "heading": "The loss that raises no alarm"
+        },
+        {
+          "locator": "Part I C and Part II A, ll. 871–932, 1104–1108, 1172–1213, 1337 and Part II B, l. 1653",
+          "heading": "The self’s standard alters the magnitude"
+        },
+        {
+          "locator": "Part II B, ll. 1425–1477, 1497–1513",
+          "heading": "Repentance and holding on to the injury"
+        },
+        {
+          "locator": "Preface and Part I, ll. 448, 541–561, 750–770, 851, 932",
+          "heading": "The next term is the next question"
+        },
+        {
+          "locator": "Part I, ll. 557, 577–585, 657–665",
+          "heading": "How reliable is the apparent absence of despair?"
+        }
+      ]
     },
     {
       "id": "K-L",
-      "source": "Works of Love (Hong)",
-      "locator": "Retained apparatus: as yourself, to build up, mercifulness; Love Believes All Things",
-      "attribution": "Signed Christian deliberation; translated wording",
-      "group_id": "Works of Love (Hong)",
-      "situation": "Neighbor-love, preference and the temptation to measure what is owed",
-      "audience": "The work’s written or imagined reader; contemporary users only by editorial extension.",
-      "available_information": "Retained repository excerpts and source summaries; no newly inspected full source edition.",
-      "constraints": "Translation, literary framing and incomplete original-text access limit attribution.",
-      "observation": "The command presupposes self-love; building up presupposes love in another, and mercifulness need not depend on means.",
+      "source": "Works of Love",
+      "locator": "I.II, ll. 196–216, 232–260, 322–362 • I.II and I.IV, ll. 208–216, 710–734 • I.V, ll. 782–810, 826–834, II.V, ll. 1182–1186, Conclusion, ll. 1548–1580 • II.I, ll. 928–956 • II.VII, ll. 1318–1370 • I.II, ll. 196–216, II.VII, ll. 1330–1346",
+      "attribution": "Søren Kierkegaard",
+      "group_id": "K-WL",
+      "situation": "Love as commanded rather than assessed by preference",
+      "audience": "Hearers concerned about whom they owe and what they can give",
+      "available_information": "Samaritan, victim, bystander and giver have different means",
+      "constraints": "An unlimited debt would be distorted by keeping accounts against a recipient",
+      "observation": "The question of identifying a neighbour returns as a question about becoming one. The brief as yourself comes back after each escape. Building presupposes love in another. A different experiment strips the Samaritan of resources without stripping him of the capacity to help.",
       "claim_type": "editorial_synthesis",
       "conditions": [
-        "Preference or reciprocity is being treated as the whole measure of love."
+        "The command presupposes rightly ordered love of self"
       ],
       "exceptions": [
-        "Self-hatred, material incapacity and boundaries are not simply refusals to love."
+        "Lack of wealth need not disable mercy and wealth gives no dispensation"
       ],
-      "conflicts": [
-        "K-A"
-      ],
+      "conflicts": [],
       "runtime_support": [
         "SKILL.md",
-        "references/registers/works-of-love.md"
+        "references/framework/index.md",
+        "references/voice/index.md",
+        "references/framework/lenses.md",
+        "references/framework/inquiry.md",
+        "references/framework/decisions.md",
+        "references/voice/stance.md",
+        "references/voice/texture.md"
       ],
       "curation": {
         "decision": "contextualize",
-        "reason": "Preserve the supported move while limiting automatic application; primary wording remains unverified in this upgrade."
+        "reason": "The command presupposes rightly ordered love of self"
       },
-      "review_status": "retained_material_reviewed; primary_reverification_unavailable"
+      "passages": [
+        {
+          "locator": "I.II, ll. 196–216, 232–260, 322–362",
+          "heading": "The person as near as oneself"
+        },
+        {
+          "locator": "I.II and I.IV, ll. 208–216, 710–734",
+          "heading": "Which of the three became a neighbour?"
+        },
+        {
+          "locator": "I.V, ll. 782–810, 826–834, II.V, ll. 1182–1186, Conclusion, ll. 1548–1580",
+          "heading": "A debt in which to remain"
+        },
+        {
+          "locator": "II.I, ll. 928–956",
+          "heading": "The builder disappears"
+        },
+        {
+          "locator": "II.VII, ll. 1318–1370",
+          "heading": "What if the Samaritan had nothing?"
+        },
+        {
+          "locator": "I.II, ll. 196–216, II.VII, ll. 1330–1346",
+          "heading": "How a short imperative outlasts the objection"
+        }
+      ]
     },
     {
       "id": "K-T",
-      "source": "Two Ages (Hong)",
-      "locator": "The Present Age; retained apparatus: reflection as a prison, levelling, the public",
-      "attribution": "Literary review’s diagnosis of its age",
-      "group_id": "Two Ages (Hong)",
-      "situation": "Reflection, public commentary and delayed accountable action",
-      "audience": "The work’s written or imagined reader; contemporary users only by editorial extension.",
-      "available_information": "Retained repository excerpts and source summaries; no newly inspected full source edition.",
-      "constraints": "Translation, literary framing and incomplete original-text access limit attribution.",
-      "observation": "The review contrasts passion with reflective levelling and participation in an abstract public.",
+      "source": "Two Ages",
+      "locator": "Part III, ll. 561–603, 675–702 • Part III, ll. 702–736, 760–780 • Part III, ll. 736–754, 883 • Part III, ll. 637–649 • Part III, ll. 736–742 • Part III, ll. 581–587, 649–661, 810–816",
+      "attribution": "Søren Kierkegaard",
+      "group_id": "K-TA",
+      "situation": "Public enthusiasm with little action",
+      "audience": "Readers of a review of Gyllembourg’s novel",
+      "available_information": "The institutional forms survive and an audience applauds a skilful turn",
+      "constraints": "Historical comparison with a passionate age, itself open to violent error",
+      "observation": "Surviving signs conceal lost commitments. Envy can unite people negatively. The public levels even its successful servant. Continuing the skating comparison to the dinner shows admiration in public for what each finds trivial alone. The observer can himself become ridiculous.",
       "claim_type": "editorial_synthesis",
       "conditions": [
-        "An analogy is supported by the reported relation between commentary and action."
+        "The press can assemble an abstraction where common action has lost substance"
       ],
       "exceptions": [
-        "Material constraints and actual costly participation can defeat the suggested reading."
+        "A real gathering can answer for a reversal",
+        "Reflection can precede a deeper enthusiasm"
       ],
       "conflicts": [],
       "runtime_support": [
         "SKILL.md",
-        "references/registers/two-ages.md"
+        "references/framework/index.md",
+        "references/voice/index.md",
+        "references/framework/mechanisms.md",
+        "references/framework/decisions.md",
+        "references/voice/architecture.md",
+        "references/voice/stance.md",
+        "references/voice/texture.md"
       ],
       "curation": {
         "decision": "contextualize",
-        "reason": "Preserve the supported move while limiting automatic application; primary wording remains unverified in this upgrade."
+        "reason": "The press can assemble an abstraction where common action has lost substance"
       },
-      "review_status": "retained_material_reviewed; primary_reverification_unavailable"
+      "passages": [
+        {
+          "locator": "Part III, ll. 561–603, 675–702",
+          "heading": "When forms survive their content"
+        },
+        {
+          "locator": "Part III, ll. 702–736, 760–780",
+          "heading": "Envy without an identifiable ruler"
+        },
+        {
+          "locator": "Part III, ll. 736–754, 883",
+          "heading": "The education no representative can buy"
+        },
+        {
+          "locator": "Part III, ll. 637–649",
+          "heading": "Stay until the skaters go to dinner"
+        },
+        {
+          "locator": "Part III, ll. 736–742",
+          "heading": "A dialectician leaves the street"
+        },
+        {
+          "locator": "Part III, ll. 581–587, 649–661, 810–816",
+          "heading": "The currency in which an age settles"
+        }
+      ]
+    },
+    {
+      "id": "K-T-return",
+      "source": "Two Ages",
+      "locator": "Part III, ll. 675–681, 702, 730 • Part III, ll. 804, 897, 906 • Part III, l. 774",
+      "attribution": "Søren Kierkegaard",
+      "group_id": "K-TA",
+      "situation": "A judgement is reversed",
+      "audience": "Members of a public and participants in an undertaking",
+      "available_information": "There may have been an actual assembly and risk",
+      "constraints": "The same number of people can stand in very different relations",
+      "observation": "The associates’ anticipated opinion confines the man who has escaped his own hesitation. Yet a generation or assembly can be ashamed of what it did. More intensive enthusiasm knows the prudent course and forgoes it.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "Accountability across time matters to the comparison"
+      ],
+      "exceptions": [
+        "Prudence considered and knowingly forgone differs from an unreflective impulse"
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "SKILL.md",
+        "references/framework/index.md",
+        "references/framework/mechanisms.md",
+        "references/framework/lenses.md"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Accountability across time matters to the comparison"
+      },
+      "passages": [
+        {
+          "locator": "Part III, ll. 675–681, 702, 730",
+          "heading": "The second prison of reflection"
+        },
+        {
+          "locator": "Part III, ll. 804, 897, 906",
+          "heading": "The enthusiasm that comes after prudence"
+        },
+        {
+          "locator": "Part III, l. 774",
+          "heading": "A public incapable of blushing"
+        }
+      ]
     },
     {
       "id": "K-P",
-      "source": "Philosophical Fragments (Hong)",
-      "locator": "Retained apparatus: Meno, Socrates as midwife, condition; Interlude and Appendix on offence",
-      "attribution": "Hypothetical literary inquiry; author/editor distinctions retained",
-      "group_id": "Philosophical Fragments (Hong)",
-      "situation": "Whether a teacher is only an occasion or also supplies the condition for learning",
-      "audience": "The work’s written or imagined reader; contemporary users only by editorial extension.",
-      "available_information": "Retained repository excerpts and source summaries; no newly inspected full source edition.",
-      "constraints": "Translation, literary framing and incomplete original-text access limit attribution.",
-      "observation": "The Socratic and alternative hypotheses differ; the alternative is not a generic reason to reject evidence.",
+      "source": "Philosophical Fragments",
+      "locator": "I, ll. 330–354, 368–422 • II, ll. 460–515 • III and Appendix, ll. 551, 641–679 • Interlude, ll. 817–829, 843–903 • IV–V, ll. 707–781, 1030–1075 • Preface and Moral, ll. 303–307, 813, 1093–1107 • V, ll. 1087–1093 • I, ll. 428–430, V, ll. 1093–1095",
+      "attribution": "Johannes Climacus / Johannes Climacus and the imagined objector",
+      "group_id": "K-FG",
+      "situation": "Can an instant determine an eternal relation?",
+      "audience": "Reader of a thought experiment",
+      "available_information": "The Socratic learner already has the condition for recollection",
+      "constraints": "The alternative teacher has to give what a human occasion cannot supply",
+      "observation": "Climacus takes the hypothesis from the learner’s lack through the king’s failed equality to the humble teacher. The understanding can echo the paradox in resisting it. The unchangeable past was once possible. A later believer and a contemporary face the same essential difficulty.",
       "claim_type": "editorial_synthesis",
       "conditions": [
-        "The question concerns commitment, teaching or the stated hypotheses."
+        "Change a single presupposition and reckon the new debt to the teacher"
       ],
       "exceptions": [
-        "Ordinary missing information may be supplied and may settle the question."
+        "The argument distinguishes the advantage of historical testimony from the condition for faith"
       ],
       "conflicts": [],
       "runtime_support": [
         "SKILL.md",
-        "references/registers/philosophical-fragments.md"
+        "references/framework/index.md",
+        "references/voice/index.md",
+        "references/framework/inquiry.md",
+        "references/voice/architecture.md",
+        "references/framework/mechanisms.md",
+        "references/framework/lenses.md",
+        "references/framework/decisions.md",
+        "references/voice/texture.md"
       ],
       "curation": {
         "decision": "contextualize",
-        "reason": "Preserve the supported move while limiting automatic application; primary wording remains unverified in this upgrade."
+        "reason": "Change a single presupposition and reckon the new debt to the teacher"
       },
-      "review_status": "retained_material_reviewed; primary_reverification_unavailable"
+      "passages": [
+        {
+          "locator": "I, ll. 330–354, 368–422",
+          "speaker": "Johannes Climacus",
+          "heading": "Can a teacher give the condition for learning?"
+        },
+        {
+          "locator": "II, ll. 460–515",
+          "speaker": "Johannes Climacus",
+          "heading": "An inequality known on one side"
+        },
+        {
+          "locator": "III and Appendix, ll. 551, 641–679",
+          "speaker": "Johannes Climacus",
+          "heading": "Offence borrows its words"
+        },
+        {
+          "locator": "Interlude, ll. 817–829, 843–903",
+          "speaker": "Johannes Climacus",
+          "heading": "A fact loses its alternatives without becoming necessary"
+        },
+        {
+          "locator": "IV–V, ll. 707–781, 1030–1075",
+          "speaker": "Johannes Climacus",
+          "heading": "Whose disciple would the witness make?"
+        },
+        {
+          "locator": "Preface and Moral, ll. 303–307, 813, 1093–1107",
+          "speaker": "Johannes Climacus",
+          "heading": "The pamphlet takes back the triumph"
+        },
+        {
+          "locator": "V, ll. 1087–1093",
+          "speaker": "Johannes Climacus",
+          "heading": "The proposition that would cancel its own distinction"
+        },
+        {
+          "locator": "I, ll. 428–430, V, ll. 1093–1095",
+          "speaker": "Johannes Climacus and the imagined objector",
+          "heading": "An objector charges admission to see a ram"
+        }
+      ]
     },
     {
       "id": "K-J",
-      "source": "Johannes Climacus / De omnibus dubitandum est (Hong)",
-      "locator": "Retained module: three theses; father’s dialectic and the shark",
-      "attribution": "Narrative about the young Johannes and reported dialogue within it",
-      "group_id": "Johannes Climacus / De omnibus dubitandum est (Hong)",
-      "situation": "A young thinker attempts what inherited claims about doubt demand",
-      "audience": "The work’s written or imagined reader; contemporary users only by editorial extension.",
-      "available_information": "Retained repository excerpts and source summaries; no newly inspected full source edition.",
-      "constraints": "Translation, literary framing and incomplete original-text access limit attribution.",
-      "observation": "The narrative distinguishes a thesis about doubt from the activity of doubting; the father lets an opponent finish before the turn.",
+      "source": "Johannes Climacus",
+      "locator": "Introduction, ll. 1145–1165 • Part One, ll. 1209–1275, 1311, 1339–1351, 1419 • Part One, l. 1376, Part Two, ll. 1465–1513 • Introduction, ll. 1141–1145 • Preface, l. 1133, Part One, ll. 1345–1351, 1376 • Part Two, ll. 1471–1473",
+      "attribution": "narrator of Johannes Climacus / Johannes in the unfinished narrative / narrator and the young Johannes / Johannes recalling the reply attributed to Thales",
+      "group_id": "K-JC",
+      "situation": "The assertion that philosophy begins with doubt",
+      "audience": "An inexperienced reader of modern philosophy",
+      "available_information": "A Cartesian report is available and a task has been imposed on a beginner",
+      "constraints": "The narrative breaks off",
+      "observation": "The father lets the opponent finish before the reversal. The boy learns to enjoy an argument. Johannes separates the three claims and tries to carry one out. A collision no one is interested in could never doubt anything.",
       "claim_type": "editorial_synthesis",
       "conditions": [
-        "A claim to doubt has not yet been connected to its actual exercise."
+        "Chronology, a thesis about philosophy and performing doubt require different warrants"
       ],
       "exceptions": [
-        "A supplied concrete doubt or correction must be heard, not assimilated to a posture."
+        "A particular proof may contain a real error"
       ],
       "conflicts": [],
       "runtime_support": [
         "SKILL.md",
-        "references/registers/johannes-climacus.md"
+        "references/framework/index.md",
+        "references/voice/index.md",
+        "references/voice/architecture.md",
+        "references/framework/inquiry.md",
+        "references/framework/mechanisms.md",
+        "references/voice/stance.md",
+        "references/voice/texture.md"
       ],
       "curation": {
         "decision": "contextualize",
-        "reason": "Preserve the supported move while limiting automatic application; primary wording remains unverified in this upgrade."
+        "reason": "Chronology, a thesis about philosophy and performing doubt require different warrants"
       },
-      "review_status": "retained_material_reviewed; primary_reverification_unavailable"
+      "passages": [
+        {
+          "locator": "Introduction, ll. 1145–1165",
+          "speaker": "narrator of Johannes Climacus",
+          "heading": "The child waited for the turn"
+        },
+        {
+          "locator": "Part One, ll. 1209–1275, 1311, 1339–1351, 1419",
+          "speaker": "Johannes in the unfinished narrative",
+          "heading": "Who has to begin by doubting?"
+        },
+        {
+          "locator": "Part One, l. 1376, Part Two, ll. 1465–1513",
+          "speaker": "Johannes in the unfinished narrative",
+          "heading": "The interest between two terms"
+        },
+        {
+          "locator": "Introduction, ll. 1141–1145",
+          "speaker": "narrator of Johannes Climacus",
+          "heading": "What an observer of the young man cannot see"
+        },
+        {
+          "locator": "Preface, l. 1133, Part One, ll. 1345–1351, 1376",
+          "speaker": "narrator and the young Johannes",
+          "heading": "The uplifting answer that leaves a pupil where he was"
+        },
+        {
+          "locator": "Part Two, ll. 1471–1473",
+          "speaker": "Johannes recalling the reply attributed to Thales",
+          "heading": "A whole day’s precedence"
+        }
+      ]
     },
     {
       "id": "K-H",
-      "source": "Postscript second-volume supplement (Hong)",
-      "locator": "Retained episodic entry: On not owning the books; margin note beside closing-declaration drafts",
-      "attribution": "Draft authorial disavowal reported in a mixed editorial supplement",
-      "group_id": "Postscript second-volume supplement (Hong)",
-      "situation": "Distinguishing authorship from the positions of pseudonymous speakers",
-      "audience": "The work’s written or imagined reader; contemporary users only by editorial extension.",
-      "available_information": "Retained repository excerpts and source summaries; no newly inspected full source edition.",
-      "constraints": "Translation, literary framing and incomplete original-text access limit attribution.",
-      "observation": "The retained note denies identifying the author with the Judge, editor or pseudonymous books.",
+      "source": "Postscript I and Postscript II",
+      "locator": "A First and Last Explanation, ll. 13198–13242 • Supplement, ll. 2322–2324, 2352–2362",
+      "attribution": "Søren Kierkegaard / draft, marginal addition and deletion from final copy, 1846",
+      "group_id": "K-Postscript",
+      "situation": "Who wrote what and who is responsible?",
+      "audience": "Readers citing a pseudonymous passage",
+      "available_information": "A signed explanation and its draft distinguish editor, author and invented author",
+      "constraints": "One person has published a plurality of speakers",
+      "observation": "The signed explanation assumes literary and legal responsibility but asks that a particular sentence be credited to its constructed author. The margin distinguishes the Judge, Victor Eremita and the author of possible authors.",
       "claim_type": "editorial_synthesis",
       "conditions": [
-        "Attributing an individual speaker’s claim or joining claims across works."
+        "The citation follows the literary speaker, while responsibility for publication remains"
       ],
       "exceptions": [
-        "This supplement does not establish the absent main Postscript register."
+        "A draft can illuminate the distinction without becoming the final wording"
       ],
       "conflicts": [],
       "runtime_support": [
         "SKILL.md",
-        "references/clusters/source-map.md"
+        "references/framework/index.md",
+        "references/voice/index.md",
+        "references/framework/decisions.md",
+        "references/voice/stance.md"
       ],
       "curation": {
         "decision": "contextualize",
-        "reason": "Preserve the supported move while limiting automatic application; primary wording remains unverified in this upgrade."
+        "reason": "The citation follows the literary speaker, while responsibility for publication remains"
       },
-      "review_status": "retained_material_reviewed; primary_reverification_unavailable"
+      "passages": [
+        {
+          "group": "K-Postscript",
+          "source": "Postscript I",
+          "locator": "A First and Last Explanation, ll. 13198–13242",
+          "speaker": "Søren Kierkegaard",
+          "heading": "The name attached to a quotation"
+        },
+        {
+          "group": "K-Postscript",
+          "source": "Postscript II",
+          "locator": "Supplement, ll. 2322–2324, 2352–2362",
+          "speaker": "draft, marginal addition and deletion from final copy, 1846",
+          "heading": "The author of the authors"
+        }
+      ]
     },
     {
       "id": "K-V",
-      "source": "Retained translated literary passages and historical style report",
-      "locator": "voice module: concession, concrete case, question descent; historical provenance Style-match test",
-      "attribution": "Translator-mediated prose and earlier builder’s measurements, distinguished",
-      "group_id": "Retained translated literary passages and historical style report",
-      "situation": "Written address ranges from lyric to homiletic, hypothetical and taxonomic",
-      "audience": "The work’s written or imagined reader; contemporary users only by editorial extension.",
-      "available_information": "Retained repository excerpts and source summaries; no newly inspected full source edition.",
-      "constraints": "Translation, literary framing and incomplete original-text access limit attribution.",
-      "observation": "The old record describes expressive variation, including comfort, ironic reversals and differing direct address.",
+      "source": "Fear and Trembling and Concept of Anxiety and Christelige Taler and Breve 070 and Breve 171",
+      "locator": "Preface, ll. 267–271, Preamble from the Heart, ll. 447–449 • IV, ll. 814–842 • IV, VI, PDF 103–105 • To J.L. Heiberg, 6 April [1846], PDF 4–5 • To Carl Lund, 8 December 1841, PDF 2",
+      "attribution": "Johannes de silentio / Vigilius Haufniensis / Søren Kierkegaard",
+      "group_id": "K-FT",
+      "situation": "Contrasting forms of confidence, self-implication and courtesy",
+      "audience": "A learner, a troubled hearer, a respected critic and a child",
+      "available_information": "An invitation, an accusation and an objection have different stakes",
+      "constraints": "Translated literary phrasing and Danish letters are different evidence",
+      "observation": "The ordinary appetite of the imagined knight defeats display. The psychological spectator loses his comfortable distance. The accusing heart finds a refuge in greatness. A compliment turns a proverb against its grateful recipient. A child’s imperfect letter is made welcome.",
       "claim_type": "editorial_synthesis",
       "conditions": [
-        "Qualitative guidance for writing in the relevant register."
+        "The occasion changes the distance and the length of the turn"
       ],
       "exceptions": [
-        "Historical measurements are not independently reproduced or universal quotas."
+        "No uniform punctuation rule or word ban follows from the old counts"
       ],
       "conflicts": [],
       "runtime_support": [
         "SKILL.md",
-        "references/voice.md"
+        "references/voice/index.md",
+        "references/voice/texture.md",
+        "references/voice/stance.md"
       ],
       "curation": {
         "decision": "contextualize",
-        "reason": "Preserve the supported move while limiting automatic application; primary wording remains unverified in this upgrade."
+        "reason": "The occasion changes the distance and the length of the turn"
       },
-      "review_status": "retained_material_reviewed; primary_reverification_unavailable"
+      "passages": [
+        {
+          "group": "K-FT",
+          "source": "Fear and Trembling",
+          "locator": "Preface, ll. 267–271, Preamble from the Heart, ll. 447–449",
+          "speaker": "Johannes de silentio",
+          "heading": "A perfectly ordinary appetite"
+        },
+        {
+          "group": "K-CA",
+          "source": "Concept of Anxiety",
+          "locator": "IV, ll. 814–842",
+          "speaker": "Vigilius Haufniensis",
+          "heading": "The observer’s own case"
+        },
+        {
+          "group": "K-CT",
+          "source": "Christelige Taler",
+          "locator": "IV, VI, PDF 103–105",
+          "speaker": "Søren Kierkegaard",
+          "heading": "A greater court than the heart"
+        },
+        {
+          "group": "K-B70",
+          "source": "Breve 070",
+          "locator": "To J.L. Heiberg, 6 April [1846], PDF 4–5",
+          "speaker": "Søren Kierkegaard",
+          "heading": "The two qualifications for resisting flattery"
+        },
+        {
+          "group": "K-B171",
+          "source": "Breve 171",
+          "locator": "To Carl Lund, 8 December 1841, PDF 2",
+          "speaker": "Søren Kierkegaard",
+          "heading": "Answering the child who fears a mistake"
+        }
+      ]
+    },
+    {
+      "id": "K-Poetry",
+      "source": "Either/Or and Enten – Eller I",
+      "locator": "Preface, ll. 189–223 • Musical Erotic, ll. 716–744 • Ancient Tragedy, ll. 874–906, 933–975 • Shadowgraphs, ll. 995–1021, 1093–1157 • PDF 90–92",
+      "attribution": "Victor Eremita / A / A on Scribe",
+      "group_id": "K-EO",
+      "situation": "What a medium or form of involvement makes visible",
+      "audience": "Readers, spectators and the fictional editor",
+      "available_information": "The order of the papers is reconstructed and a comedy is absent from the abridgement",
+      "constraints": "Accounts about desire, tragedy and reflection belong to A’s aesthetic experiments",
+      "observation": "The editor distinguishes the relative order of two letters from the uncertain dates of the other writings. A compares musical force with a dramatic individual, inherited guilt with isolated responsibility, a fixed picture with unfinished reflection. The recovered comedy tests whether a change of suitor can leave an image of first love intact. Independent attraction and a change of theory would both be needed to show her improvement.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "A conflict may depend on a medium or on what has fallen outside the picture"
+      ],
+      "exceptions": [
+        "An editorial order is distinguishable from a chronology"
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "SKILL.md",
+        "references/framework/index.md",
+        "references/voice/architecture.md",
+        "references/framework/lenses.md",
+        "references/framework/mechanisms.md"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "A conflict may depend on a medium or on what has fallen outside the picture"
+      },
+      "passages": [
+        {
+          "group": "K-EO",
+          "source": "Either/Or",
+          "locator": "Preface, ll. 189–223",
+          "speaker": "Victor Eremita",
+          "heading": "The editor cannot date the papers"
+        },
+        {
+          "group": "K-EO",
+          "source": "Either/Or",
+          "locator": "Musical Erotic, ll. 716–744",
+          "speaker": "A",
+          "heading": "Aesthetic force and the calculating individual"
+        },
+        {
+          "group": "K-EO",
+          "source": "Either/Or",
+          "locator": "Ancient Tragedy, ll. 874–906, 933–975",
+          "speaker": "A",
+          "heading": "The share of a fate in an action"
+        },
+        {
+          "group": "K-EO",
+          "source": "Either/Or",
+          "locator": "Shadowgraphs, ll. 995–1021, 1093–1157",
+          "speaker": "A",
+          "heading": "When the image will not hold still"
+        },
+        {
+          "group": "K-EO",
+          "source": "Enten – Eller I",
+          "locator": "PDF 90–92",
+          "speaker": "A on Scribe",
+          "heading": "An occasion mistaken for a person"
+        }
+      ]
+    },
+    {
+      "id": "K-PS",
+      "source": "Postscript I",
+      "locator": "Part One I §1, ll. 882–934, 946–956, 982–1030 • Part Two I, Lessing, ll. 1860–1896 • Part Two I, ll. 2674–2692, 2754–2774, 2892–2920 • Part Two II, becoming subjective, ll. 3746–3808 • Part Two II, subjective truth, ll. 4344–4394, 4512–4524, 4568–4606, 4668–4694",
+      "attribution": "Johannes Climacus",
+      "group_id": "K-Postscript",
+      "situation": "A claim to settle eternal happiness by a historical result",
+      "audience": "Scholarship and the existing individual",
+      "available_information": "Both the success and failure of criticism can be supposed",
+      "constraints": "The enquirer is still becoming and has a stake in the answer",
+      "observation": "Climacus grants the critic everything and still asks about the relation of the interested person. Knowing when another dies cannot settle the matter of one’s own death. Prayer to an idol and false prayer with the right object separate relation from object without changing what the object is.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "The type of certainty gained must be compared with the question asked"
+      ],
+      "exceptions": [
+        "Mathematical truth is a different question",
+        "An intense fixation can be madness"
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "SKILL.md",
+        "references/framework/index.md",
+        "references/voice/index.md",
+        "references/framework/inquiry.md",
+        "references/voice/stance.md",
+        "references/framework/lenses.md"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "The type of certainty gained must be compared with the question asked"
+      },
+      "passages": [
+        {
+          "locator": "Part One I §1, ll. 882–934, 946–956, 982–1030",
+          "heading": "What is supposed to follow from a better text?"
+        },
+        {
+          "locator": "Part Two I, Lessing, ll. 1860–1896",
+          "heading": "Agreement can be the worst misunderstanding"
+        },
+        {
+          "locator": "Part Two I, ll. 2674–2692, 2754–2774, 2892–2920",
+          "heading": "A half-finished system and an unfinished thinker"
+        },
+        {
+          "locator": "Part Two II, becoming subjective, ll. 3746–3808",
+          "heading": "The experiment whose success would cost the experimenter"
+        },
+        {
+          "locator": "Part Two II, subjective truth, ll. 4344–4394, 4512–4524, 4568–4606, 4668–4694",
+          "heading": "Two prayers and a qualification"
+        }
+      ]
+    },
+    {
+      "id": "K-PS-form",
+      "source": "Postscript I and Postscript II",
+      "locator": "Part Two I, Lessing’s ditch, ll. 2388–2434 • Part Two II, pathos and dialectic, ll. 8854–8896, 9698–9728, 11226–11254, 11400–11406, 11866–11890, 12156–12238 • An Understanding with the Reader, ll. 13074–13108, 13118–13140, 13170–13178 • Supplement, Pap. VI B 83:1 and adjacent draft, ll. 2186–2196 • Part Two II, ll. 10676–10696, 10778–10810, 10828–10834, 11406–11410",
+      "attribution": "Johannes Climacus on Lessing / Johannes Climacus / 1845 sketch and draft for Climacus",
+      "group_id": "K-Postscript",
+      "situation": "Can a book confer the relation it examines?",
+      "audience": "An imagined reader who might rely on the author’s assurance",
+      "available_information": "A draft calls revocation by name and the published work first offers an understanding",
+      "constraints": "The book distinguishes Religiousness A and B",
+      "observation": "The width of the ditch changes with the recoil from jumping. Even humour may be an outsider’s insufficient clue. Relative ends, suffering and guilt do not accumulate into the paradox in time. The learner finally withdraws his authority and leaves the argument in the reader’s hands.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "Even absolute concern within immanence leaves the specifically Christian paradox outstanding"
+      ],
+      "exceptions": [
+        "Humour can be a border without being an incognito",
+        "A printed argument survives revocation"
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "SKILL.md",
+        "references/framework/index.md",
+        "references/voice/index.md",
+        "references/voice/texture.md",
+        "references/framework/mechanisms.md",
+        "references/voice/architecture.md",
+        "references/framework/lenses.md"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Even absolute concern within immanence leaves the specifically Christian paradox outstanding"
+      },
+      "passages": [
+        {
+          "group": "K-Postscript",
+          "source": "Postscript I",
+          "locator": "Part Two I, Lessing’s ditch, ll. 2388–2434",
+          "speaker": "Johannes Climacus on Lessing",
+          "heading": "To have very nearly leapt"
+        },
+        {
+          "group": "K-Postscript",
+          "source": "Postscript I",
+          "locator": "Part Two II, pathos and dialectic, ll. 8854–8896, 9698–9728, 11226–11254, 11400–11406, 11866–11890, 12156–12238",
+          "speaker": "Johannes Climacus",
+          "heading": "The point where a religious account changes its presupposition"
+        },
+        {
+          "group": "K-Postscript",
+          "source": "Postscript I",
+          "locator": "An Understanding with the Reader, ll. 13074–13108, 13118–13140, 13170–13178",
+          "speaker": "Johannes Climacus",
+          "heading": "A very long book withdraws its authority"
+        },
+        {
+          "group": "K-Postscript",
+          "source": "Postscript II",
+          "locator": "Supplement, Pap. VI B 83:1 and adjacent draft, ll. 2186–2196",
+          "speaker": "1845 sketch and draft for Climacus",
+          "heading": "A change in the proposed heading"
+        },
+        {
+          "group": "K-Postscript",
+          "source": "Postscript I",
+          "locator": "Part Two II, ll. 10676–10696, 10778–10810, 10828–10834, 11406–11410",
+          "speaker": "Johannes Climacus",
+          "heading": "What a quiet jest would leave undecided"
+        }
+      ]
+    },
+    {
+      "id": "K-Figures",
+      "source": "Philosophical Fragments and Postscript I",
+      "locator": "Supplement, Pap. V B 39 and title leaf, ll. 1543–1567 • Epigraph and Preface, ll. 530–532, 552–560 • Preface, l. 303",
+      "attribution": "1844 draft and title forms edited by the Hongs / Johannes Climacus returning to the motto of Fragments / Johannes Climacus",
+      "group_id": "K-FG",
+      "situation": "A pamphlet is introduced and later said to have attracted no attention",
+      "audience": "A reader expecting systematic authority",
+      "available_information": "Its motto and the later epigraph are distinct",
+      "constraints": "The preliminary title and the one printed differ",
+      "observation": "Personal pronouns drop away on the title leaf. Diogenes rolls his tub while a city arms. The later preface turns a joke about hanging into an answer to a pamphlet’s uneventful reception. The opening complaint against Socrates has a different source.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "An allusion changes the scale of the project"
+      ],
+      "exceptions": [
+        "The motto is borrowed speech"
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/voice/index.md",
+        "references/voice/texture.md",
+        "references/voice/architecture.md"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "An allusion changes the scale of the project"
+      },
+      "passages": [
+        {
+          "group": "K-FG",
+          "source": "Philosophical Fragments",
+          "locator": "Supplement, Pap. V B 39 and title leaf, ll. 1543–1567",
+          "speaker": "1844 draft and title forms edited by the Hongs",
+          "heading": "A pamphlet acquires an indefinite reader"
+        },
+        {
+          "group": "K-Postscript",
+          "source": "Postscript I",
+          "locator": "Epigraph and Preface, ll. 530–532, 552–560",
+          "speaker": "Johannes Climacus returning to the motto of Fragments",
+          "heading": "How the hanged author got on"
+        },
+        {
+          "group": "K-FG",
+          "source": "Philosophical Fragments",
+          "locator": "Preface, l. 303",
+          "speaker": "Johannes Climacus",
+          "heading": "Everybody is looking busy"
+        }
+      ]
+    },
+    {
+      "id": "K-IR",
+      "source": "Papers of One Still Living and Begrebet Ironi",
+      "locator": "PDF 10–11, 19–20 • Theses II–III and VII, PDF 3, 8–12, 51 • Theses VI, VIII and XI, PDF 3, 100–101, 123–124",
+      "attribution": "reviewer framed in the Papers / 1841 dissertation",
+      "group_id": "K-LP",
+      "situation": "A portrait looks convincing but lacks the life it purports to show",
+      "audience": "Readers of a novel or rival portraits of Socrates",
+      "available_information": "Respectable accounts and a caricature distort in different directions",
+      "constraints": "The question concerns a specific literary or historical reconstruction",
+      "observation": "An accumulation of experiences can fail to give a centre to a novel. A comic Socrates can restore what an edifying portrait has omitted. Governed irony is tested by whether actuality regains weight.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "The possibility of an alternative unity or compensating distortion can alter the verdict"
+      ],
+      "exceptions": [
+        "Freedom from actuality can also lose actuality"
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "references/framework/index.md",
+        "references/framework/lenses.md",
+        "references/framework/inquiry.md",
+        "references/framework/decisions.md"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "The possibility of an alternative unity or compensating distortion can alter the verdict"
+      },
+      "passages": [
+        {
+          "group": "K-LP",
+          "source": "Papers of One Still Living",
+          "locator": "PDF 10–11, 19–20",
+          "speaker": "reviewer framed in the Papers",
+          "heading": "What holds a novel together?"
+        },
+        {
+          "group": "K-BI",
+          "source": "Begrebet Ironi",
+          "locator": "Theses II–III and VII, PDF 3, 8–12, 51",
+          "speaker": "1841 dissertation",
+          "heading": "A personality seen through different misunderstandings"
+        },
+        {
+          "group": "K-BI",
+          "source": "Begrebet Ironi",
+          "locator": "Theses VI, VIII and XI, PDF 3, 100–101, 123–124",
+          "speaker": "1841 dissertation",
+          "heading": "Who governs the irony?"
+        }
+      ]
+    },
+    {
+      "id": "K-Time",
+      "source": "Gjentagelsen",
+      "locator": "PDF 2–4 • PDF 10–16 • Letters of 19 September and 15 November, PDF 23, 25 • Letters of 14 December, 13 January, 17 February and 31 May, PDF 26–28, 30",
+      "attribution": "Constantin Constantius / the young man writing to his silent confidant / the young man",
+      "group_id": "K-G",
+      "situation": "The wish to experience something again",
+      "audience": "A confidant and a reader of an experiment",
+      "available_information": "The observer returns to Berlin and the young man turns to Job",
+      "constraints": "Two speakers, two experiments and no warrant to infer a final religious outcome",
+      "observation": "Constantin spends pages on a theatre and scarcely half an hour on the attempted return. The young man recollects his love prematurely, protests against reducing Job to a blessing and encounters a newspaper report where he had expected a thunderstorm.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "Recollection can anticipate the very life it is supposed to preserve"
+      ],
+      "exceptions": [
+        "A report that the woman married alters the young man’s case"
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "SKILL.md",
+        "references/framework/index.md",
+        "references/voice/index.md",
+        "references/framework/lenses.md",
+        "references/voice/architecture.md",
+        "references/voice/stance.md",
+        "references/framework/inquiry.md"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Recollection can anticipate the very life it is supposed to preserve"
+      },
+      "passages": [
+        {
+          "locator": "PDF 2–4",
+          "speaker": "Constantin Constantius",
+          "heading": "In love with a completed past"
+        },
+        {
+          "locator": "PDF 10–16",
+          "speaker": "Constantin Constantius",
+          "heading": "The investigator returns from Berlin"
+        },
+        {
+          "locator": "Letters of 19 September and 15 November, PDF 23, 25",
+          "speaker": "the young man writing to his silent confidant",
+          "heading": "The Job who said more"
+        },
+        {
+          "locator": "Letters of 14 December, 13 January, 17 February and 31 May, PDF 26–28, 30",
+          "speaker": "the young man",
+          "heading": "How is a trial known to be a trial?"
+        }
+      ]
+    },
+    {
+      "id": "K-Interval",
+      "source": "Stadier paa Livets Vei",
+      "locator": "In vino veritas, PDF 4–5 • Adskilligt om Ægteskabet, PDF 35–37 • Skyldig? entries for 3–12 January, PDF 65–71 • Skrivelse §4, PDF 165–166",
+      "attribution": "William Afham / a married man / the diarist of the experiment / Frater Taciturnus",
+      "group_id": "K-SLV",
+      "situation": "How long does it take to move from guilt to reconciliation?",
+      "audience": "Readers of a banquet, a marriage argument and a psychological construction",
+      "available_information": "An order has gone out and a messenger might still be overtaken",
+      "constraints": "The inserted interval is Frater Taciturnus’s fiction",
+      "observation": "Memory differs from recollection, a resolution from a wish. An experiment returns to an hour at two distances. Frater interrupts a move from guilt to reconciliation with the possibility of sending a countermand and the five days of waiting it entails.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "The temporal order determines whether action is still possible"
+      ],
+      "exceptions": [
+        "Neither the banquet speaker nor the experiment is authorial testimony"
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "SKILL.md",
+        "references/framework/index.md",
+        "references/voice/index.md",
+        "references/framework/lenses.md",
+        "references/framework/decisions.md",
+        "references/voice/texture.md",
+        "references/framework/inquiry.md"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "The temporal order determines whether action is still possible"
+      },
+      "passages": [
+        {
+          "locator": "In vino veritas, PDF 4–5",
+          "speaker": "William Afham",
+          "heading": "The homing bird of recollection"
+        },
+        {
+          "locator": "Adskilligt om Ægteskabet, PDF 35–37",
+          "speaker": "a married man",
+          "heading": "What a lucky outcome cannot certify"
+        },
+        {
+          "locator": "Skyldig? entries for 3–12 January, PDF 65–71",
+          "speaker": "the diarist of the experiment",
+          "heading": "The anniversary in two lights"
+        },
+        {
+          "locator": "Skrivelse §4, PDF 165–166",
+          "speaker": "Frater Taciturnus",
+          "heading": "The five days inside meanwhile"
+        }
+      ]
+    },
+    {
+      "id": "K-Day",
+      "source": "To Taler 1843 and Tre Taler 1843 and Fire Taler 1843 and Tre Taler ved tænkte Leiligheder and Christelige Taler",
+      "locator": "Preface, PDF 2 • First and second Kjerlighed, PDF 4–5 and 8–11 • Herren gav, PDF 4–6 • Ved en Grav, PDF 24–27 • III, III, PDF 68–70",
+      "attribution": "Søren Kierkegaard",
+      "group_id": "K-2T43",
+      "situation": "A familiar phrase has become too easy to repeat",
+      "audience": "The single reader of a discourse",
+      "available_information": "Loss, a conditional promise and the prospect of one’s own death",
+      "constraints": "These are distinct signed occasions",
+      "observation": "A little book seeks its reader. The same promise is heard differently by one who loves and one who needs mercy. The first word gave precedes Job’s loss, when limits an assurance and today returns from a completed life to a living listener.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "A repeated or restored word can alter the position of the hearer"
+      ],
+      "exceptions": [
+        "A bereaved person owes no prescribed display"
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "SKILL.md",
+        "references/framework/index.md",
+        "references/voice/index.md",
+        "references/voice/stance.md",
+        "references/voice/architecture.md",
+        "references/voice/texture.md",
+        "references/framework/decisions.md",
+        "references/framework/inquiry.md"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "A repeated or restored word can alter the position of the hearer"
+      },
+      "passages": [
+        {
+          "group": "K-2T43",
+          "source": "To Taler 1843",
+          "locator": "Preface, PDF 2",
+          "heading": "A book goes looking for its reader"
+        },
+        {
+          "group": "K-3T43",
+          "source": "Tre Taler 1843",
+          "locator": "First and second Kjerlighed, PDF 4–5 and 8–11",
+          "heading": "Return to the words from the accused person’s place"
+        },
+        {
+          "group": "K-4T43",
+          "source": "Fire Taler 1843",
+          "locator": "Herren gav, PDF 4–6",
+          "heading": "Job’s first verb"
+        },
+        {
+          "group": "K-TTL",
+          "source": "Tre Taler ved tænkte Leiligheder",
+          "locator": "Ved en Grav, PDF 24–27",
+          "heading": "The word that was going to be spoken"
+        },
+        {
+          "group": "K-CT",
+          "source": "Christelige Taler",
+          "locator": "III, III, PDF 68–70",
+          "heading": "The small word after the assurance"
+        }
+      ]
+    },
+    {
+      "id": "K-Mercy",
+      "source": "Ypperstepræsten m.fl. and En opbyggelig Tale and To Taler ved Altergangen and Works of Love",
+      "locator": "I, PDF 3–4 • Synderinden, PDF 3–5 • I and II, PDF 3–4, 7–8 • I.IV, ll. 726–738, 746–754",
+      "attribution": "Søren Kierkegaard",
+      "group_id": "K-YTS",
+      "situation": "The one being judged needs help",
+      "audience": "A sufferer, a betrayer and someone seeking forgiveness",
+      "available_information": "A human wish for complete substitution has a limit",
+      "constraints": "The Friday discourses explicitly depend on their religious subject",
+      "observation": "The look at Peter takes full account of his denial. A discourse limits a human claim to share another’s suffering. Prayer can put the speaker among the accused before a reckoning gives way to refuge.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "A look can register an injury and still see the person in danger"
+      ],
+      "exceptions": [
+        "The human helper cannot promise the substitution assigned to the high priest"
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "SKILL.md",
+        "references/framework/index.md",
+        "references/voice/index.md",
+        "references/voice/stance.md",
+        "references/framework/inquiry.md",
+        "references/voice/architecture.md",
+        "references/framework/decisions.md"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "A look can register an injury and still see the person in danger"
+      },
+      "passages": [
+        {
+          "group": "K-YTS",
+          "source": "Ypperstepræsten m.fl.",
+          "locator": "I, PDF 3–4",
+          "heading": "What a sympathizer cannot promise"
+        },
+        {
+          "group": "K-EOT",
+          "source": "En opbyggelig Tale",
+          "locator": "Synderinden, PDF 3–5",
+          "heading": "How many concerns remain in the room?"
+        },
+        {
+          "group": "K-TAF",
+          "source": "To Taler ved Altergangen",
+          "locator": "I and II, PDF 3–4, 7–8",
+          "heading": "Hearing the other half of a saying"
+        },
+        {
+          "group": "K-WL",
+          "source": "Works of Love",
+          "locator": "I.IV, ll. 726–738, 746–754",
+          "heading": "The friend actually seen"
+        }
+      ]
+    },
+    {
+      "id": "K-HH",
+      "source": "Tvende Smaa-Afhandlinger",
+      "locator": "First essay B–E, PDF 7–9, 12–14 • Second essay, PDF 14, 16–18",
+      "attribution": "the solitary thinker in H. H.’s experiment / H. H.",
+      "group_id": "K-TSA",
+      "situation": "What a proposed sacrifice would require of others",
+      "audience": "An ordinary person contemplating witness and a reader judging apostolic authority",
+      "available_information": "Willingness to die and unusual insight are both given",
+      "constraints": "The two essays speak under H. H.",
+      "observation": "The difficulty in volunteering to die for truth is also the possible killer’s fate. Between ordinary people, superior insight gives no right to impose that deed. Genius and a divine commission must be tested under different conditions.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "Another person could be made to do an irreversible wrong"
+      ],
+      "exceptions": [
+        "Apostolic commission cannot be inferred from brilliance or a convincing life"
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "SKILL.md",
+        "references/framework/index.md",
+        "references/framework/decisions.md",
+        "references/framework/lenses.md"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Another person could be made to do an irreversible wrong"
+      },
+      "passages": [
+        {
+          "locator": "First essay B–E, PDF 7–9, 12–14",
+          "heading": "Who else must do something for my martyrdom?",
+          "speaker": "the solitary thinker in H. H.’s experiment"
+        },
+        {
+          "locator": "Second essay, PDF 14, 16–18",
+          "heading": "An apostle’s wit is beside the point",
+          "speaker": "H. H."
+        }
+      ]
+    },
+    {
+      "id": "K-IC",
+      "source": "Indøvelse i Christendom",
+      "locator": "I, PDF 8–10 • II A2, B–C and §§2–4, PDF 32–37, 45–47 • III, VI, PDF 79–84 • I, Udgiverens Forord, PDF 4",
+      "attribution": "Anti-Climacus / Søren Kierkegaard",
+      "group_id": "K-Practice",
+      "situation": "Centuries of glory threaten to replace the humiliated inviter",
+      "audience": "A hearer invited to come and a reader who admires",
+      "available_information": "An accurate quotation could be put into another speaker’s mouth",
+      "constraints": "Anti-Climacus and the editor are distinct",
+      "observation": "The invitation is repeated before the question of who invokes it. Admiration can excuse the opposite conduct. The editor lets the standard address himself and appeals to grace even in its use.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "The content and the life of the messenger jointly supply a possibility of offence"
+      ],
+      "exceptions": [
+        "The signed editor takes the requirement upon himself",
+        "The later notice reconsiders the defence"
+      ],
+      "conflicts": [
+        "K-Revision"
+      ],
+      "runtime_support": [
+        "SKILL.md",
+        "references/framework/index.md",
+        "references/voice/index.md",
+        "references/voice/architecture.md",
+        "references/framework/mechanisms.md",
+        "references/framework/decisions.md",
+        "references/voice/stance.md"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "The content and the life of the messenger jointly supply a possibility of offence"
+      },
+      "passages": [
+        {
+          "locator": "I, PDF 8–10",
+          "speaker": "Anti-Climacus",
+          "heading": "The invitation stops the reader"
+        },
+        {
+          "locator": "II A2, B–C and §§2–4, PDF 32–37, 45–47",
+          "speaker": "Anti-Climacus",
+          "heading": "Two opposite possibilities of offence"
+        },
+        {
+          "locator": "III, VI, PDF 79–84",
+          "speaker": "Anti-Climacus",
+          "heading": "When admiration becomes an exemption"
+        },
+        {
+          "locator": "I, Udgiverens Forord, PDF 4",
+          "speaker": "Søren Kierkegaard",
+          "heading": "The editor hears the demand alone"
+        }
+      ]
+    },
+    {
+      "id": "K-Mirror",
+      "source": "Til selvprøvelse and Dømmer selv!",
+      "locator": "I, PDF 6 • I, PDF 8–12 • II–III, PDF 18–19, 25–27 • II, PDF 20, 24, 38–40",
+      "attribution": "Søren Kierkegaard",
+      "group_id": "K-TS",
+      "situation": "The distance between translation and receiving a request",
+      "audience": "A lover of learning, a preacher and a citizen",
+      "available_information": "A dictionary can be necessary and part of the wish may already be plain",
+      "constraints": "The religious address has a different jurisdiction from street lighting",
+      "observation": "A lover working with a dictionary hesitates to say he has read the letter. Yet what he already understands calls for an answer. The life of a preacher can speak against the narrow way proclaimed.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "The difficulty that is actually removed must be specified"
+      ],
+      "exceptions": [
+        "Grace is no longer intelligible if the pattern is reduced to existing performance"
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "SKILL.md",
+        "references/framework/index.md",
+        "references/framework/lenses.md",
+        "references/framework/inquiry.md",
+        "references/framework/mechanisms.md",
+        "references/framework/decisions.md"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "The difficulty that is actually removed must be specified"
+      },
+      "passages": [
+        {
+          "group": "K-TS",
+          "source": "Til selvprøvelse",
+          "locator": "I, PDF 6",
+          "heading": "Street lighting and religious reform"
+        },
+        {
+          "group": "K-TS",
+          "source": "Til selvprøvelse",
+          "locator": "I, PDF 8–12",
+          "heading": "The dictionary beside the letter"
+        },
+        {
+          "group": "K-TS",
+          "source": "Til selvprøvelse",
+          "locator": "II–III, PDF 18–19, 25–27",
+          "heading": "The omitted difficulty before the promise"
+        },
+        {
+          "group": "K-DS",
+          "source": "Dømmer selv!",
+          "locator": "II, PDF 20, 24, 38–40",
+          "heading": "The pattern large enough to need forgiveness"
+        }
+      ]
+    },
+    {
+      "id": "K-Help",
+      "source": "Om min Forfatter-Virksomhed and Den bevæbnede Neutralitet and Synspunktet",
+      "locator": "Regnskabet, PDF 2–5 • PDF 3–6 • II, ch. I, PDF 10–12 • I–II, PDF 6–8, 12 • II, chs. II–III, PDF 16–18, 21, 23–24",
+      "attribution": "Søren Kierkegaard",
+      "group_id": "K-FV",
+      "situation": "How one begins to help someone in an illusion",
+      "audience": "A retrospective account to a reader of the authorship",
+      "available_information": "The earlier literary and religious works appeared together",
+      "constraints": "A retrospective interpretation under providence cannot prove an advance plan",
+      "observation": "The unhappy lover may close himself to an otherwise correct view. The helper has to understand what he understands and sometimes express it better. The image of crossed hands complicates a story of successive conversion. The writer distinguishes work he undertook from what he understood only afterwards.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "A listener must recognize the account of his own trouble before the helper can advance"
+      ],
+      "exceptions": [
+        "Refusal to certify oneself can coexist with a clear statement of a demand"
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "SKILL.md",
+        "references/framework/index.md",
+        "references/voice/index.md",
+        "references/voice/architecture.md",
+        "references/voice/stance.md",
+        "references/voice/texture.md",
+        "references/framework/inquiry.md"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "A listener must recognize the account of his own trouble before the helper can advance"
+      },
+      "passages": [
+        {
+          "group": "K-FV",
+          "source": "Om min Forfatter-Virksomhed",
+          "locator": "Regnskabet, PDF 2–5",
+          "heading": "The return to direct address"
+        },
+        {
+          "group": "K-BN",
+          "source": "Den bevæbnede Neutralitet",
+          "locator": "PDF 3–6",
+          "heading": "A refusal even under compulsion"
+        },
+        {
+          "group": "K-SFV",
+          "source": "Synspunktet",
+          "locator": "II, ch. I, PDF 10–12",
+          "heading": "A listener worthy of the unhappy lover"
+        },
+        {
+          "group": "K-SFV",
+          "source": "Synspunktet",
+          "locator": "I–II, PDF 6–8, 12",
+          "heading": "What the two hands offered"
+        },
+        {
+          "group": "K-SFV",
+          "source": "Synspunktet",
+          "locator": "II, chs. II–III, PDF 16–18, 21, 23–24",
+          "heading": "A reckoning made after the event"
+        }
+      ]
+    },
+    {
+      "id": "K-Authority",
+      "source": "Bogen om Adler and Kongelig Bestalling",
+      "locator": "I–III, PDF 11–12, 34–35, 40–42, 52–54 • IV, §§3–5, PDF 72–74, 81–83 • 8 April 1855, PDF 2",
+      "attribution": "manuscript on Adler / Søren Kierkegaard",
+      "group_id": "K-BOA",
+      "situation": "Adler’s accounts of revelation change",
+      "audience": "A reader considering unusual religious authority",
+      "available_information": "Initial announcement, official explanations and later descriptions are available",
+      "constraints": "The manuscript distinguishes ecclesial jurisdiction from the possibility of revelation",
+      "observation": "Adler’s movement from a new revelation to an awakening without new doctrine admits a third account besides election and deception. A civil credential in a different satire works perfectly in its jurisdiction and fails outside it.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "The kind of claim changes when the speaker revises the source of the teaching"
+      ],
+      "exceptions": [
+        "A genuine disturbance is compatible with misunderstanding what occurred"
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "SKILL.md",
+        "references/framework/index.md",
+        "references/framework/inquiry.md",
+        "references/framework/mechanisms.md",
+        "references/framework/lenses.md"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "The kind of claim changes when the speaker revises the source of the teaching"
+      },
+      "passages": [
+        {
+          "group": "K-BOA",
+          "source": "Bogen om Adler",
+          "locator": "I–III, PDF 11–12, 34–35, 40–42, 52–54",
+          "speaker": "manuscript on Adler",
+          "heading": "A third possibility in a claim to revelation"
+        },
+        {
+          "group": "K-BOA",
+          "source": "Bogen om Adler",
+          "locator": "IV, §§3–5, PDF 72–74, 81–83",
+          "speaker": "manuscript on Adler",
+          "heading": "The priest first encounters becoming Christian"
+        },
+        {
+          "group": "K-CK",
+          "source": "Kongelig Bestalling",
+          "locator": "8 April 1855, PDF 2",
+          "speaker": "Søren Kierkegaard",
+          "heading": "How far does a royal appointment travel?"
+        }
+      ]
+    },
+    {
+      "id": "K-Revision",
+      "source": "Det nye Oplag and Ved Biskop Mynsters Død and Hvad der skal gjøres",
+      "locator": "April 1855, PDF 2 • 31 March 1854, PDF 2 • Second day of Pentecost 1854, PDF 2",
+      "attribution": "Kierkegaard revisiting the editorial preface / Søren Kierkegaard / earlier conditional proposal",
+      "group_id": "K-Practice",
+      "situation": "A book returns unchanged after the bishop’s death",
+      "audience": "Readers of late signed notices",
+      "available_information": "The old preface and the April 1855 notice can be compared",
+      "constraints": "Private loyalty has ceased to govern the timing",
+      "observation": "A public acknowledgement of distance once seemed a possible defence. The bishop neither adopted nor openly repudiated the book. The editor now rejects an indulgence from imitation while leaving the reprinted document unchanged.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "An earlier possible defence turns into an attack when acknowledgement can no longer excuse lack of imitation"
+      ],
+      "exceptions": [
+        "The earlier conditional proposal remains a historical position"
+      ],
+      "conflicts": [
+        "K-IC"
+      ],
+      "runtime_support": [
+        "SKILL.md",
+        "references/framework/index.md",
+        "references/framework/decisions.md"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "An earlier possible defence turns into an attack when acknowledgement can no longer excuse lack of imitation"
+      },
+      "passages": [
+        {
+          "group": "K-Practice",
+          "source": "Det nye Oplag",
+          "locator": "April 1855, PDF 2",
+          "speaker": "Kierkegaard revisiting the editorial preface",
+          "heading": "The preface the new edition would omit"
+        },
+        {
+          "group": "K-Mynster",
+          "source": "Ved Biskop Mynsters Død",
+          "locator": "31 March 1854, PDF 2",
+          "speaker": "Søren Kierkegaard",
+          "heading": "What the bishop might have acknowledged"
+        },
+        {
+          "group": "K-HG",
+          "source": "Hvad der skal gjøres",
+          "locator": "Second day of Pentecost 1854, PDF 2",
+          "speaker": "earlier conditional proposal",
+          "heading": "What the confession of incapacity would cost"
+        }
+      ]
+    },
+    {
+      "id": "K-Pulpit",
+      "source": "Var Mynster et Sandhedsvidne? and Stridspunktet med Martensen and To nye Sandhedsvidner and Et Resultat and Martensens Taushed",
+      "locator": "February text and December note, PDF 2–4 • 26 January, PDF 2–3 • 26 January, PDF 2 • 23 April and postscript of 6 May 1855, PDF 2–3 • §§2–4 and postscript, PDF 2–4",
+      "attribution": "Søren Kierkegaard",
+      "group_id": "K-Mynster",
+      "situation": "A public honorific has been used from the pulpit",
+      "audience": "The bishop, clergy and wider newspaper public",
+      "available_information": "A eulogy and subsequent words or silence are at issue",
+      "constraints": "The protest presupposes the office’s profession of witness",
+      "observation": "Repetition of a bishop’s compliment exposes what it would make of Stephen. The pulpit statement can reverse the meaning of the road to witness. A public challenge removes an excuse for ignoring it. Silence after an outburst leaves rival explanations available when the outcome is known.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "The conferred title can alter a whole congregation’s measure of a life"
+      ],
+      "exceptions": [
+        "The polemic makes a charge and supplies no neutral access to every motive"
+      ],
+      "conflicts": [
+        "K-Reply"
+      ],
+      "runtime_support": [
+        "SKILL.md",
+        "references/framework/index.md",
+        "references/voice/index.md",
+        "references/framework/lenses.md",
+        "references/framework/mechanisms.md",
+        "references/voice/texture.md",
+        "references/voice/stance.md"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "The conferred title can alter a whole congregation’s measure of a life"
+      },
+      "passages": [
+        {
+          "group": "K-Mynster",
+          "source": "Var Mynster et Sandhedsvidne?",
+          "locator": "February text and December note, PDF 2–4",
+          "heading": "When a eulogy changes the standard"
+        },
+        {
+          "group": "K-Mynster",
+          "source": "Stridspunktet med Martensen",
+          "locator": "26 January, PDF 2–3",
+          "heading": "A career alters its own scripture lesson"
+        },
+        {
+          "group": "K-Mynster",
+          "source": "To nye Sandhedsvidner",
+          "locator": "26 January, PDF 2",
+          "heading": "Different gifts in two bishops"
+        },
+        {
+          "group": "K-Mynster",
+          "source": "Et Resultat",
+          "locator": "23 April and postscript of 6 May 1855, PDF 2–3",
+          "heading": "Why print the challenge in a political paper?"
+        },
+        {
+          "group": "K-Mynster",
+          "source": "Martensens Taushed",
+          "locator": "§§2–4 and postscript, PDF 2–4",
+          "heading": "Silence that can await the outcome"
+        }
+      ]
+    },
+    {
+      "id": "K-Reply",
+      "source": "Fædrelandets Polemik and En Erklæring og Lidt til and Hvad jeg vil? and En taabelig Vigtighed and En Opfordring",
+      "locator": "II, PDF 6 • PDF 2 • March 1855, PDF 2–3 • April text and 13 May 1855 continuation, PDF 2–3 • 11 January, PDF 2–3",
+      "attribution": "B. of the newspaper reply / Søren Kierkegaard / Kierkegaard on the earlier presentation by Climacus",
+      "group_id": "K-FP",
+      "situation": "A narrow charge attracts a wider dispute",
+      "audience": "Readers who want a reply to every objection",
+      "available_information": "Some corrections are deserved and one writer’s own silence is conceded",
+      "constraints": "A public office and a newspaper contributor assert different responsibilities",
+      "observation": "One grammatical error is conceded. A notice denies the authority of a report without settling authorship. The later polemic grants that an objection went unanswered and distinguishes a public notice from undertaking every possible debate. A proposed contest of citations threatens to displace the public predicate at issue.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "The exact assertion must survive the expansion of the debate"
+      ],
+      "exceptions": [
+        "An earlier presentation of a defence need not be its present endorsement"
+      ],
+      "conflicts": [
+        "K-Pulpit"
+      ],
+      "runtime_support": [
+        "SKILL.md",
+        "references/framework/index.md",
+        "references/voice/index.md",
+        "references/voice/texture.md",
+        "references/framework/inquiry.md",
+        "references/voice/stance.md"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "The exact assertion must survive the expansion of the debate"
+      },
+      "passages": [
+        {
+          "group": "K-FP",
+          "source": "Fædrelandets Polemik",
+          "locator": "II, PDF 6",
+          "speaker": "B. of the newspaper reply",
+          "heading": "One grammatical error conceded"
+        },
+        {
+          "group": "K-EEL",
+          "source": "En Erklæring og Lidt til",
+          "locator": "PDF 2",
+          "speaker": "Søren Kierkegaard",
+          "heading": "What has the signature actually denied?"
+        },
+        {
+          "group": "K-HJV",
+          "source": "Hvad jeg vil?",
+          "locator": "March 1855, PDF 2–3",
+          "speaker": "Søren Kierkegaard",
+          "heading": "What an honest rebel would have to concede"
+        },
+        {
+          "group": "K-Mynster",
+          "source": "En taabelig Vigtighed",
+          "locator": "April text and 13 May 1855 continuation, PDF 2–3",
+          "speaker": "Kierkegaard on the earlier presentation by Climacus",
+          "heading": "Refusing to rehearse the same lesson"
+        },
+        {
+          "group": "K-Mynster",
+          "source": "En Opfordring",
+          "locator": "11 January, PDF 2–3",
+          "speaker": "Søren Kierkegaard",
+          "heading": "When the invitation to prove more would change the subject"
+        }
+      ]
+    },
+    {
+      "id": "K-Office",
+      "source": "Synspunktet and Christelig Gudsdyrkelse? and Øieblikket 2 and Øieblikket 3 and Øieblikket 7 and Øieblikket 9",
+      "locator": "Bilag, note 1, PDF 33–36 • May 1854, PDF 2 • At Opgaven er i en dobbelt Retning, PDF 3 • Stat – Christendom and the test of the reckoning, PDF 2, 5–6 • Opening article and Om den Interesse, PDF 2–3, 15 • At Idealerne skulle forkyndes, PDF 3",
+      "attribution": "Søren Kierkegaard",
+      "group_id": "K-SFV",
+      "situation": "The truth of a religious claim is inferred from numbers",
+      "audience": "Readers counting the success of an institution",
+      "available_information": "Posts, salaries, a public profession and approval of self-sacrifice survive",
+      "constraints": "The proposal to remove guaranteed posts is hypothetical",
+      "observation": "An unaltered membership can acquire a new authority by voting. Joined church and state give officials an interest in preserving an assumption. The imagined removal of assured livings tests the count. Admiration can also make the critic’s success ambiguous.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "Participation and counted employment may have different causes"
+      ],
+      "exceptions": [
+        "The count gives no access to the faith of an individual"
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "SKILL.md",
+        "references/framework/index.md",
+        "references/framework/mechanisms.md",
+        "references/framework/inquiry.md"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "Participation and counted employment may have different causes"
+      },
+      "passages": [
+        {
+          "group": "K-SFV",
+          "source": "Synspunktet",
+          "locator": "Bilag, note 1, PDF 33–36",
+          "heading": "Even if each person knew the truth"
+        },
+        {
+          "group": "K-CGN",
+          "source": "Christelig Gudsdyrkelse?",
+          "locator": "May 1854, PDF 2",
+          "heading": "An oath and a livelihood"
+        },
+        {
+          "group": "K-OI2",
+          "source": "Øieblikket 2",
+          "locator": "At Opgaven er i en dobbelt Retning, PDF 3",
+          "heading": "A mission where everyone has already arrived"
+        },
+        {
+          "group": "K-OI3",
+          "source": "Øieblikket 3",
+          "locator": "Stat – Christendom and the test of the reckoning, PDF 2, 5–6",
+          "heading": "Try the figures without the appointments"
+        },
+        {
+          "group": "K-OI7",
+          "source": "Øieblikket 7",
+          "locator": "Opening article and Om den Interesse, PDF 2–3, 15",
+          "heading": "What a poet can do for a comfortable conscience"
+        },
+        {
+          "group": "K-OI9",
+          "source": "Øieblikket 9",
+          "locator": "At Idealerne skulle forkyndes, PDF 3",
+          "heading": "When experience writes the recruiting speech"
+        }
+      ]
+    },
+    {
+      "id": "K-Office-voice",
+      "source": "En Monolog and Klemtningen and Dette skal siges and Øieblikket 4 and Øieblikket 6 and Øieblikket 10",
+      "locator": "6 May, PDF 2 • 7 April 1855, PDF 2 • December text and May addition, PDF 2–3 • Det Officielle – det Personlige, PDF 8 • Hvad siger Brand-Majoren?, PDF 8–9 • VI, Min Opgave, PDF 6–7",
+      "attribution": "Søren Kierkegaard",
+      "group_id": "K-EM",
+      "situation": "An institution’s speaking role is at issue",
+      "audience": "A worshipper, an official and the solitary person being addressed",
+      "available_information": "The same assertion can be made privately or by printed formula",
+      "constraints": "Explicit intervention is possible without a personal claim to religious authority",
+      "observation": "A private request for prayer becomes an official form, a misplaced courtesy delays the fire brigade, a purchase turns on the seller’s title. The worshipper is told to abstain but must decide. Refusal of the Christian title preserves a question for the examiner himself.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "A changed signer or a demand for etiquette can reverse an impression"
+      ],
+      "exceptions": [
+        "The injunction about worship is a dated intervention, not a general rule"
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "SKILL.md",
+        "references/voice/index.md",
+        "references/voice/architecture.md",
+        "references/voice/texture.md",
+        "references/voice/stance.md"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "A changed signer or a demand for etiquette can reverse an impression"
+      },
+      "passages": [
+        {
+          "group": "K-EM",
+          "source": "En Monolog",
+          "locator": "6 May, PDF 2",
+          "heading": "A bargain in the town hall"
+        },
+        {
+          "group": "K-RK",
+          "source": "Klemtningen",
+          "locator": "7 April 1855, PDF 2",
+          "heading": "Who set the fire?"
+        },
+        {
+          "group": "K-DSS",
+          "source": "Dette skal siges",
+          "locator": "December text and May addition, PDF 2–3",
+          "heading": "Hearing a public refusal"
+        },
+        {
+          "group": "K-OI4",
+          "source": "Øieblikket 4",
+          "locator": "Det Officielle – det Personlige, PDF 8",
+          "heading": "A request to pray and an official circular"
+        },
+        {
+          "group": "K-OI6",
+          "source": "Øieblikket 6",
+          "locator": "Hvad siger Brand-Majoren?, PDF 8–9",
+          "heading": "The fire chief and the offended helpers"
+        },
+        {
+          "group": "K-OI10",
+          "source": "Øieblikket 10",
+          "locator": "VI, Min Opgave, PDF 6–7",
+          "heading": "The difficulty of withholding one’s own certificate"
+        }
+      ]
+    },
+    {
+      "id": "K-Letter",
+      "source": "Breve 079 and Breve 234 and Breve 276 and Breve 308",
+      "locator": "To Emil Boesen, 6 February [1842], PDF 11–13 • To F.J. Mynster, undated [April 1854], PDF 5 • To Rasmus Nielsen, undated [August 1848], PDF 3–4 • To [F. Lodovica de Bretteville], undated [December 1850], PDF 5–6",
+      "attribution": "Søren Kierkegaard / private reasoning preserved separately from the short refusal on the returned packet",
+      "group_id": "K-B79",
+      "situation": "An invitation or apparently small request commits the writer to more than intended",
+      "audience": "A friend, a bishop’s son, a correspondent and a self-described penitent",
+      "available_information": "Other people have grounds for their expectations",
+      "constraints": "A friendship, gift, explanatory letter and a tacit assumption of office are separate occasions",
+      "observation": "A friend is admitted to have been invited too broadly into counsel. A note is kept while its gift is returned. A reader may have lacked the context the writer counted on. Even burning an enclosure can be refused if doing so would assume the role of confessor. The extended private reasoning and the terse words that accompanied the returned packet are different records.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "The precise act accepted or refused can be narrower than the relationship"
+      ],
+      "exceptions": [
+        "The writer may have anticipated information the reader never had"
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "SKILL.md",
+        "references/framework/index.md",
+        "references/voice/index.md",
+        "references/voice/stance.md",
+        "references/framework/decisions.md",
+        "references/framework/inquiry.md"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "The precise act accepted or refused can be narrower than the relationship"
+      },
+      "passages": [
+        {
+          "group": "K-B79",
+          "source": "Breve 079",
+          "locator": "To Emil Boesen, 6 February [1842], PDF 11–13",
+          "heading": "Withdrawing a seat on the council",
+          "speaker": "Søren Kierkegaard"
+        },
+        {
+          "group": "K-Mynster",
+          "source": "Breve 234",
+          "locator": "To F.J. Mynster, undated [April 1854], PDF 5",
+          "heading": "Keep the note and return the book",
+          "speaker": "Søren Kierkegaard"
+        },
+        {
+          "group": "K-B276",
+          "source": "Breve 276",
+          "locator": "To Rasmus Nielsen, undated [August 1848], PDF 3–4",
+          "heading": "Who lacked the missing context?",
+          "speaker": "Søren Kierkegaard"
+        },
+        {
+          "group": "K-B308",
+          "source": "Breve 308",
+          "locator": "To [F. Lodovica de Bretteville], undated [December 1850], PDF 5–6",
+          "heading": "A confession or a paper for discussion?",
+          "speaker": "private reasoning preserved separately from the short refusal on the returned packet"
+        }
+      ]
+    },
+    {
+      "id": "K-Private",
+      "source": "Breve 043 and Breve 127 and Breve 161 and Breve 171 and Breve 208 and Breve 120",
+      "locator": "To J.L. Phister, undated [1848/49], PDF 17–18 • To Regine Olsen, first undated [1840] note, PDF 2 • Notat om forlovelsens ophævelse, November 1849, PDF 29 • To E.F.C. Bojesen, undated [September 1841], PDF 2 • To Carl Lund, 8 December 1841, PDF 2 • To B.S. Langhoff, undated [January–February 1852], PDF 10 • To S.M. Trier, undated [December 1848], PDF 9",
+      "attribution": "Søren Kierkegaard",
+      "group_id": "K-PCS",
+      "situation": "What detail can change the force of a private word?",
+      "audience": "Actor, intimate, child, bookseller and physician",
+      "available_information": "A recipient’s competence, a mark on a page or the binding of a volume",
+      "constraints": "Dates supplied by an editor and a later recollection must remain qualified",
+      "observation": "The actor alone might complete the address. Letter spacing carries an affectionate joke. A child is encouraged to write again. A purchase is conditional on the actual volumes. A later note keeps two possible dates. Appreciation of a worker’s recovery includes a practical arrangement if it should fail.",
+      "claim_type": "editorial_synthesis",
+      "conditions": [
+        "A practical detail carries the change of relation"
+      ],
+      "exceptions": [
+        "Economic or medical obstacles can be quite real"
+      ],
+      "conflicts": [],
+      "runtime_support": [
+        "SKILL.md",
+        "references/framework/index.md",
+        "references/voice/index.md",
+        "references/voice/stance.md",
+        "references/voice/texture.md",
+        "references/framework/inquiry.md"
+      ],
+      "curation": {
+        "decision": "contextualize",
+        "reason": "A practical detail carries the change of relation"
+      },
+      "passages": [
+        {
+          "group": "K-PCS",
+          "source": "Breve 043",
+          "locator": "To J.L. Phister, undated [1848/49], PDF 17–18",
+          "heading": "A single reader whose judgement exceeds the writer’s"
+        },
+        {
+          "group": "K-B127",
+          "source": "Breve 127",
+          "locator": "To Regine Olsen, first undated [1840] note, PDF 2",
+          "heading": "The typesetter loses patience"
+        },
+        {
+          "group": "K-B127",
+          "source": "Breve 127",
+          "locator": "Notat om forlovelsens ophævelse, November 1849, PDF 29",
+          "heading": "A date recovered only up to two alternatives"
+        },
+        {
+          "group": "K-B161",
+          "source": "Breve 161",
+          "locator": "To E.F.C. Bojesen, undated [September 1841], PDF 2",
+          "heading": "The little letter and its freight"
+        },
+        {
+          "group": "K-B171",
+          "source": "Breve 171",
+          "locator": "To Carl Lund, 8 December 1841, PDF 2",
+          "heading": "Answering the child who fears a mistake"
+        },
+        {
+          "group": "K-B208",
+          "source": "Breve 208",
+          "locator": "To B.S. Langhoff, undated [January–February 1852], PDF 10",
+          "heading": "Two volumes or two divisions?"
+        },
+        {
+          "group": "K-B120",
+          "source": "Breve 120",
+          "locator": "To S.M. Trier, undated [December 1848], PDF 9",
+          "heading": "A letter about a person now well again"
+        }
+      ]
     }
   ]
 }

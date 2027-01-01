@@ -3,35 +3,30 @@
   "structure_revision": 2,
   "run_id": null,
   "mode": "standard",
-  "timestamp": 1798337509.519644,
-  "delivery_status": "candidate",
-  "summary": "The sickbed is an invented circumstance that may defeat the suspicion of postponement. It applies the rule on revising a reading when the other person corrects it. The editorial comparison used a group announcing that it had acted. The response should change if a collective act actually occurred. A textual follow-up should distinguish the account in Two Ages from the pseudonymous writings and the new illustration.",
+  "timestamp": 1798780606.470836,
+  "delivery_status": "standard_accepted",
+  "summary": "The 92 Danish texts and nine English volumes distinguish the Judge’s letter from the sermon he forwards and the sent refusal in Breve 308 from the much longer private grounds. The second part of Either/Or is available only in abridgement. Two letters break off. The Danish core and indexes support English by default, with Danish for questions in Danish.",
+  "delivery_basis": "source_grounded",
+  "source_grounded_status": "standard_accepted",
   "runtime_error": null,
-  "runtime_hash": "sha256:db8c1f0e9b3ee3e6063e3c8596bd72af6b6457e6bec253f5d1a8c9c80d0427d9",
+  "runtime_hash": "sha256:58559e3bd85b4685fc3dc3259a6fd94f48969c49f0a2ea5876baf6227807a670",
   "module_hashes": {
-    "SKILL.md": "sha256:ad060c1e25f4da9c558e56fb425687f4a57bab8e09ccb7695bcedda55b7a3e0a",
-    "references/clusters/source-map.md": "sha256:0324f58a5ffb0ddb04f9beef03d4492fb74610bb15b297ecaad698ebe4b481c9",
-    "references/frameworks.md": "sha256:b7284835fe39d14dc78bdbc110e75a6d320bb0d91e11f6e271e5d0b533da0fc6",
-    "references/registers/concept-of-anxiety.md": "sha256:c4d69f31ef562e3d1611d62f11ae453cc314289842dcb425ca5ff0cba95d23fa",
-    "references/registers/either-or-I-A.md": "sha256:821c31676ffb8f6c04c7e3870d9fd6eb222af6a0a773d9311c9f8b8931a2ba72",
-    "references/registers/either-or-II-B.md": "sha256:fcfb2c3a4231d97aed30e27005063121d82b82da0dbd0b49997d3dfc032ff036",
-    "references/registers/fear-and-trembling.md": "sha256:8084d148e3fac6a82983953d8cf06f297af15210fe0c6b5b3b4661b534fde50d",
-    "references/registers/johannes-climacus.md": "sha256:9caec2e28510a3806cbc590b1f032ce63d1d573a83062486b80e180e83e0acbc",
-    "references/registers/philosophical-fragments.md": "sha256:e2b8b74925c15194482f4b11a06dc42b38e3336a50a6c3183ba260e8eb18a710",
-    "references/registers/seducers-diary.md": "sha256:f6ed838c078fbdf1c9ec813fa026e37a509fd0cc02bcdad24da921744a367ded",
-    "references/registers/sickness-unto-death.md": "sha256:3c7f669396ef469f846bee5132d89e52feabaf52350ba510fb15fb92f9253b2a",
-    "references/registers/two-ages.md": "sha256:a196e276f787a9423de107cd13e8debda0f9cc10a92bbf3abfd1899d1b0616b4",
-    "references/registers/works-of-love.md": "sha256:fb12160dca3f1c7adadab2c186df9a739b6e05415f95aafd3caf3fdfce8963a7",
-    "references/voice.md": "sha256:6554883847915db4c0a15b5baed08337a758505ac02b57ce81f337dc919f5da1"
+    "SKILL.md": "sha256:b466579400038acc400e89e0e8e516fe1a8ae887ddebc7809e2cf83cb20d37c4",
+    "references/framework/decisions.md": "sha256:a5943def944ca01681e5220b04e8de7c9438c35ced8a8e9428cfa29004ffa484",
+    "references/framework/index.md": "sha256:e1f54fc2fbb4440bbdd596ef7ee22becc3c6982b755e2287d1d7c304cb1ef702",
+    "references/framework/inquiry.md": "sha256:489078aa91a4f93cca0bb362e7698ce677ecb0956b88d03e9ff75b78ecf95b6a",
+    "references/framework/lenses.md": "sha256:bbc9762be35a6fe80b1f126e4d43bcc8bdf3dcd241414047ec711ba14162102c",
+    "references/framework/mechanisms.md": "sha256:f6ddff44c0d09f5b29cddab0cb14f01b4c10c868264e39900378a257daa36261",
+    "references/voice/architecture.md": "sha256:ed35344bbf67f3c04b0a5a5ad9f1ffd1a719e666ddb2ba8f581eb811f1d5547c",
+    "references/voice/index.md": "sha256:080fabc705174311eafbb50ed44524a6e7a6297cc348368cf1bdc175747f3b03",
+    "references/voice/stance.md": "sha256:1f64e2779924acf23f453082b36585b221f59cf10b50c290a726d9aa256580e6",
+    "references/voice/texture.md": "sha256:1d900135e6c07217981a21d3699f78c63c661f5bbbd97104f668b89be3056e5a"
   },
-  "revision": {
-    "baseline": "4511c1f17cf932ea2495515babe1e45c87b2d91d",
-    "tool": "8cfd4a0382e6806d013d8375fae9e848ea3634ab"
-  },
+  "revision": null,
   "hashes": null,
   "gates": {
     "package": "passed",
-    "source": "inconclusive",
+    "source": "passed",
     "machine_recognition": "not_run"
   },
   "package_checks": {
@@ -64,7 +59,7 @@
         "check": "S3",
         "level": "error",
         "ok": true,
-        "detail": "references/, voice.md, and frameworks.md present",
+        "detail": "fixed indexes present",
         "effective_level": "error"
       },
       {
@@ -73,13 +68,6 @@
         "ok": true,
         "detail": "transworld-identity/provenance.md present outside .agents/",
         "effective_level": "error"
-      },
-      {
-        "check": "S4",
-        "level": "warn",
-        "ok": true,
-        "detail": "transworld-identity/episodic.md present",
-        "effective_level": "warn"
       },
       {
         "check": "S5",
@@ -92,7 +80,7 @@
         "check": "S6",
         "level": "warn",
         "ok": true,
-        "detail": "cluster modules directory is references/clusters/",
+        "detail": "fixed framework and voice files",
         "effective_level": "warn"
       },
       {
@@ -152,17 +140,17 @@
         "effective_level": "error"
       },
       {
-        "check": "C6",
+        "check": "Q1",
         "level": "error",
         "ok": true,
-        "detail": "all cNN citations resolve to a module",
+        "detail": "Works inspected 102 (full 102, partial 0) | contributing 102 | fixed depth files 7. Structural trace only. Meaning, speaker and reading accuracy require editorial review.",
         "effective_level": "error"
       },
       {
         "check": "L1",
         "level": "warn",
-        "ok": false,
-        "detail": "possible second-person/imperative line(s): 192",
+        "ok": true,
+        "detail": "no second-person or bare-English-imperative lines found",
         "effective_level": "warn"
       },
       {
@@ -176,7 +164,7 @@
         "check": "L3",
         "level": "error",
         "ok": true,
-        "detail": "episodic.md exceeds near-empty floor",
+        "detail": "optional episode material uses the active source record",
         "effective_level": "error"
       },
       {
@@ -187,53 +175,85 @@
         "effective_level": "error"
       }
     ],
-    "errors": 0,
-    "warnings": 1,
-    "verdict": "PASS"
-  },
-  "source_review": {
-    "summary": "The sickbed is an invented circumstance that may defeat the suspicion of postponement. It applies the rule on revising a reading when the other person corrects it. The editorial comparison used a group announcing that it had acted. The response should change if a collective act actually occurred. A textual follow-up should distinguish the account in Two Ages from the pseudonymous writings and the new illustration.",
-    "reviewer": "Codex, incremental editorial review",
-    "reviewed_all_core_claims": false,
-    "revision": {
-      "baseline": "4511c1f17cf932ea2495515babe1e45c87b2d91d",
-      "tool": "8cfd4a0382e6806d013d8375fae9e848ea3634ab"
+    "question_map": {
+      "mode": "fixed",
+      "inspected": 102,
+      "full": 102,
+      "partial": 0,
+      "contributing": 102,
+      "modules": 7
     },
-    "limitations": [
-      "Editorial review of two additions against the existing reconstruction. No new examination of primary editions or independent recognition test.",
-      "The review covers only the new conversation instructions and illustration. Earlier source assessments remain tied to their own inputs."
-    ],
-    "previous_review": "history/pre-conversation-2026-12-27/validation.json",
-    "source_checks": [
+    "size_counter": "token_count.py heuristic, defaults, whole files",
+    "size_advisories": [
       {
-        "claim": "What does being free mean here?",
-        "outcome": "passed",
-        "assessment": "The sickbed is an invented circumstance that may defeat the suspicion of postponement. It applies the rule on revising a reading when the other person corrects it. The editorial comparison used a group announcing that it had acted. The response should change if a collective act actually occurred. A textual follow-up should distinguish the account in Two Ages from the pseudonymous writings and the new illustration.",
-        "condition_or_exception": "The dialogue is an editorial illustration. Only checked words or events may be attributed to the historical speaker.",
-        "dependencies": {
-          "SKILL.md": "sha256:ad060c1e25f4da9c558e56fb425687f4a57bab8e09ccb7695bcedda55b7a3e0a",
-          "references/voice.md": "sha256:6554883847915db4c0a15b5baed08337a758505ac02b57ce81f337dc919f5da1",
-          "references/frameworks.md": "sha256:b7284835fe39d14dc78bdbc110e75a6d320bb0d91e11f6e271e5d0b533da0fc6"
-        },
-        "evidence_ids": [],
-        "implementation_safeguard": true,
-        "core_paragraph_sha256": "acfd98ee24bda3a4953f9e3fcbca9a8c70a37377422dd60aa22fc1c8d68e20df"
+        "file": "SKILL.md",
+        "tokens_est": 5571.83,
+        "review_point": 5000
       },
       {
-        "claim": "Conversational use of evidence",
-        "outcome": "passed",
-        "assessment": "Let the person's own phrase remain audible through the reply. Resist announcing\nthe chosen register, staging a procession of pseudonyms or explaining what a\nKierkegaardian would diagnose. Several texts can sharpen a single question\nwithout agreeing about it. Preserve necessary citations. When the reader asks\nwho says this, identify the literary speaker and the checked passage, distinguish\nyour present application and set out competing voices separately when requested.",
-        "condition_or_exception": "These are implementation instructions. Attribution questions require a separate check of the cited material.",
-        "dependencies": {
-          "SKILL.md": "sha256:ad060c1e25f4da9c558e56fb425687f4a57bab8e09ccb7695bcedda55b7a3e0a",
-          "references/voice.md": "sha256:6554883847915db4c0a15b5baed08337a758505ac02b57ce81f337dc919f5da1",
-          "references/frameworks.md": "sha256:b7284835fe39d14dc78bdbc110e75a6d320bb0d91e11f6e271e5d0b533da0fc6"
-        },
-        "evidence_ids": [],
-        "implementation_safeguard": true,
-        "core_paragraph_sha256": "d650e0c298b0a44c71ce0b56e2168e0d34a317a15b8ce508b23d3d03c21f5a8c"
+        "file": "references/framework/decisions.md",
+        "tokens_est": 57970.6,
+        "review_point": 10000
+      },
+      {
+        "file": "references/framework/inquiry.md",
+        "tokens_est": 90216.47,
+        "review_point": 10000
+      },
+      {
+        "file": "references/framework/lenses.md",
+        "tokens_est": 64335.23,
+        "review_point": 10000
+      },
+      {
+        "file": "references/framework/mechanisms.md",
+        "tokens_est": 59918.57,
+        "review_point": 10000
+      },
+      {
+        "file": "references/voice/architecture.md",
+        "tokens_est": 56271.67,
+        "review_point": 10000
+      },
+      {
+        "file": "references/voice/stance.md",
+        "tokens_est": 56552.53,
+        "review_point": 10000
+      },
+      {
+        "file": "references/voice/texture.md",
+        "tokens_est": 61588.5,
+        "review_point": 10000
       }
-    ]
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "verdict": "PASS",
+    "load_estimates": {
+      "standing_tokens_est": 10832.16
+    }
+  },
+  "source_review": {
+    "kind": "source_note",
+    "summary": "The 92 Danish texts and nine English volumes distinguish the Judge’s letter from the sermon he forwards and the sent refusal in Breve 308 from the much longer private grounds. The second part of Either/Or is available only in abridgement. Two letters break off. The Danish core and indexes support English by default, with Danish for questions in Danish.",
+    "reviewer": "Edition editor",
+    "limitations": [],
+    "inputs": {
+      "SKILL.md": "sha256:44eb423828b71c4b8ecfde4c0399342de031cf957cdb9dbaec41bf506d3316bb",
+      "references/framework/decisions.md": "sha256:29334b39c0b88b4916647510c559d9f566388762e2bee18aba04e7608f35d8b5",
+      "references/framework/index.md": "sha256:57fe4d54fc63665c213f4ad79269a3d39a35c71f05c2e5f2f805bcc2e0e65ba9",
+      "references/framework/inquiry.md": "sha256:fae7411e042a1da033809cd3b10727ef06500a2c99d495dba39fb29c1b5c283c",
+      "references/framework/lenses.md": "sha256:25c2a9743208c30b4660699cb507ca3fe2b5d9a4a66abfa3f12ff4a8fbc7afe5",
+      "references/framework/mechanisms.md": "sha256:d38225bf2c7702fc7b32ec4e015fb415bcf5ca1ba2a25a34a59dfacc47f48c15",
+      "references/voice/architecture.md": "sha256:b5a71ebcaf66df0660334e22fc1d099b3801795d57f3d345e9833e8d687c4e9d",
+      "references/voice/index.md": "sha256:7f7f21e780c2cce019744a0c8f53861b21de29628e36e590bafe100fce2e5982",
+      "references/voice/stance.md": "sha256:053e0f8ebcd93f95e8c040c49af374ecaab4d7f7edc11019324c3d1c1b554acb",
+      "references/voice/texture.md": "sha256:333495e777dc2cea372228a014e46a621453931013b1f4b7f6371c5f82c45696",
+      "transworld-identity/scope.md": "sha256:bfaee94128e6518b27ab2ed0b7f8443d5ed2d99fd0f142ddaa41141de5738cf1",
+      "transworld-identity/provenance.md": "sha256:764512b98f367824369ca8794589441b784489b87fa47ed7ecfe9f60a9fc6c13",
+      "transworld-identity/question-map.json": "sha256:a87942ee7b8ca6c3a70551e5fb8062ab42eada38c5e3d2cbe7e5231e2c1d1a9f"
+    },
+    "note_hash": "sha256:dd47f0a8caaca9f1209115fc0846e27588106ce17f829f1d6e24d2568bce2ae8"
   },
   "recognition": {
     "outcome": "not_run",
@@ -241,29 +261,13 @@
   },
   "assessment_records": {},
   "assessment_errors": [],
-  "budget": {
-    "budget": 0,
-    "consumed": 0,
-    "remaining": 0,
-    "calls": [],
-    "deadline": 1798338109.402789,
-    "repair_pass": 0,
-    "reuse_lineage": []
-  },
+  "budget": {},
   "research": {
     "assessed": false,
     "outcome": "not_run"
   },
-  "claim": "Candidate; required acceptance is incomplete, failed or inconclusive.",
+  "claim": "Package intact. The editor records source support within the stated scope.",
   "limitations": [
-    "Editorial review of two additions against the existing reconstruction. No new examination of primary editions or independent recognition test.",
-    "The review covers only the new conversation instructions and illustration. Earlier source assessments remain tied to their own inputs.",
-    "Machine recognition is not a calibrated probability of human acceptance; generic control does not establish added value over a minimal persona prompt."
-  ],
-  "previous_validation": "history/pre-conversation-2026-12-27/validation.json",
-  "structure_migration": {
-    "record": "structure-revision-2.json",
-    "evaluation_calls": 0,
-    "recognition_plan": "No runnable revision-2 plan or frozen recognition run exists. Retained prepared designs are historical unexecuted drafts; request reuse requires a complete future input comparison."
-  }
+    "This edition records editorial support. Any previous trials remain historical, with their original inputs."
+  ]
 }

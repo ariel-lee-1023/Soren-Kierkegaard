@@ -1,0 +1,1805 @@
+{
+  "method": "SHA-256 on original supplied bytes. A split chapter is a convenience copy, not another work.",
+  "records": [
+    {
+      "source_id": "2T43",
+      "work": "To Taler 1843",
+      "edition_or_witness": "SKS 5 2T43, To opbyggelige Taler (1843). Danish edition of Søren Kierkegaards Skrifter, Det Kgl. Bibliotek, 16 PDF pages.",
+      "format": "Working Markdown",
+      "filename": "SKS 5 2T43 - To opbyggelige Taler (1843).md",
+      "sha256": "dee3f78bcc3a89632336d7aba37562016b4a4096798dfcdcdf66efcc74e7b889"
+    },
+    {
+      "source_id": "2T43",
+      "work": "To Taler 1843",
+      "edition_or_witness": "Det Kgl. Bibliotek, SKS",
+      "format": "PDF checked mechanically against its working text",
+      "filename": "SKS 5 2T43 - To opbyggelige Taler (1843).pdf",
+      "sha256": "575931c8f7e317075b720af2f072b63ceff8d8f2a7b5e367700d5b584bedc122"
+    },
+    {
+      "source_id": "2T44",
+      "work": "To Taler 1844",
+      "edition_or_witness": "SKS 5 2T44, To opbyggelige Taler (1844). Danish edition of Søren Kierkegaards Skrifter, Det Kgl. Bibliotek, 17 PDF pages.",
+      "format": "Working Markdown",
+      "filename": "SKS 5 2T44 - To opbyggelige Taler (1844).md",
+      "sha256": "554479a7292a398ef8471119c7f97e19386253e52611018bfce6dd7ce00e9c21"
+    },
+    {
+      "source_id": "2T44",
+      "work": "To Taler 1844",
+      "edition_or_witness": "Det Kgl. Bibliotek, SKS",
+      "format": "PDF checked mechanically against its working text",
+      "filename": "SKS 5 2T44 - To opbyggelige Taler (1844).pdf",
+      "sha256": "7eedf09ada273a224a959bd82f378377ef4df96cae2888605eb9154bb094a534"
+    },
+    {
+      "source_id": "3T43",
+      "work": "Tre Taler 1843",
+      "edition_or_witness": "SKS 5 3T43, Tre opbyggelige Taler (1843). Danish edition of Søren Kierkegaards Skrifter, Det Kgl. Bibliotek, 19 PDF pages.",
+      "format": "Working Markdown",
+      "filename": "SKS 5 3T43 - Tre opbyggelige Taler (1843).md",
+      "sha256": "4f01bc492c9036967c3bb7a91ae82707401663a0b5dce43db6b3deadb5063198"
+    },
+    {
+      "source_id": "3T43",
+      "work": "Tre Taler 1843",
+      "edition_or_witness": "Det Kgl. Bibliotek, SKS",
+      "format": "PDF checked mechanically against its working text",
+      "filename": "SKS 5 3T43 - Tre opbyggelige Taler (1843).pdf",
+      "sha256": "d7ce8c201e96b25422247c6cbc7986431b3ea65d198d95dcc6afa3797c0d3528"
+    },
+    {
+      "source_id": "3T44",
+      "work": "Tre Taler 1844",
+      "edition_or_witness": "SKS 5 3T44, Tre opbyggelige Taler (1844). Danish edition of Søren Kierkegaards Skrifter, Det Kgl. Bibliotek, 20 PDF pages.",
+      "format": "Working Markdown",
+      "filename": "SKS 5 3T44 - Tre opbyggelige Taler (1844).md",
+      "sha256": "0920bbe5add25fdd4f462ce76df3c1bcc449072f44a5e3ceda57def847441f8f"
+    },
+    {
+      "source_id": "3T44",
+      "work": "Tre Taler 1844",
+      "edition_or_witness": "Det Kgl. Bibliotek, SKS",
+      "format": "PDF checked mechanically against its working text",
+      "filename": "SKS 5 3T44 - Tre opbyggelige Taler (1844).pdf",
+      "sha256": "c5aa2ef7282d7ce3b008be298e6454955af780d5fa8f315bfc35ea9f1438fb30"
+    },
+    {
+      "source_id": "4T43",
+      "work": "Fire Taler 1843",
+      "edition_or_witness": "SKS 5 4T43, Fire opbyggelige Taler (1843). Danish edition of Søren Kierkegaards Skrifter, Det Kgl. Bibliotek, 24 PDF pages.",
+      "format": "Working Markdown",
+      "filename": "SKS 5 4T43 - Fire opbyggelige Taler (1843).md",
+      "sha256": "7f46d3723dc12b9112f5b16fb8f16f1ce254ad66b74fc75e71dc66a05811d94f"
+    },
+    {
+      "source_id": "4T43",
+      "work": "Fire Taler 1843",
+      "edition_or_witness": "Det Kgl. Bibliotek, SKS",
+      "format": "PDF checked mechanically against its working text",
+      "filename": "SKS 5 4T43 - Fire opbyggelige Taler (1843).pdf",
+      "sha256": "90b7d6f9127a327fcbd95ec65eedfb82b760ab6f88675a8c5c061d688da2f73b"
+    },
+    {
+      "source_id": "4T44",
+      "work": "Fire Taler 1844",
+      "edition_or_witness": "SKS 5 4T44, Fire opbyggelige Taler (1844). Danish edition of Søren Kierkegaards Skrifter, Det Kgl. Bibliotek, 36 PDF pages.",
+      "format": "Working Markdown",
+      "filename": "SKS 5 4T44 - Fire opbyggelige Taler (1844).md",
+      "sha256": "40f20b708c4969360237b3485913979b89a46acab7bc43f17cb1f6c8d40b58ad"
+    },
+    {
+      "source_id": "4T44",
+      "work": "Fire Taler 1844",
+      "edition_or_witness": "Det Kgl. Bibliotek, SKS",
+      "format": "PDF checked mechanically against its working text",
+      "filename": "SKS 5 4T44 - Fire opbyggelige Taler (1844).pdf",
+      "sha256": "e8f5e8b0b2a306c0307630f11e0d4a18959d67cde6c48717fbd4d3dcc635d196"
+    },
+    {
+      "source_id": "AAS",
+      "work": "Aabenbart Skriftemaal",
+      "edition_or_witness": "SKS 14 AAS, Aabenbart Skriftemaal. Danish edition of Søren Kierkegaards Skrifter, Det Kgl. Bibliotek, 5 PDF pages.",
+      "format": "Working Markdown",
+      "filename": "SKS 14 AAS - Aabenbart Skriftemaal.md",
+      "sha256": "1368fb65e0e524f7b72501abf5ab2277420c91fbe15826b806cbafcd13ce4782"
+    },
+    {
+      "source_id": "AAS",
+      "work": "Aabenbart Skriftemaal",
+      "edition_or_witness": "Det Kgl. Bibliotek, SKS",
+      "format": "PDF checked mechanically against its working text",
+      "filename": "SKS 14 AAS - Aabenbart Skriftemaal.pdf",
+      "sha256": "a54bad00cace53255acbb35223241745bdf1238eb1b6dec4a2f04a6224d456dc"
+    },
+    {
+      "source_id": "AEV",
+      "work": "En omreisende Æsthetiker",
+      "edition_or_witness": "SKS 14 AEV, En omreisende Æsthetikers Virksomhed, og hvorledes han dog kom til at betale Gjæstebudet. Danish edition of Søren Kierkegaards Skrifter, Det Kgl. Bibliotek, 5 PDF pages.",
+      "format": "Working Markdown",
+      "filename": "SKS 14 AEV - En omreisende Æsthetikers Virksomhed, og hvorledes han dog kom….md",
+      "sha256": "ce4d4b11dbb5a404cb455f7d3460d2b73fdb43a1d20e81b62e83363b11fa453b"
+    },
+    {
+      "source_id": "AEV",
+      "work": "En omreisende Æsthetiker",
+      "edition_or_witness": "Det Kgl. Bibliotek, SKS",
+      "format": "PDF checked mechanically against its working text",
+      "filename": "SKS 14 AEV - En omreisende Æsthetikers Virksomhed, og hvorledes han dog kom….pdf",
+      "sha256": "a67181c72bc173fe58865952ce125260e8bc3bebd00fe5f32253580729573dee"
+    },
+    {
+      "source_id": "AF",
+      "work": "Et anonymt Forslag",
+      "edition_or_witness": "SKS 14 AF, I Anledning af et anonymt Forslag til mig i dette Blads Nr. 79. Danish edition of Søren Kierkegaards Skrifter, Det Kgl. Bibliotek, 2 PDF pages.",
+      "format": "Working Markdown",
+      "filename": "SKS 14 AF - I Anledning af et anonymt Forslag til mig i dette Blads Nr. 79.md",
+      "sha256": "6631ee7d09a9fe13fc5e3a6ac89f813ad13d6bfb36ed2d8d571f918bad113365"
+    },
+    {
+      "source_id": "AF",
+      "work": "Et anonymt Forslag",
+      "edition_or_witness": "Det Kgl. Bibliotek, SKS",
+      "format": "PDF checked mechanically against its working text",
+      "filename": "SKS 14 AF - I Anledning af et anonymt Forslag til mig i dette Blads Nr. 79.pdf",
+      "sha256": "ac05440449166b965ee8a4cd9311118d1d275eeb43fbaf09d59f395bfac3417e"
+    },
+    {
+      "source_id": "ATV",
+      "work": "En taabelig Vigtighed",
+      "edition_or_witness": "SKS 14 ATV, Angaaende en taabelig Vigtighed lige over for mig og den Opfattelse af Christendom, som jeg gjør kjendelig. Danish edition of Søren Kierkegaards Skrifter, Det Kgl. Bibliotek, 3 PDF pages.",
+      "format": "Working Markdown",
+      "filename": "SKS 14 ATV - Angaaende en taabelig Vigtighed lige over for mig og den….md",
+      "sha256": "f0025bd19c9b21601407de46ca5eff432bb39bf0c9a63f96f0877ddc151e58fd"
+    },
+    {
+      "source_id": "ATV",
+      "work": "En taabelig Vigtighed",
+      "edition_or_witness": "Det Kgl. Bibliotek, SKS",
+      "format": "PDF checked mechanically against its working text",
+      "filename": "SKS 14 ATV - Angaaende en taabelig Vigtighed lige over for mig og den….pdf",
+      "sha256": "0e67a4d8dc35ece17dd58856c28c71684689acf91484e10f1f4f04bf7c12a1eb"
+    },
+    {
+      "source_id": "B1",
+      "work": "Breve 001",
+      "edition_or_witness": "SKS 28 B1, Breve 001 · Familien Kierkegaard. Danish edition of Søren Kierkegaards Skrifter, Det Kgl. Bibliotek, 34 PDF pages. A dossier of correspondence. Dates in brackets are editorial. The whole dossier was read. Incoming, outgoing and contemplated letters have distinct evidential roles.",
+      "format": "Working Markdown",
+      "filename": "SKS 28 B1 - Breve 001 · Familien Kierkegaard.md",
+      "sha256": "3f5b74d3cbf82922796aa87e342403bbb4e84ced3912ef9d1488be5ec708b38a"
+    },
+    {
+      "source_id": "B1",
+      "work": "Breve 001",
+      "edition_or_witness": "Det Kgl. Bibliotek, SKS",
+      "format": "PDF checked mechanically against its working text",
+      "filename": "SKS 28 B1 - Breve 001 · Familien Kierkegaard.pdf",
+      "sha256": "a3c383c81435bfddcda1ae8fb9644f59e0f3074b3bf77088e5b0fa2c3146d831"
+    },
+    {
+      "source_id": "B120",
+      "work": "Breve 120",
+      "edition_or_witness": "SKS 28 B120, Breve 120 · Kongehuset og offentlige myndigheder. Danish edition of Søren Kierkegaards Skrifter, Det Kgl. Bibliotek, 11 PDF pages. A dossier of correspondence. Dates in brackets are editorial. The whole dossier was read. Incoming, outgoing and contemplated letters have distinct evidential roles.",
+      "format": "Working Markdown",
+      "filename": "SKS 28 B120 - Breve 120 · Kongehuset og offentlige myndigheder.md",
+      "sha256": "2b38e5e76028aaa276ba98a9f2368b47036216bd6d79234e3993d27dd621f016"
+    },
+    {
+      "source_id": "B120",
+      "work": "Breve 120",
+      "edition_or_witness": "Det Kgl. Bibliotek, SKS",
+      "format": "PDF checked mechanically against its working text",
+      "filename": "SKS 28 B120 - Breve 120 · Kongehuset og offentlige myndigheder.pdf",
+      "sha256": "972abe2317024f6fca23ffc9c31648a0a04db40b62ec9c79908b9280c36accc3"
+    },
+    {
+      "source_id": "B127",
+      "work": "Breve 127",
+      "edition_or_witness": "SKS 28 B127, Breve 127 · Regine Olsen, gift Schlegel. Danish edition of Søren Kierkegaards Skrifter, Det Kgl. Bibliotek, 29 PDF pages. A dossier of correspondence. Dates in brackets are editorial. The whole dossier was read. Incoming, outgoing and contemplated letters have distinct evidential roles.",
+      "format": "Working Markdown",
+      "filename": "SKS 28 B127 - Breve 127 · Regine Olsen, gift Schlegel.md",
+      "sha256": "373d3d725114ce7698ee9c2b76571dd9aa60b589acc908a6650fdc44cb7511f5"
+    },
+    {
+      "source_id": "B127",
+      "work": "Breve 127",
+      "edition_or_witness": "Det Kgl. Bibliotek, SKS",
+      "format": "PDF checked mechanically against its working text",
+      "filename": "SKS 28 B127 - Breve 127 · Regine Olsen, gift Schlegel.pdf",
+      "sha256": "5655b2ce49c0548a42aefca18b1b6e17c0bbb7f2f643ad0004786e17ac527f3e"
+    },
+    {
+      "source_id": "B161",
+      "work": "Breve 161",
+      "edition_or_witness": "SKS 28 B161, Breve 161 · Lærere. Danish edition of Søren Kierkegaards Skrifter, Det Kgl. Bibliotek, 6 PDF pages. A dossier of correspondence. Dates in brackets are editorial. The whole dossier was read. Incoming, outgoing and contemplated letters have distinct evidential roles.",
+      "format": "Working Markdown",
+      "filename": "SKS 28 B161 - Breve 161 · Lærere.md",
+      "sha256": "3f6f31834534ef53f732c4d4b355b84755e19079d0d57d693da4d31720df03cb"
+    },
+    {
+      "source_id": "B161",
+      "work": "Breve 161",
+      "edition_or_witness": "Det Kgl. Bibliotek, SKS",
+      "format": "PDF checked mechanically against its working text",
+      "filename": "SKS 28 B161 - Breve 161 · Lærere.pdf",
+      "sha256": "c825fe77b80fa4ebbfcdde6d6fdfcbdad6f0da16eb251837d5404fabc9129569"
+    },
+    {
+      "source_id": "B171",
+      "work": "Breve 171",
+      "edition_or_witness": "SKS 28 B171, Breve 171 · Familien Lund. Danish edition of Søren Kierkegaards Skrifter, Det Kgl. Bibliotek, 27 PDF pages. A dossier of correspondence. Dates in brackets are editorial. The whole dossier was read. Incoming, outgoing and contemplated letters have distinct evidential roles.",
+      "format": "Working Markdown",
+      "filename": "SKS 28 B171 - Breve 171 · Familien Lund.md",
+      "sha256": "f1a6bf89f11eb80923ab539d34f2afdeecd656f02707557678fd845f3f4264fd"
+    },
+    {
+      "source_id": "B171",
+      "work": "Breve 171",
+      "edition_or_witness": "Det Kgl. Bibliotek, SKS",
+      "format": "PDF checked mechanically against its working text",
+      "filename": "SKS 28 B171 - Breve 171 · Familien Lund.pdf",
+      "sha256": "43e46ff6b9a0961e1e52669641b396ce34975c98c486d431bc6df090030f674f"
+    },
+    {
+      "source_id": "B208",
+      "work": "Breve 208",
+      "edition_or_witness": "SKS 28 B208, Breve 208 · Sekretær, bogtrykker, redaktør. Danish edition of Søren Kierkegaards Skrifter, Det Kgl. Bibliotek, 11 PDF pages. A dossier of correspondence. Dates in brackets are editorial. The whole dossier was read. Incoming, outgoing and contemplated letters have distinct evidential roles.",
+      "format": "Working Markdown",
+      "filename": "SKS 28 B208 - Breve 208 · Sekretær, bogtrykker, redaktør.md",
+      "sha256": "fa14175876e78ba8cbaafea8a91ef8e04d7026bcdd901a8e18c240cb25a0ad97"
+    },
+    {
+      "source_id": "B208",
+      "work": "Breve 208",
+      "edition_or_witness": "Det Kgl. Bibliotek, SKS",
+      "format": "PDF checked mechanically against its working text",
+      "filename": "SKS 28 B208 - Breve 208 · Sekretær, bogtrykker, redaktør.pdf",
+      "sha256": "e3aec386fcc4d82357eb017b78985b8a710a9960827e9bd1e941ceae0063c24c"
+    },
+    {
+      "source_id": "B234",
+      "work": "Breve 234",
+      "edition_or_witness": "SKS 28 B234, Breve 234 · Gejstlige. Danish edition of Søren Kierkegaards Skrifter, Det Kgl. Bibliotek, 5 PDF pages. A dossier of correspondence. Dates in brackets are editorial. The whole dossier was read. Incoming, outgoing and contemplated letters have distinct evidential roles.",
+      "format": "Working Markdown",
+      "filename": "SKS 28 B234 - Breve 234 · Gejstlige.md",
+      "sha256": "3ca993dbbbba74f5f9c45a0270bef266f415c65210eaf10dbd4b2afc2a0c9bb6"
+    },
+    {
+      "source_id": "B234",
+      "work": "Breve 234",
+      "edition_or_witness": "Det Kgl. Bibliotek, SKS",
+      "format": "PDF checked mechanically against its working text",
+      "filename": "SKS 28 B234 - Breve 234 · Gejstlige.pdf",
+      "sha256": "698eb7ab18e8c0beda04496e80ab04cc762058f448b0aa959e9d5f04046c094e"
+    },
+    {
+      "source_id": "B241",
+      "work": "Breve 241",
+      "edition_or_witness": "SKS 28 B241, Breve 241 · Følgebreve, takkebreve, anmodning. Danish edition of Søren Kierkegaards Skrifter, Det Kgl. Bibliotek, 9 PDF pages. A dossier of correspondence. Dates in brackets are editorial. The whole dossier was read. Incoming, outgoing and contemplated letters have distinct evidential roles.",
+      "format": "Working Markdown",
+      "filename": "SKS 28 B241 - Breve 241 · Følgebreve, takkebreve, anmodning.md",
+      "sha256": "37288b4bbd5c247c0f35d95456301ef0422a899a6921fab28a24794e8c3c0d14"
+    },
+    {
+      "source_id": "B241",
+      "work": "Breve 241",
+      "edition_or_witness": "Det Kgl. Bibliotek, SKS",
+      "format": "PDF checked mechanically against its working text",
+      "filename": "SKS 28 B241 - Breve 241 · Følgebreve, takkebreve, anmodning.pdf",
+      "sha256": "1a06f43927158bede0aff73c97906c8280491acd4e422a0befeace50ed2cd152"
+    },
+    {
+      "source_id": "B259",
+      "work": "Breve 259",
+      "edition_or_witness": "SKS 28 B259, Breve 259 · J.L.A. Kolderup-Rosenvinge. Danish edition of Søren Kierkegaards Skrifter, Det Kgl. Bibliotek, 20 PDF pages. A dossier of correspondence. Dates in brackets are editorial. The whole dossier was read. Incoming, outgoing and contemplated letters have distinct evidential roles.",
+      "format": "Working Markdown",
+      "filename": "SKS 28 B259 - Breve 259 · J.L.A. Kolderup-Rosenvinge.md",
+      "sha256": "86c67ef552637bc6be79ab541c13a5e37973c0aea1af0852bd118de2e8e36063"
+    },
+    {
+      "source_id": "B259",
+      "work": "Breve 259",
+      "edition_or_witness": "Det Kgl. Bibliotek, SKS",
+      "format": "PDF checked mechanically against its working text",
+      "filename": "SKS 28 B259 - Breve 259 · J.L.A. Kolderup-Rosenvinge.pdf",
+      "sha256": "edd92bbbcc4a4200d0dfff3eb14254e70d358e49cb0cf6fb6a9a0f2707ba02e3"
+    },
+    {
+      "source_id": "B276",
+      "work": "Breve 276",
+      "edition_or_witness": "SKS 28 B276, Breve 276 · Rasmus Nielsen. Danish edition of Søren Kierkegaards Skrifter, Det Kgl. Bibliotek, 18 PDF pages. A dossier of correspondence. Dates in brackets are editorial. The whole dossier was read. Incoming, outgoing and contemplated letters have distinct evidential roles.",
+      "format": "Working Markdown",
+      "filename": "SKS 28 B276 - Breve 276 · Rasmus Nielsen.md",
+      "sha256": "9883d110b52f414067ab52b8cb0cbd44fd5f8bca23a4811ccbc05d653f0aa410"
+    },
+    {
+      "source_id": "B276",
+      "work": "Breve 276",
+      "edition_or_witness": "Det Kgl. Bibliotek, SKS",
+      "format": "PDF checked mechanically against its working text",
+      "filename": "SKS 28 B276 - Breve 276 · Rasmus Nielsen.pdf",
+      "sha256": "2c490e4d359232e853369ae94b6a6693dfd3e1d2c159cde550116f80886ae05c"
+    },
+    {
+      "source_id": "B308",
+      "work": "Breve 308",
+      "edition_or_witness": "SKS 28 B308, Breve 308 · Læserinder. Danish edition of Søren Kierkegaards Skrifter, Det Kgl. Bibliotek, 12 PDF pages. A dossier of correspondence. Dates in brackets are editorial. The whole dossier was read. Incoming, outgoing and contemplated letters have distinct evidential roles.",
+      "format": "Working Markdown",
+      "filename": "SKS 28 B308 - Breve 308 · Læserinder.md",
+      "sha256": "4068bb18a4332856ac0ecb0188ce8d1c615efb4c842fef531ea0610f332bcd49"
+    },
+    {
+      "source_id": "B308",
+      "work": "Breve 308",
+      "edition_or_witness": "Det Kgl. Bibliotek, SKS",
+      "format": "PDF checked mechanically against its working text",
+      "filename": "SKS 28 B308 - Breve 308 · Læserinder.pdf",
+      "sha256": "d39c749a06c0d43dc9499cfee1757abe99b781a5848af1804cd1535a76063e75"
+    },
+    {
+      "source_id": "B43",
+      "work": "Breve 043",
+      "edition_or_witness": "SKS 28 B43, Breve 043 · Studiekammerater og bekendte. Danish edition of Søren Kierkegaards Skrifter, Det Kgl. Bibliotek, 24 PDF pages. A dossier of correspondence. Dates in brackets are editorial. The whole dossier was read. Incoming, outgoing and contemplated letters have distinct evidential roles.",
+      "format": "Working Markdown",
+      "filename": "SKS 28 B43 - Breve 043 · Studiekammerater og bekendte.md",
+      "sha256": "4dcfca6a76f2881eb0ec920a34ce425c37041d7df92327b167463510c7c7274b"
+    },
+    {
+      "source_id": "B43",
+      "work": "Breve 043",
+      "edition_or_witness": "Det Kgl. Bibliotek, SKS",
+      "format": "PDF checked mechanically against its working text",
+      "filename": "SKS 28 B43 - Breve 043 · Studiekammerater og bekendte.pdf",
+      "sha256": "b5ba6d328b34d72522e8498de9d7487ec23708545f91bbea80a7ada5c68eeb8e"
+    },
+    {
+      "source_id": "B70",
+      "work": "Breve 070",
+      "edition_or_witness": "SKS 28 B70, Breve 070 · Familien Heiberg. Danish edition of Søren Kierkegaards Skrifter, Det Kgl. Bibliotek, 9 PDF pages. A dossier of correspondence. Dates in brackets are editorial. The whole dossier was read. Incoming, outgoing and contemplated letters have distinct evidential roles.",
+      "format": "Working Markdown",
+      "filename": "SKS 28 B70 - Breve 070 · Familien Heiberg.md",
+      "sha256": "2f43fde1b858b2991113721c1acb8cfc12f053af1a49285917d11dd66700b4b2"
+    },
+    {
+      "source_id": "B70",
+      "work": "Breve 070",
+      "edition_or_witness": "Det Kgl. Bibliotek, SKS",
+      "format": "PDF checked mechanically against its working text",
+      "filename": "SKS 28 B70 - Breve 070 · Familien Heiberg.pdf",
+      "sha256": "d644c0a0471ff197b72d6eda1871b3d903f5d1c75addd72609775ed5c7409937"
+    },
+    {
+      "source_id": "B79",
+      "work": "Breve 079",
+      "edition_or_witness": "SKS 28 B79, Breve 079 · Emil Boesen. Danish edition of Søren Kierkegaards Skrifter, Det Kgl. Bibliotek, 28 PDF pages. A dossier of correspondence. Dates in brackets are editorial. The whole dossier was read. Incoming, outgoing and contemplated letters have distinct evidential roles.",
+      "format": "Working Markdown",
+      "filename": "SKS 28 B79 - Breve 079 · Emil Boesen.md",
+      "sha256": "5751c57e84fcc6d29512a506e6c948c25493d07edbae89a749260ef0ff2f6353"
+    },
+    {
+      "source_id": "B79",
+      "work": "Breve 079",
+      "edition_or_witness": "Det Kgl. Bibliotek, SKS",
+      "format": "PDF checked mechanically against its working text",
+      "filename": "SKS 28 B79 - Breve 079 · Emil Boesen.pdf",
+      "sha256": "76d9ad052eff0db7e9aa0a5d4915683d79720e034f69a51b7d2d38cf1381acf5"
+    },
+    {
+      "source_id": "BI",
+      "work": "Begrebet Ironi",
+      "edition_or_witness": "SKS 1 BI, Om Begrebet Ironi. Danish edition of Søren Kierkegaards Skrifter, Det Kgl. Bibliotek, 124 PDF pages.",
+      "format": "Working Markdown",
+      "filename": "SKS 1 BI - Om Begrebet Ironi.md",
+      "sha256": "383c705704a654113a483191701682d1517e3e7ad44a9b5d52d3c8c2f95b29e8"
+    },
+    {
+      "source_id": "BI",
+      "work": "Begrebet Ironi",
+      "edition_or_witness": "Det Kgl. Bibliotek, SKS",
+      "format": "PDF checked mechanically against its working text",
+      "filename": "SKS 1 BI - Om Begrebet Ironi.pdf",
+      "sha256": "5f341f267bde6c66457f253b67f832fccceb183e63ad4860f37ab39cc2683e79"
+    },
+    {
+      "source_id": "BMD",
+      "work": "Ved Biskop Mynsters Død",
+      "edition_or_witness": "SKS 14 BMD, Ved Biskop Mynsters Død. Danish edition of Søren Kierkegaards Skrifter, Det Kgl. Bibliotek, 2 PDF pages.",
+      "format": "Working Markdown",
+      "filename": "SKS 14 BMD - Ved Biskop Mynsters Død.md",
+      "sha256": "9ce6eb60cf9806f80b5d09fcd482779b300a9631d51b58e7d8aa09d01c703719"
+    },
+    {
+      "source_id": "BMD",
+      "work": "Ved Biskop Mynsters Død",
+      "edition_or_witness": "Det Kgl. Bibliotek, SKS",
+      "format": "PDF checked mechanically against its working text",
+      "filename": "SKS 14 BMD - Ved Biskop Mynsters Død.pdf",
+      "sha256": "c3449249c767cd9e6697cbbeeeef00f24a52d2b93e897abad661627b8a34797b"
+    },
+    {
+      "source_id": "BMS",
+      "work": "Var Mynster et Sandhedsvidne?",
+      "edition_or_witness": "SKS 14 BMS, Var Biskop Mynster et »Sandhedsvidne«, et af »de rette Sandhedsvidner« - er dette Sandhed?. Danish edition of Søren Kierkegaards Skrifter, Det Kgl. Bibliotek, 4 PDF pages.",
+      "format": "Working Markdown",
+      "filename": "SKS 14 BMS - Var Biskop Mynster et »Sandhedsvidne«, et af »de rette….md",
+      "sha256": "37329661ba90e12ed36a94b6b1637942e483716cb678fe6698cbf0879c8fc2ff"
+    },
+    {
+      "source_id": "BMS",
+      "work": "Var Mynster et Sandhedsvidne?",
+      "edition_or_witness": "Det Kgl. Bibliotek, SKS",
+      "format": "PDF checked mechanically against its working text",
+      "filename": "SKS 14 BMS - Var Biskop Mynster et »Sandhedsvidne«, et af »de rette….pdf",
+      "sha256": "5db4aa584f3fcfd9b4db664d19b332c2137817878e5b36dee522cde063a4aa54"
+    },
+    {
+      "source_id": "BMT",
+      "work": "Martensens Taushed",
+      "edition_or_witness": "SKS 14 BMT, At Biskop Martensens Taushed er 1) christeligt uforsvarlig; 2) latterlig; 3) dum-klog; 4) i mere end een Henseende foragtelig. Danish edition of Søren Kierkegaards Skrifter, Det Kgl. Bibliotek, 4 PDF pages.",
+      "format": "Working Markdown",
+      "filename": "SKS 14 BMT - At Biskop Martensens Taushed er 1) christeligt uforsvarlig; 2)….md",
+      "sha256": "68a52601665c4c3c1ce978aefc61a1e14aab66ec9a473980923825e1ff617808"
+    },
+    {
+      "source_id": "BMT",
+      "work": "Martensens Taushed",
+      "edition_or_witness": "Det Kgl. Bibliotek, SKS",
+      "format": "PDF checked mechanically against its working text",
+      "filename": "SKS 14 BMT - At Biskop Martensens Taushed er 1) christeligt uforsvarlig; 2)….pdf",
+      "sha256": "8891f65b5ff0080d2d29cf32c3cb412f493ec88b68ca6d5a3a66eb8ec48776f3"
+    },
+    {
+      "source_id": "BN",
+      "work": "Den bevæbnede Neutralitet",
+      "edition_or_witness": "SKS 16 BN, Den bevæbnede Neutralitet. Danish edition of Søren Kierkegaards Skrifter, Det Kgl. Bibliotek, 7 PDF pages. Treat as textual evidence with its own manuscript or posthumous transmission, without presuming contemporary reception.",
+      "format": "Working Markdown",
+      "filename": "SKS 16 BN - Den bevæbnede Neutralitet.md",
+      "sha256": "69377ddc2f04d2e6c25248e65226b040646a5772b73fc363ee61115c83e00a58"
+    },
+    {
+      "source_id": "BN",
+      "work": "Den bevæbnede Neutralitet",
+      "edition_or_witness": "Det Kgl. Bibliotek, SKS",
+      "format": "PDF checked mechanically against its working text",
+      "filename": "SKS 16 BN - Den bevæbnede Neutralitet.pdf",
+      "sha256": "53f695cc5b6a3fd43c21f6ed6b6abed7aa9b17a3bb16fa0714a05348ea84aa24"
+    },
+    {
+      "source_id": "BOA",
+      "work": "Bogen om Adler",
+      "edition_or_witness": "SKS 15 BOA, Bogen om Adler. Danish edition of Søren Kierkegaards Skrifter, Det Kgl. Bibliotek, 86 PDF pages. Treat as textual evidence with its own manuscript or posthumous transmission, without presuming contemporary reception.",
+      "format": "Working Markdown",
+      "filename": "SKS 15 BOA - Bogen om Adler.md",
+      "sha256": "7ad5f8fd33433ee5282039c3eaf8a5d4d52764910394d91d83c255a0b9ad92dd"
+    },
+    {
+      "source_id": "BOA",
+      "work": "Bogen om Adler",
+      "edition_or_witness": "Det Kgl. Bibliotek, SKS",
+      "format": "PDF checked mechanically against its working text",
+      "filename": "SKS 15 BOA - Bogen om Adler.pdf",
+      "sha256": "1c9a149baa89b750da5deadae37712f6b51cba53fe7d6a0567172f515ad6b232"
+    },
+    {
+      "source_id": "CA",
+      "work": "Concept of Anxiety",
+      "edition_or_witness": "Container matched to the English working text. Hashed for lineage, not claimed as a second reading.",
+      "format": "EPUB",
+      "filename": "The Concept of Anxiety A Simple Psychologically Oriented Deliberation in View of the Dogmatic Problem of Hereditary Sin (Søren Kierkegaard) ().epub",
+      "sha256": "ee3272e13b3ef6bd2b5039f7dd25f1b6e411a68583b257b5b3a29e69f2a6d991"
+    },
+    {
+      "source_id": "CA",
+      "work": "Concept of Anxiety",
+      "edition_or_witness": "Container matched to the English working text. Hashed for lineage, not claimed as a second reading.",
+      "format": "PDF",
+      "filename": "The Concept of Anxiety A Simple Psychologically Oriented Deliberation in View of the Dogmatic Problem of Hereditary Sin (Søren Kierkegaard) ().pdf",
+      "sha256": "e0d1a7a65e3cfbeff80a099a8cb2aa06ca6246690befedab6a1ef88e48e2cf68"
+    },
+    {
+      "source_id": "CA",
+      "work": "Concept of Anxiety",
+      "edition_or_witness": "English translation by Alastair Hannay, written under the name Vigilius Haufniensis. Keep the limits of psychology and the theological question separate.",
+      "format": "Working Markdown",
+      "filename": "The-Concept-of-Anxiety-A-Simple-Psychologically-Oriented-Deliberation-in-View-of.md",
+      "sha256": "885aef6a505a8efd208828d45f1df1c485c768025ac38361e9094e289ecc44d6"
+    },
+    {
+      "source_id": "CGN",
+      "work": "Christelig Gudsdyrkelse?",
+      "edition_or_witness": "SKS 14 CGN, Er dette christelig Gudsdyrkelse eller er det at holde Gud for Nar?. Danish edition of Søren Kierkegaards Skrifter, Det Kgl. Bibliotek, 2 PDF pages.",
+      "format": "Working Markdown",
+      "filename": "SKS 14 CGN - Er dette christelig Gudsdyrkelse eller er det at holde Gud for….md",
+      "sha256": "3a6883e4708f019774c813129517de9f533aafdef58b42cae485899fa8f76733"
+    },
+    {
+      "source_id": "CGN",
+      "work": "Christelig Gudsdyrkelse?",
+      "edition_or_witness": "Det Kgl. Bibliotek, SKS",
+      "format": "PDF checked mechanically against its working text",
+      "filename": "SKS 14 CGN - Er dette christelig Gudsdyrkelse eller er det at holde Gud for….pdf",
+      "sha256": "5004760056f267024ce5e5fd336c7b017d704877ecf2f5f3aab723b621b75440"
+    },
+    {
+      "source_id": "CK",
+      "work": "Kongelig Bestalling",
+      "edition_or_witness": "SKS 14 CK, Christendom med kongelig Bestalling og Christendom uden kongelig Bestalling. Danish edition of Søren Kierkegaards Skrifter, Det Kgl. Bibliotek, 2 PDF pages.",
+      "format": "Working Markdown",
+      "filename": "SKS 14 CK - Christendom med kongelig Bestalling og Christendom uden….md",
+      "sha256": "c7d2eb840f5b072f49cdc2cd89b458fe49ad4210693886dd8a16c5c3bb044edd"
+    },
+    {
+      "source_id": "CK",
+      "work": "Kongelig Bestalling",
+      "edition_or_witness": "Det Kgl. Bibliotek, SKS",
+      "format": "PDF checked mechanically against its working text",
+      "filename": "SKS 14 CK - Christendom med kongelig Bestalling og Christendom uden….pdf",
+      "sha256": "3cffa8dff07850442b2af160682df0e9263054fed34a2ea8e1cb03764bcd3c2a"
+    },
+    {
+      "source_id": "CT",
+      "work": "Christelige Taler",
+      "edition_or_witness": "SKS 10 CT, Christelige Taler. Danish edition of Søren Kierkegaards Skrifter, Det Kgl. Bibliotek, 107 PDF pages.",
+      "format": "Working Markdown",
+      "filename": "SKS 10 CT - Christelige Taler.md",
+      "sha256": "c1144ed6a3d4e46751d11f725b83a820d170087ddb494cc8d7a80f212c8e6eb0"
+    },
+    {
+      "source_id": "CT",
+      "work": "Christelige Taler",
+      "edition_or_witness": "Det Kgl. Bibliotek, SKS",
+      "format": "PDF checked mechanically against its working text",
+      "filename": "SKS 10 CT - Christelige Taler.pdf",
+      "sha256": "6e9fe7b4b70888e206a546f2a134901845ac6ab1b8a7fe0f5f59f0b44ef51c75"
+    },
+    {
+      "source_id": "DBD",
+      "work": "Derved bliver det!",
+      "edition_or_witness": "SKS 14 DBD, Derved bliver det!. Danish edition of Søren Kierkegaards Skrifter, Det Kgl. Bibliotek, 4 PDF pages.",
+      "format": "Working Markdown",
+      "filename": "SKS 14 DBD - Derved bliver det.md",
+      "sha256": "d050b8c8cfebaf1bcebaf34c220152e0bfaface347d80d275978a271b5640d89"
+    },
+    {
+      "source_id": "DBD",
+      "work": "Derved bliver det!",
+      "edition_or_witness": "Det Kgl. Bibliotek, SKS",
+      "format": "PDF checked mechanically against its working text",
+      "filename": "SKS 14 DBD - Derved bliver det.pdf",
+      "sha256": "3350c8f728277624501836d6d3350fdc6da8a1055fe7bf8d3eee23c013a6a830"
+    },
+    {
+      "source_id": "DED",
+      "work": "Dedikationer",
+      "edition_or_witness": "SKS 28 DED, Dedikationer. Danish edition of Søren Kierkegaards Skrifter, Det Kgl. Bibliotek, 37 PDF pages. Signed inscriptions and proposed dedications are kept apart.",
+      "format": "Working Markdown",
+      "filename": "SKS 28 DED - Dedikationer.md",
+      "sha256": "7bb6ab5b7ac2384e5f55f1c237e96b1e5bac099c0f31af9419325b17080dc8bd"
+    },
+    {
+      "source_id": "DED",
+      "work": "Dedikationer",
+      "edition_or_witness": "Det Kgl. Bibliotek, SKS",
+      "format": "PDF checked mechanically against its working text",
+      "filename": "SKS 28 DED - Dedikationer.pdf",
+      "sha256": "cab95aaf2e3f23626f9b20231db9637d5e97cc26a504015f3726a6c3c980b84e"
+    },
+    {
+      "source_id": "DJ",
+      "work": "En Enkelthed i Don Juan",
+      "edition_or_witness": "SKS 14 DJ, En flygtig Bemærkning betræffende en Enkelthed i Don Juan I-II. Danish edition of Søren Kierkegaards Skrifter, Det Kgl. Bibliotek, 5 PDF pages.",
+      "format": "Working Markdown",
+      "filename": "SKS 14 DJ - En flygtig Bemærkning betræffende en Enkelthed i Don Juan I-II.md",
+      "sha256": "f82a5768821abefc359cdb8668ea4e3d3d64ae64faf9725ef488ff1e71ce7261"
+    },
+    {
+      "source_id": "DJ",
+      "work": "En Enkelthed i Don Juan",
+      "edition_or_witness": "Det Kgl. Bibliotek, SKS",
+      "format": "PDF checked mechanically against its working text",
+      "filename": "SKS 14 DJ - En flygtig Bemærkning betræffende en Enkelthed i Don Juan I-II.pdf",
+      "sha256": "927a40331163270503017a1636a4c53ef6441a32cfeb45c1575b9dd58168106f"
+    },
+    {
+      "source_id": "DRT",
+      "work": "Den religieuse Tilstand",
+      "edition_or_witness": "SKS 14 DRT, Den religieuse Tilstand. Danish edition of Søren Kierkegaards Skrifter, Det Kgl. Bibliotek, 3 PDF pages.",
+      "format": "Working Markdown",
+      "filename": "SKS 14 DRT - Den religieuse Tilstand.md",
+      "sha256": "63f24193cb969fc900f581893a8fa43234e84120f7acc89aee9a98da5adcf2d8"
+    },
+    {
+      "source_id": "DRT",
+      "work": "Den religieuse Tilstand",
+      "edition_or_witness": "Det Kgl. Bibliotek, SKS",
+      "format": "PDF checked mechanically against its working text",
+      "filename": "SKS 14 DRT - Den religieuse Tilstand.pdf",
+      "sha256": "2a58ec26cf0779278a8e7c6afbe582d4948a05b3c6d0a1e56a3f73c760220cf4"
+    },
+    {
+      "source_id": "DS",
+      "work": "Dømmer selv!",
+      "edition_or_witness": "SKS 16 DS, Dømmer selv!. Danish edition of Søren Kierkegaards Skrifter, Det Kgl. Bibliotek, 43 PDF pages. Treat as textual evidence with its own manuscript or posthumous transmission, without presuming contemporary reception.",
+      "format": "Working Markdown",
+      "filename": "SKS 16 DS - Dømmer selv.md",
+      "sha256": "a7b81b4fb170e35d0865fba3a5fdeb1b0f1bd3ae8ea9a128be9fb68f09a79a94"
+    },
+    {
+      "source_id": "DS",
+      "work": "Dømmer selv!",
+      "edition_or_witness": "Det Kgl. Bibliotek, SKS",
+      "format": "PDF checked mechanically against its working text",
+      "filename": "SKS 16 DS - Dømmer selv.pdf",
+      "sha256": "4c25a2bcbe8c5f6661e4bca3ea69f81a994d3039ae04a147513736cd584e1ced"
+    },
+    {
+      "source_id": "DSS",
+      "work": "Dette skal siges",
+      "edition_or_witness": "SKS 13 DSS, Dette skal siges; saa være det da sagt. Danish edition of Søren Kierkegaards Skrifter, Det Kgl. Bibliotek, 4 PDF pages.",
+      "format": "Working Markdown",
+      "filename": "SKS 13 DSS - Dette skal siges; saa være det da sagt.md",
+      "sha256": "70585c92bad81a9cd82d70ed6f22741d74b156df4406c02b45b5707395763e01"
+    },
+    {
+      "source_id": "DSS",
+      "work": "Dette skal siges",
+      "edition_or_witness": "Det Kgl. Bibliotek, SKS",
+      "format": "PDF checked mechanically against its working text",
+      "filename": "SKS 13 DSS - Dette skal siges; saa være det da sagt.pdf",
+      "sha256": "b4b5ba549c00694286ff8c69b55385a4ec5596574f3760586c5dc21d4221d10a"
+    },
+    {
+      "source_id": "EE1",
+      "work": "Enten – Eller I",
+      "edition_or_witness": "SKS 2 EE1, Enten - Eller. Første Deel. Danish edition of Søren Kierkegaards Skrifter, Det Kgl. Bibliotek, 168 PDF pages. This is the Danish first part of the work also represented in Hannay. The First Love play review is a genuine addition to the abridgement.",
+      "format": "Working Markdown",
+      "filename": "SKS 2 EE1 - Enten - Eller. Første Deel.md",
+      "sha256": "fdfaeedd3fd3deec9311f134069759d8376316b414a392cbc5ad0a2dbdbe0ff9"
+    },
+    {
+      "source_id": "EE1",
+      "work": "Enten – Eller I",
+      "edition_or_witness": "Det Kgl. Bibliotek, SKS",
+      "format": "PDF checked mechanically against its working text",
+      "filename": "SKS 2 EE1 - Enten - Eller. Første Deel.pdf",
+      "sha256": "cb445d1997d9a16272269ff6c6c8aafd8c79b965d1766c4c6a0b78cadc52fce4"
+    },
+    {
+      "source_id": "EEL",
+      "work": "En Erklæring og Lidt til",
+      "edition_or_witness": "SKS 14 EEL, En Erklæring og Lidt til. Danish edition of Søren Kierkegaards Skrifter, Det Kgl. Bibliotek, 3 PDF pages.",
+      "format": "Working Markdown",
+      "filename": "SKS 14 EEL - En Erklæring og Lidt til.md",
+      "sha256": "33cb9f439d3ee46ec9bba24f74531da914ae960f0399cc1867688cc84d7e92f6"
+    },
+    {
+      "source_id": "EEL",
+      "work": "En Erklæring og Lidt til",
+      "edition_or_witness": "Det Kgl. Bibliotek, SKS",
+      "format": "PDF checked mechanically against its working text",
+      "filename": "SKS 14 EEL - En Erklæring og Lidt til.pdf",
+      "sha256": "6f6e49dbb295267f5e6f029267cd95020c58f37ff57e9395c8c2cab17c6a5a8d"
+    },
+    {
+      "source_id": "ELF",
+      "work": "En lille Forklaring",
+      "edition_or_witness": "SKS 14 ELF, En lille Forklaring. Danish edition of Søren Kierkegaards Skrifter, Det Kgl. Bibliotek, 2 PDF pages.",
+      "format": "Working Markdown",
+      "filename": "SKS 14 ELF - En lille Forklaring.md",
+      "sha256": "171ceb30fd153ae4128c72cf799326509405ad1067723ecc76666444cee7c1e8"
+    },
+    {
+      "source_id": "ELF",
+      "work": "En lille Forklaring",
+      "edition_or_witness": "Det Kgl. Bibliotek, SKS",
+      "format": "PDF checked mechanically against its working text",
+      "filename": "SKS 14 ELF - En lille Forklaring.pdf",
+      "sha256": "9207b9db17e3512c09ec814023584dccd1b2cfaadf7d5726f3ff0db94e05bb24"
+    },
+    {
+      "source_id": "EM",
+      "work": "En Monolog",
+      "edition_or_witness": "SKS 14 EM, En Monolog. Danish edition of Søren Kierkegaards Skrifter, Det Kgl. Bibliotek, 2 PDF pages.",
+      "format": "Working Markdown",
+      "filename": "SKS 14 EM - En Monolog.md",
+      "sha256": "cf7de2e6286b91bf63fc0f158f25f6798a21258d792d57054df34eef1f7bc16d"
+    },
+    {
+      "source_id": "EM",
+      "work": "En Monolog",
+      "edition_or_witness": "Det Kgl. Bibliotek, SKS",
+      "format": "PDF checked mechanically against its working text",
+      "filename": "SKS 14 EM - En Monolog.pdf",
+      "sha256": "3a1303f764600464cf1ad4a224c59cb956ace65bfc714d7f7170d803f729f000"
+    },
+    {
+      "source_id": "EO",
+      "work": "Either/Or",
+      "edition_or_witness": "Container matched to the English working text. Hashed for lineage, not claimed as a second reading.",
+      "format": "EPUB",
+      "filename": "EitherOr A Fragment of Life (Kierkegaard Søren Hannay Alastair) ().epub",
+      "sha256": "cca9d9e11566f8fed543add65694562a8bcc2b7ac212e9ba3067acc0268d17a5"
+    },
+    {
+      "source_id": "EO",
+      "work": "Either/Or",
+      "edition_or_witness": "Container matched to the English working text. Hashed for lineage, not claimed as a second reading.",
+      "format": "PDF",
+      "filename": "EitherOr A Fragment of Life (Kierkegaard Søren Hannay Alastair) ().pdf",
+      "sha256": "b3b16d4d9d4ccb1e96c776ce6b8b91d2c5a4958209e4d27b552d7b3833192c9a"
+    },
+    {
+      "source_id": "EO",
+      "work": "Either/Or",
+      "edition_or_witness": "A Fragment of Life, abridged English translation by Alastair Hannay. The editor Victor Eremita, A, the diary attributed to Johannes, B and the pastor in the Ultimatum require different attributions. One Danish counterpart is recorded separately.",
+      "format": "Working Markdown",
+      "filename": "EitherOr-A-Fragment-of-Life-Kierkegaard-Sren-Hannay-Alastair-.md",
+      "sha256": "94766f4086af676acf318d978012283de9f1606086705ef979adad6bce3e865a"
+    },
+    {
+      "source_id": "EO",
+      "work": "Either/Or",
+      "edition_or_witness": "Bilingual selection, title and edition metadata checked as an editorial derivative. No independent attribution.",
+      "format": "Selected Markdown",
+      "filename": "哀愁還在尋找自己的對象，畫家無從落筆（A Painter Cannot Capture a Sorrow Still Searching for Its Object）.md",
+      "sha256": "c9bff0fbd7be44f226247bce7e9635784e770b69d9979640abc0b3045a3e350f"
+    },
+    {
+      "source_id": "EO",
+      "work": "Either/Or",
+      "edition_or_witness": "Bilingual selection, title and edition metadata checked as an editorial derivative. No independent attribution.",
+      "format": "Selected Markdown",
+      "filename": "安提戈涅若向愛人吐露祕密，就得付出性命（Antigone Can Tell Her Lover Her Secret Only at the Cost of Her Life）.md",
+      "sha256": "eb17d6fb22d1747df5dda869e8e93baeb0cce0069012d6d949dfb387936be67d"
+    },
+    {
+      "source_id": "EO",
+      "work": "Either/Or",
+      "edition_or_witness": "Bilingual selection, title and edition metadata checked as an editorial derivative. No independent attribution.",
+      "format": "Selected Markdown",
+      "filename": "愈能限制自己，愈有辦法自尋其樂（The More You Limit Yourself, the More Ways You Find to Amuse Yourself）.md",
+      "sha256": "b3c54003298b2308f6d33ffe5a97c676d7d037c221ef14af8721c4adb9124d54"
+    },
+    {
+      "source_id": "EO",
+      "work": "Either/Or",
+      "edition_or_witness": "Bilingual selection, title and edition metadata checked as an editorial derivative. No independent attribution.",
+      "format": "Selected Markdown",
+      "filename": "浮士德成了瑪格蕾特的神，也就動搖了他給她的信仰（Faust Undermines the Faith He Gives Margrete by Becoming Her God）.md",
+      "sha256": "06a9428e3add9ec9ecfabdcfcfa23c4428595d5b258101b1accce09f97e08f00"
+    },
+    {
+      "source_id": "EO",
+      "work": "Either/Or",
+      "edition_or_witness": "Bilingual selection, title and edition metadata checked as an editorial derivative. No independent attribution.",
+      "format": "Selected Markdown",
+      "filename": "瑪麗在心裡審判情人，總給翻案留著餘地（Every Verdict Marie Passes on Her Lover Leaves Room for Its Opposite）.md",
+      "sha256": "45d5a90ba919a1892fa00e7c76a262c3dd1ec081b024c42fe677e100a0cd27f5"
+    },
+    {
+      "source_id": "EO",
+      "work": "Either/Or",
+      "edition_or_witness": "Bilingual selection, title and edition metadata checked as an editorial derivative. No independent attribution.",
+      "format": "Selected Markdown",
+      "filename": "艾爾薇拉對唐喬凡尼的恨，全靠她對他的愛來餵養（Elvira’s Hatred of Don Giovanni Lives on Her Love for Him）.md",
+      "sha256": "e2f285ceac169066f4e20dabf614a979a9501991798cd7cb792c9afb811be610"
+    },
+    {
+      "source_id": "EO",
+      "work": "Either/Or",
+      "edition_or_witness": "Bilingual selection, title and edition metadata checked as an editorial derivative. No independent attribution.",
+      "format": "Selected Markdown",
+      "filename": "英雄若須為自己的覆亡負全責，便不再是悲劇人物（A Hero Entirely to Blame for His Own Downfall Ceases to Be Tragic）.md",
+      "sha256": "ea9f3ed31b47f36b9d2d3427186882501e325850b9895df2423d15869af0fa55"
+    },
+    {
+      "source_id": "EOT",
+      "work": "En opbyggelig Tale",
+      "edition_or_witness": "SKS 12 EOT, En opbyggelig Tale. Danish edition of Søren Kierkegaards Skrifter, Det Kgl. Bibliotek, 7 PDF pages.",
+      "format": "Working Markdown",
+      "filename": "SKS 12 EOT - En opbyggelig Tale.md",
+      "sha256": "6d70cebfd837b5fd001dab0c5a0f1ad9556ac39cd81636a5175ff17aad08c885"
+    },
+    {
+      "source_id": "EOT",
+      "work": "En opbyggelig Tale",
+      "edition_or_witness": "Det Kgl. Bibliotek, SKS",
+      "format": "PDF checked mechanically against its working text",
+      "filename": "SKS 12 EOT - En opbyggelig Tale.pdf",
+      "sha256": "1070e247c8ee7f73fe047e967ebacf6c928114f8543a2d2e67c76659443ffd92"
+    },
+    {
+      "source_id": "ER",
+      "work": "Et Resultat",
+      "edition_or_witness": "SKS 14 ER, Et Resultat. Danish edition of Søren Kierkegaards Skrifter, Det Kgl. Bibliotek, 3 PDF pages.",
+      "format": "Working Markdown",
+      "filename": "SKS 14 ER - Et Resultat.md",
+      "sha256": "d789030942d390f9342f4ee91fcfa6802e585c4a4ac9659821e98ce858df4c58"
+    },
+    {
+      "source_id": "ER",
+      "work": "Et Resultat",
+      "edition_or_witness": "Det Kgl. Bibliotek, SKS",
+      "format": "PDF checked mechanically against its working text",
+      "filename": "SKS 14 ER - Et Resultat.pdf",
+      "sha256": "d0aa92a14e4d8e8ca286c142a2a294968b27eeb5bcd4d72892de482bf1906485"
+    },
+    {
+      "source_id": "ET",
+      "work": "En Thesis",
+      "edition_or_witness": "SKS 14 ET, En Thesis - kun een eneste. Danish edition of Søren Kierkegaards Skrifter, Det Kgl. Bibliotek, 2 PDF pages.",
+      "format": "Working Markdown",
+      "filename": "SKS 14 ET - En Thesis - kun een eneste.md",
+      "sha256": "e07fd752c6735e911c367beee75aef3b03864bb3e8fe87004d59cbb0f0b4cd7b"
+    },
+    {
+      "source_id": "ET",
+      "work": "En Thesis",
+      "edition_or_witness": "Det Kgl. Bibliotek, SKS",
+      "format": "PDF checked mechanically against its working text",
+      "filename": "SKS 14 ET - En Thesis - kun een eneste.pdf",
+      "sha256": "43043b51c65f59aac94e2bed52a26335e1f2fef7abd0d39d11aa71f15f2e2288"
+    },
+    {
+      "source_id": "F",
+      "work": "Forord",
+      "edition_or_witness": "SKS 4 F, Forord. Danish edition of Søren Kierkegaards Skrifter, Det Kgl. Bibliotek, 24 PDF pages.",
+      "format": "Working Markdown",
+      "filename": "SKS 4 F - Forord.md",
+      "sha256": "af81b332d88e99af1b1f2d9aee588f205a1945a139805b1d4d2fcea91000ac89"
+    },
+    {
+      "source_id": "F",
+      "work": "Forord",
+      "edition_or_witness": "Det Kgl. Bibliotek, SKS",
+      "format": "PDF checked mechanically against its working text",
+      "filename": "SKS 4 F - Forord.pdf",
+      "sha256": "176c8ac1a6f21477eb872881d0d738bd84f836e8169c3f45756aec00bd1c8d0f"
+    },
+    {
+      "source_id": "FEE",
+      "work": "Hvo er Forfatteren?",
+      "edition_or_witness": "SKS 14 FEE, Hvo er Forfatteren af Enten-eller. Danish edition of Søren Kierkegaards Skrifter, Det Kgl. Bibliotek, 3 PDF pages.",
+      "format": "Working Markdown",
+      "filename": "SKS 14 FEE - Hvo er Forfatteren af Enten-eller.md",
+      "sha256": "58828d53e02164f37f20398d196587099d369c97b314c78a81bb94fc3efde76a"
+    },
+    {
+      "source_id": "FEE",
+      "work": "Hvo er Forfatteren?",
+      "edition_or_witness": "Det Kgl. Bibliotek, SKS",
+      "format": "PDF checked mechanically against its working text",
+      "filename": "SKS 14 FEE - Hvo er Forfatteren af Enten-eller.pdf",
+      "sha256": "2d4ffb23a058e825fe985d8a0699cf7b32c0d742bb45b29c415205f910605620"
+    },
+    {
+      "source_id": "FG",
+      "work": "Philosophical Fragments",
+      "edition_or_witness": "Container matched to the English working text. Hashed for lineage, not claimed as a second reading.",
+      "format": "PDF",
+      "filename": "Kierkegaards Writings, VII, Volume 7 Philosophical Fragments, or a Fragment of PhilosophyJohannes Climacus, or De Omnibus… (Søren Kierkegaard) ().pdf",
+      "sha256": "c739a62bca31cfd402eaf0b98619295f2ced403db3d10c8f213a7078731a0bad"
+    },
+    {
+      "source_id": "FG",
+      "work": "Philosophical Fragments",
+      "edition_or_witness": "Johannes Climacus as author, Kierkegaard as editor. Howard V. and Edna H. Hong’s English edition, Princeton, Kierkegaard’s Writings VII, first text. This file also supplies the second work, Johannes Climacus, and the apparatus for both.",
+      "format": "Working Markdown",
+      "filename": "Kierkegaards-Writings-VII-Volume-7-Philosophical-Fragments-or-a-Fragment-of-Phil.md",
+      "sha256": "b996a7f092bc88c16e6836615547df704a072f76707dc135191076ba1f1bc690"
+    },
+    {
+      "source_id": "FP",
+      "work": "Fædrelandets Polemik",
+      "edition_or_witness": "SKS 14 FP, Om Fædrelandets Polemik I-II. Danish edition of Søren Kierkegaards Skrifter, Det Kgl. Bibliotek, 6 PDF pages.",
+      "format": "Working Markdown",
+      "filename": "SKS 14 FP - Om Fædrelandets Polemik I-II.md",
+      "sha256": "c02ab036ba6a21ade82c5a444e69acefc7dc670cd4f7e527043ed9bd2b975672"
+    },
+    {
+      "source_id": "FP",
+      "work": "Fædrelandets Polemik",
+      "edition_or_witness": "Det Kgl. Bibliotek, SKS",
+      "format": "PDF checked mechanically against its working text",
+      "filename": "SKS 14 FP - Om Fædrelandets Polemik I-II.pdf",
+      "sha256": "9951c99f6f19eabc0f05e4cca0ee5e6e2879f46d9470ac3bfc192164f60cb12d"
+    },
+    {
+      "source_id": "FQA",
+      "work": "Forsvar for Qvindens Anlæg",
+      "edition_or_witness": "SKS 14 FQA, Ogsaa et Forsvar for Qvindens høie Anlæg. Danish edition of Søren Kierkegaards Skrifter, Det Kgl. Bibliotek, 3 PDF pages.",
+      "format": "Working Markdown",
+      "filename": "SKS 14 FQA - Ogsaa et Forsvar for Qvindens høie Anlæg.md",
+      "sha256": "a215ada84690ca53a524fe40d1baa03c6d773c15dc8dc2d76f245c147c212b53"
+    },
+    {
+      "source_id": "FQA",
+      "work": "Forsvar for Qvindens Anlæg",
+      "edition_or_witness": "Det Kgl. Bibliotek, SKS",
+      "format": "PDF checked mechanically against its working text",
+      "filename": "SKS 14 FQA - Ogsaa et Forsvar for Qvindens høie Anlæg.pdf",
+      "sha256": "db5f718ec4518a323f32be257dc2752526bd0e817ff08be551479c447ae2bb67"
+    },
+    {
+      "source_id": "FT",
+      "work": "Fear and Trembling",
+      "edition_or_witness": "Container matched to the English working text. Hashed for lineage, not claimed as a second reading.",
+      "format": "EPUB",
+      "filename": "Fear and Trembling Dialectical Lyric by Johannes De Silentio (Kierkegaard Søren Hannay Alastair) ().epub",
+      "sha256": "c7f0bc155fa91b6d85a6c1eb5748f337db1176ddc6b9647f3ce10523b5eaa6bf"
+    },
+    {
+      "source_id": "FT",
+      "work": "Fear and Trembling",
+      "edition_or_witness": "English translation by Alastair Hannay. The narrator Johannes de silentio professes an incapacity for the very movement he describes.",
+      "format": "Working Markdown",
+      "filename": "Fear-and-Trembling-Dialectical-Lyric-by-Johannes-De-Silentio-Kierkegaard-Sren-Ha.md",
+      "sha256": "fc98ba2ec15fb43243694837f8c8796174c320855c4536756154f012eaf5ca19"
+    },
+    {
+      "source_id": "FV",
+      "work": "Om min Forfatter-Virksomhed",
+      "edition_or_witness": "SKS 13 FV, Om min Forfatter-Virksomhed. Danish edition of Søren Kierkegaards Skrifter, Det Kgl. Bibliotek, 8 PDF pages.",
+      "format": "Working Markdown",
+      "filename": "SKS 13 FV - Om min Forfatter-Virksomhed.md",
+      "sha256": "a1c70645c793c1aaf78429b8222a8ef86c244420a023fe711775cba4565349b5"
+    },
+    {
+      "source_id": "FV",
+      "work": "Om min Forfatter-Virksomhed",
+      "edition_or_witness": "Det Kgl. Bibliotek, SKS",
+      "format": "PDF checked mechanically against its working text",
+      "filename": "SKS 13 FV - Om min Forfatter-Virksomhed.pdf",
+      "sha256": "502a2649fc88ec55d4c42b1fd96ee0bcf915fb178cfb89c551bda9d64a95747b"
+    },
+    {
+      "source_id": "G",
+      "work": "Gjentagelsen",
+      "edition_or_witness": "SKS 4 G, Gjentagelsen. Danish edition of Søren Kierkegaards Skrifter, Det Kgl. Bibliotek, 33 PDF pages.",
+      "format": "Working Markdown",
+      "filename": "SKS 4 G - Gjentagelsen.md",
+      "sha256": "d7fddb5cf40bdfe276d3ca8f4adeefea5af77429ce3681bf88077221b25d8fe1"
+    },
+    {
+      "source_id": "G",
+      "work": "Gjentagelsen",
+      "edition_or_witness": "Det Kgl. Bibliotek, SKS",
+      "format": "PDF checked mechanically against its working text",
+      "filename": "SKS 4 G - Gjentagelsen.pdf",
+      "sha256": "4d7e1bb71170088627d5971be309438ed4f31eaef63c475c43388ec1cda0315f"
+    },
+    {
+      "source_id": "GU",
+      "work": "Guds Uforanderlighed",
+      "edition_or_witness": "SKS 13 GU, Guds Uforanderlighed. Danish edition of Søren Kierkegaards Skrifter, Det Kgl. Bibliotek, 8 PDF pages.",
+      "format": "Working Markdown",
+      "filename": "SKS 13 GU - Guds Uforanderlighed.md",
+      "sha256": "b6e7e9693c4778abe8a5d06b0972836ebd83b611511f5d4a4c7eebfcfcedae0b"
+    },
+    {
+      "source_id": "GU",
+      "work": "Guds Uforanderlighed",
+      "edition_or_witness": "Det Kgl. Bibliotek, SKS",
+      "format": "PDF checked mechanically against its working text",
+      "filename": "SKS 13 GU - Guds Uforanderlighed.pdf",
+      "sha256": "164de8aa96916aad3c0b15f89b545da5f12c6c33f231a1e41424b41e96ecfc3b"
+    },
+    {
+      "source_id": "HCD",
+      "work": "Officiel Christendom",
+      "edition_or_witness": "SKS 13 HCD, Hvad Christus dømmer om officiel Christendom. Danish edition of Søren Kierkegaards Skrifter, Det Kgl. Bibliotek, 6 PDF pages.",
+      "format": "Working Markdown",
+      "filename": "SKS 13 HCD - Hvad Christus dømmer om officiel Christendom.md",
+      "sha256": "ce83c86b8b0b1c6e1355b3aa26b80f8f042566df0eb2d90e399d5ae1e3306567"
+    },
+    {
+      "source_id": "HCD",
+      "work": "Officiel Christendom",
+      "edition_or_witness": "Det Kgl. Bibliotek, SKS",
+      "format": "PDF checked mechanically against its working text",
+      "filename": "SKS 13 HCD - Hvad Christus dømmer om officiel Christendom.pdf",
+      "sha256": "7c20d0543bc74ac47d9b29d9482d3a87fa26d14c39f4cab96922f6b5f480767c"
+    },
+    {
+      "source_id": "HG",
+      "work": "Hvad der skal gjøres",
+      "edition_or_witness": "SKS 14 HG, Hvad der skal gjøres. - det skee nu ved mig eller ved en Anden. Danish edition of Søren Kierkegaards Skrifter, Det Kgl. Bibliotek, 2 PDF pages.",
+      "format": "Working Markdown",
+      "filename": "SKS 14 HG - Hvad der skal gjøres. - det skee nu ved mig eller ved en Anden.md",
+      "sha256": "a7ea8ccdb8948781f314cf423660543e0a5af721f3a933f243276bfc88d9099a"
+    },
+    {
+      "source_id": "HG",
+      "work": "Hvad der skal gjøres",
+      "edition_or_witness": "Det Kgl. Bibliotek, SKS",
+      "format": "PDF checked mechanically against its working text",
+      "filename": "SKS 14 HG - Hvad der skal gjøres. - det skee nu ved mig eller ved en Anden.pdf",
+      "sha256": "919b366e9f9fdd509645919095e4323deee17530816091b1926c40faa4ec4de3"
+    },
+    {
+      "source_id": "HGS",
+      "work": "Hvilken grusom Straf!",
+      "edition_or_witness": "SKS 14 HGS, Hvilken grusom Straf!. Danish edition of Søren Kierkegaards Skrifter, Det Kgl. Bibliotek, 3 PDF pages.",
+      "format": "Working Markdown",
+      "filename": "SKS 14 HGS - Hvilken grusom Straf.md",
+      "sha256": "f32299e8f41183e80cd14809ce9545849b851fd53e8928b945136f7423fd1bfe"
+    },
+    {
+      "source_id": "HGS",
+      "work": "Hvilken grusom Straf!",
+      "edition_or_witness": "Det Kgl. Bibliotek, SKS",
+      "format": "PDF checked mechanically against its working text",
+      "filename": "SKS 14 HGS - Hvilken grusom Straf.pdf",
+      "sha256": "e6153b48b2524e9be3a71ec650a39a21fa72b1fa45fdbf62834b6c5cf6df0593"
+    },
+    {
+      "source_id": "HJV",
+      "work": "Hvad jeg vil?",
+      "edition_or_witness": "SKS 14 HJV, Hvad jeg vil?. Danish edition of Søren Kierkegaards Skrifter, Det Kgl. Bibliotek, 3 PDF pages.",
+      "format": "Working Markdown",
+      "filename": "SKS 14 HJV - Hvad jeg vil.md",
+      "sha256": "cd4acbf82e37639f655800cdeb278e96f4d65997183c40402e1b0d0cd11d8ec3"
+    },
+    {
+      "source_id": "HJV",
+      "work": "Hvad jeg vil?",
+      "edition_or_witness": "Det Kgl. Bibliotek, SKS",
+      "format": "PDF checked mechanically against its working text",
+      "filename": "SKS 14 HJV - Hvad jeg vil.pdf",
+      "sha256": "aec91ad15219919d29f22f091dfe909f38cddfca56dad12565873bce6506b94c"
+    },
+    {
+      "source_id": "IC",
+      "work": "Indøvelse i Christendom",
+      "edition_or_witness": "SKS 12 IC, Indøvelse i Christendom. Danish edition of Søren Kierkegaards Skrifter, Det Kgl. Bibliotek, 89 PDF pages.",
+      "format": "Working Markdown",
+      "filename": "SKS 12 IC - Indøvelse i Christendom.md",
+      "sha256": "e0205659a72c4149ed729c514ce8256ab8068357736ea12042d970a767c11dc2"
+    },
+    {
+      "source_id": "IC",
+      "work": "Indøvelse i Christendom",
+      "edition_or_witness": "Det Kgl. Bibliotek, SKS",
+      "format": "PDF checked mechanically against its working text",
+      "filename": "SKS 12 IC - Indøvelse i Christendom.pdf",
+      "sha256": "176067e75418891c6e91845fb13b2c0b5a631e77d3825ab9b07e6f0abe5aace5"
+    },
+    {
+      "source_id": "KKS",
+      "work": "Krisen og en Krise",
+      "edition_or_witness": "SKS 14 KKS, Krisen og en Krise i en Skuespillerindes Liv I-IV. Danish edition of Søren Kierkegaards Skrifter, Det Kgl. Bibliotek, 10 PDF pages.",
+      "format": "Working Markdown",
+      "filename": "SKS 14 KKS - Krisen og en Krise i en Skuespillerindes Liv I-IV.md",
+      "sha256": "848a639c027d2edf04a5296bb51e196e8edae5efa5c71c857d1a879e26816515"
+    },
+    {
+      "source_id": "KKS",
+      "work": "Krisen og en Krise",
+      "edition_or_witness": "Det Kgl. Bibliotek, SKS",
+      "format": "PDF checked mechanically against its working text",
+      "filename": "SKS 14 KKS - Krisen og en Krise i en Skuespillerindes Liv I-IV.pdf",
+      "sha256": "22a5094175abbe97812afbe4c14b6c97665c0b2d6c502fc78665ccd4079987b6"
+    },
+    {
+      "source_id": "KM",
+      "work": "Morgenbetragtninger",
+      "edition_or_witness": "SKS 14 KM, Kjøbenhavnspostens Morgenbetragtninger i Nr. 43. Danish edition of Søren Kierkegaards Skrifter, Det Kgl. Bibliotek, 4 PDF pages.",
+      "format": "Working Markdown",
+      "filename": "SKS 14 KM - Kjøbenhavnspostens Morgenbetragtninger i Nr. 43.md",
+      "sha256": "660ec6667c001fcc70c05fb1d67e087f46ecc14b5e6d89b097160164e04d48a2"
+    },
+    {
+      "source_id": "KM",
+      "work": "Morgenbetragtninger",
+      "edition_or_witness": "Det Kgl. Bibliotek, SKS",
+      "format": "PDF checked mechanically against its working text",
+      "filename": "SKS 14 KM - Kjøbenhavnspostens Morgenbetragtninger i Nr. 43.pdf",
+      "sha256": "8baa2c928d7bb7a8e5bb9c8653bab431baa6db0683c651d5d043211ace2b3be0"
+    },
+    {
+      "source_id": "LF",
+      "work": "Lilien og Fuglen",
+      "edition_or_witness": "SKS 11 LF, Lilien paa Marken og Fuglen under Himlen. Danish edition of Søren Kierkegaards Skrifter, Det Kgl. Bibliotek, 17 PDF pages.",
+      "format": "Working Markdown",
+      "filename": "SKS 11 LF - Lilien paa Marken og Fuglen under Himlen.md",
+      "sha256": "494b09efcb3a30ce2df831227e055475ad38297a0c481a5859115ed776446e03"
+    },
+    {
+      "source_id": "LF",
+      "work": "Lilien og Fuglen",
+      "edition_or_witness": "Det Kgl. Bibliotek, SKS",
+      "format": "PDF checked mechanically against its working text",
+      "filename": "SKS 11 LF - Lilien paa Marken og Fuglen under Himlen.pdf",
+      "sha256": "0a8fbed34e048955638e26806d7fdaa73ad53f92e7f130964d4ce67ab70aedf6"
+    },
+    {
+      "source_id": "LP",
+      "work": "Papers of One Still Living",
+      "edition_or_witness": "SKS 1 LP, Af en endnu Levendes Papirer. Danish edition of Søren Kierkegaards Skrifter, Det Kgl. Bibliotek, 20 PDF pages.",
+      "format": "Working Markdown",
+      "filename": "SKS 1 LP - Af en endnu Levendes Papirer.md",
+      "sha256": "0d10dbd4eb5d341c3c3f391e4608997308458e5e64b094f7e41b180e8882fc5a"
+    },
+    {
+      "source_id": "LP",
+      "work": "Papers of One Still Living",
+      "edition_or_witness": "Det Kgl. Bibliotek, SKS",
+      "format": "PDF checked mechanically against its working text",
+      "filename": "SKS 1 LP - Af en endnu Levendes Papirer.pdf",
+      "sha256": "c353871edca903a780a88c18729a4ab07c7e407122e3cabd6a6ba5cefdd067ee"
+    },
+    {
+      "source_id": "OI1",
+      "work": "Øieblikket 1",
+      "edition_or_witness": "SKS 13 OI1, Øieblikket Nr. 1. Danish edition of Søren Kierkegaards Skrifter, Det Kgl. Bibliotek, 6 PDF pages.",
+      "format": "Working Markdown",
+      "filename": "SKS 13 OI1 - Øieblikket Nr. 1.md",
+      "sha256": "baa4a79e245933e89f68822834d786abce86f49972036b2e4941b5fbcfc5b76c"
+    },
+    {
+      "source_id": "OI1",
+      "work": "Øieblikket 1",
+      "edition_or_witness": "Det Kgl. Bibliotek, SKS",
+      "format": "PDF checked mechanically against its working text",
+      "filename": "SKS 13 OI1 - Øieblikket Nr. 1.pdf",
+      "sha256": "5af93cd03aba0c8d3fa99eb62aef5e697f922f5142c57de5a00f6170a19d894d"
+    },
+    {
+      "source_id": "OI10",
+      "work": "Øieblikket 10",
+      "edition_or_witness": "SKS 13 OI10, Øieblikket Nr. 10. Danish edition of Søren Kierkegaards Skrifter, Det Kgl. Bibliotek, 13 PDF pages. Count the surviving number as a text. The passage does not establish its circulation during the author’s lifetime.",
+      "format": "Working Markdown",
+      "filename": "SKS 13 OI10 - Øieblikket Nr. 10.md",
+      "sha256": "c0eb4517ad1833b2357b1ef1d89a1c0d97aaa99686a1c93b24b2d71bc630d6c9"
+    },
+    {
+      "source_id": "OI10",
+      "work": "Øieblikket 10",
+      "edition_or_witness": "Det Kgl. Bibliotek, SKS",
+      "format": "PDF checked mechanically against its working text",
+      "filename": "SKS 13 OI10 - Øieblikket Nr. 10.pdf",
+      "sha256": "3623df1a98ecf857420b0d8a58c34eac7503c40e7017a64840faecd2c1569b5b"
+    },
+    {
+      "source_id": "OI2",
+      "work": "Øieblikket 2",
+      "edition_or_witness": "SKS 13 OI2, Øieblikket Nr. 2. Danish edition of Søren Kierkegaards Skrifter, Det Kgl. Bibliotek, 10 PDF pages.",
+      "format": "Working Markdown",
+      "filename": "SKS 13 OI2 - Øieblikket Nr. 2.md",
+      "sha256": "10735abeb652ea23ac97387d2ee52477cd062c4e9afd1c63f3a0877f4a305277"
+    },
+    {
+      "source_id": "OI2",
+      "work": "Øieblikket 2",
+      "edition_or_witness": "Det Kgl. Bibliotek, SKS",
+      "format": "PDF checked mechanically against its working text",
+      "filename": "SKS 13 OI2 - Øieblikket Nr. 2.pdf",
+      "sha256": "39f406b681528188cd1288ac8dced6b838d4ed28b139369f45ae213013446826"
+    },
+    {
+      "source_id": "OI3",
+      "work": "Øieblikket 3",
+      "edition_or_witness": "SKS 13 OI3, Øieblikket Nr. 3. Danish edition of Søren Kierkegaards Skrifter, Det Kgl. Bibliotek, 6 PDF pages.",
+      "format": "Working Markdown",
+      "filename": "SKS 13 OI3 - Øieblikket Nr. 3.md",
+      "sha256": "f6c8a8e96db339abbca59afe81ba3cb15fb66f13cec1c8ffdb3f211a88f4fce1"
+    },
+    {
+      "source_id": "OI3",
+      "work": "Øieblikket 3",
+      "edition_or_witness": "Det Kgl. Bibliotek, SKS",
+      "format": "PDF checked mechanically against its working text",
+      "filename": "SKS 13 OI3 - Øieblikket Nr. 3.pdf",
+      "sha256": "0951c577f770e6fd5f48535838dd3b2e6fdca477b01646f62c884f78c7b88491"
+    },
+    {
+      "source_id": "OI4",
+      "work": "Øieblikket 4",
+      "edition_or_witness": "SKS 13 OI4, Øieblikket Nr. 4. Danish edition of Søren Kierkegaards Skrifter, Det Kgl. Bibliotek, 8 PDF pages.",
+      "format": "Working Markdown",
+      "filename": "SKS 13 OI4 - Øieblikket Nr. 4.md",
+      "sha256": "9f63032ed133dae56f29c2a48f176065d6f0cf420cc9632fd34fc15fa1502604"
+    },
+    {
+      "source_id": "OI4",
+      "work": "Øieblikket 4",
+      "edition_or_witness": "Det Kgl. Bibliotek, SKS",
+      "format": "PDF checked mechanically against its working text",
+      "filename": "SKS 13 OI4 - Øieblikket Nr. 4.pdf",
+      "sha256": "94ab74175c94241eab357a6daed7e269c476447b09c69d7b39d9dc409f604797"
+    },
+    {
+      "source_id": "OI5",
+      "work": "Øieblikket 5",
+      "edition_or_witness": "SKS 13 OI5, Øieblikket Nr. 5. Danish edition of Søren Kierkegaards Skrifter, Det Kgl. Bibliotek, 11 PDF pages.",
+      "format": "Working Markdown",
+      "filename": "SKS 13 OI5 - Øieblikket Nr. 5.md",
+      "sha256": "d78f862b80e8732f3e14542085ab71fe4fecec5983b680846948acb384a5ce6f"
+    },
+    {
+      "source_id": "OI5",
+      "work": "Øieblikket 5",
+      "edition_or_witness": "Det Kgl. Bibliotek, SKS",
+      "format": "PDF checked mechanically against its working text",
+      "filename": "SKS 13 OI5 - Øieblikket Nr. 5.pdf",
+      "sha256": "5b3deaa7dd8b4b36b0387ba5ee5786d0613aee4571634f8b00a0ebfa64d7cf61"
+    },
+    {
+      "source_id": "OI6",
+      "work": "Øieblikket 6",
+      "edition_or_witness": "SKS 13 OI6, Øieblikket Nr. 6. Danish edition of Søren Kierkegaards Skrifter, Det Kgl. Bibliotek, 11 PDF pages.",
+      "format": "Working Markdown",
+      "filename": "SKS 13 OI6 - Øieblikket Nr. 6.md",
+      "sha256": "e25555c5b8999932e7aa85e5abf3810eccfde9bc6850785a93436179892d6573"
+    },
+    {
+      "source_id": "OI6",
+      "work": "Øieblikket 6",
+      "edition_or_witness": "Det Kgl. Bibliotek, SKS",
+      "format": "PDF checked mechanically against its working text",
+      "filename": "SKS 13 OI6 - Øieblikket Nr. 6.pdf",
+      "sha256": "21d2c990e3e266610dd589473fb4932564a56722ea00f88e2a8ec5d54eba5179"
+    },
+    {
+      "source_id": "OI7",
+      "work": "Øieblikket 7",
+      "edition_or_witness": "SKS 13 OI7, Øieblikket Nr. 7. Danish edition of Søren Kierkegaards Skrifter, Det Kgl. Bibliotek, 16 PDF pages.",
+      "format": "Working Markdown",
+      "filename": "SKS 13 OI7 - Øieblikket Nr. 7.md",
+      "sha256": "7d535d4ea05a9ffff83b425d5ffffdd8041ae39ca5878a80e7b6b43e83c90f04"
+    },
+    {
+      "source_id": "OI7",
+      "work": "Øieblikket 7",
+      "edition_or_witness": "Det Kgl. Bibliotek, SKS",
+      "format": "PDF checked mechanically against its working text",
+      "filename": "SKS 13 OI7 - Øieblikket Nr. 7.pdf",
+      "sha256": "1aba5b93484de24bc5ee804d78f72b8bd9fa8540dcbc25ef42a06b17cfd03f50"
+    },
+    {
+      "source_id": "OI8",
+      "work": "Øieblikket 8",
+      "edition_or_witness": "SKS 13 OI8, Øieblikket Nr. 8. Danish edition of Søren Kierkegaards Skrifter, Det Kgl. Bibliotek, 10 PDF pages.",
+      "format": "Working Markdown",
+      "filename": "SKS 13 OI8 - Øieblikket Nr. 8.md",
+      "sha256": "ff478b2d1cb00a0c867a2b1b61d878d808526728e376ac7817260260f286adcd"
+    },
+    {
+      "source_id": "OI8",
+      "work": "Øieblikket 8",
+      "edition_or_witness": "Det Kgl. Bibliotek, SKS",
+      "format": "PDF checked mechanically against its working text",
+      "filename": "SKS 13 OI8 - Øieblikket Nr. 8.pdf",
+      "sha256": "5ba3291a6b624522b24d7fb177da42bee421515b6be276638bdff886f655b2d1"
+    },
+    {
+      "source_id": "OI9",
+      "work": "Øieblikket 9",
+      "edition_or_witness": "SKS 13 OI9, Øieblikket Nr. 9. Danish edition of Søren Kierkegaards Skrifter, Det Kgl. Bibliotek, 7 PDF pages.",
+      "format": "Working Markdown",
+      "filename": "SKS 13 OI9 - Øieblikket Nr. 9.md",
+      "sha256": "9821a6c48a921976d7197afc63a65274ec0ebbc28d9df22da0bb1b58c8154291"
+    },
+    {
+      "source_id": "OI9",
+      "work": "Øieblikket 9",
+      "edition_or_witness": "Det Kgl. Bibliotek, SKS",
+      "format": "PDF checked mechanically against its working text",
+      "filename": "SKS 13 OI9 - Øieblikket Nr. 9.pdf",
+      "sha256": "9dbba55874bfb29486a639688dc402aefd0e36d81ce841ae5717ddfccf580ae7"
+    },
+    {
+      "source_id": "OIA",
+      "work": "Et Øieblik, Hr. Andersen!",
+      "edition_or_witness": "SKS 15 OIA, Et Øieblik, Hr. Andersen!. Danish edition of Søren Kierkegaards Skrifter, Det Kgl. Bibliotek, 3 PDF pages. Treat as textual evidence with its own manuscript or posthumous transmission, without presuming contemporary reception.",
+      "format": "Working Markdown",
+      "filename": "SKS 15 OIA - Et Øieblik, Hr. Andersen.md",
+      "sha256": "e43d95dd567956e74d2abefd43de458e7d9f904243799656a30d39b86d9f588f"
+    },
+    {
+      "source_id": "OIA",
+      "work": "Et Øieblik, Hr. Andersen!",
+      "edition_or_witness": "Det Kgl. Bibliotek, SKS",
+      "format": "PDF checked mechanically against its working text",
+      "filename": "SKS 15 OIA - Et Øieblik, Hr. Andersen.pdf",
+      "sha256": "c01dce75872bc79ed8114c0a9a43b67260cacd7c23e63fb77b7f385265f04a43"
+    },
+    {
+      "source_id": "OIC",
+      "work": "Det nye Oplag",
+      "edition_or_witness": "SKS 14 OIC, Til det nye Oplag af »Indøvelse i Christendom.«. Danish edition of Søren Kierkegaards Skrifter, Det Kgl. Bibliotek, 2 PDF pages.",
+      "format": "Working Markdown",
+      "filename": "SKS 14 OIC - Til det nye Oplag af »Indøvelse i Christendom.«.md",
+      "sha256": "f77ef7b4d7158abe8721fd2828b2c731f06b2c1ef9ba8db097d43db3fe713b6a"
+    },
+    {
+      "source_id": "OIC",
+      "work": "Det nye Oplag",
+      "edition_or_witness": "Det Kgl. Bibliotek, SKS",
+      "format": "PDF checked mechanically against its working text",
+      "filename": "SKS 14 OIC - Til det nye Oplag af »Indøvelse i Christendom.«.pdf",
+      "sha256": "ee4bc741444b69e2371a1d4bfe70a09202daec6c86fc3f0bfff317d4a971a7c5"
+    },
+    {
+      "source_id": "OL",
+      "work": "Til Orla Lehmann",
+      "edition_or_witness": "SKS 14 OL, Til Hr. Orla Lehmann. Danish edition of Søren Kierkegaards Skrifter, Det Kgl. Bibliotek, 5 PDF pages.",
+      "format": "Working Markdown",
+      "filename": "SKS 14 OL - Til Hr. Orla Lehmann.md",
+      "sha256": "6cbdb929b383305e4744dd256ab3ffffec1b2c05d9d1df79f5647f74c1d91413"
+    },
+    {
+      "source_id": "OL",
+      "work": "Til Orla Lehmann",
+      "edition_or_witness": "Det Kgl. Bibliotek, SKS",
+      "format": "PDF checked mechanically against its working text",
+      "filename": "SKS 14 OL - Til Hr. Orla Lehmann.pdf",
+      "sha256": "28aabf825d7a2e4ffe284c4612349a17b90573633fa80fc5412479aac5fb0c49"
+    },
+    {
+      "source_id": "OTA",
+      "work": "Taler i forskjellig Aand",
+      "edition_or_witness": "SKS 8 OTA, Opbyggelige Taler i forskjellig Aand. Danish edition of Søren Kierkegaards Skrifter, Det Kgl. Bibliotek, 117 PDF pages.",
+      "format": "Working Markdown",
+      "filename": "SKS 8 OTA - Opbyggelige Taler i forskjellig Aand.md",
+      "sha256": "a1388fb75b3097db85b85aba42bec924d55e09dae68d81a9c88bcabf2dd854ae"
+    },
+    {
+      "source_id": "OTA",
+      "work": "Taler i forskjellig Aand",
+      "edition_or_witness": "Det Kgl. Bibliotek, SKS",
+      "format": "PDF checked mechanically against its working text",
+      "filename": "SKS 8 OTA - Opbyggelige Taler i forskjellig Aand.pdf",
+      "sha256": "f3a78940b6769eae4034b8f77d3c9bf1b55a48300c00ada5dc73a68a70fe9058"
+    },
+    {
+      "source_id": "PCS",
+      "work": "Phister som Scipio",
+      "edition_or_witness": "SKS 16 PCS, Hr. Phister som Captain Scipio. Danish edition of Søren Kierkegaards Skrifter, Det Kgl. Bibliotek, 8 PDF pages. Treat as textual evidence with its own manuscript or posthumous transmission, without presuming contemporary reception.",
+      "format": "Working Markdown",
+      "filename": "SKS 16 PCS - Hr. Phister som Captain Scipio.md",
+      "sha256": "e6e8b2397b53196cf3612c079dd227a85299d791de634cf92a3558e7b3556f7b"
+    },
+    {
+      "source_id": "PCS",
+      "work": "Phister som Scipio",
+      "edition_or_witness": "Det Kgl. Bibliotek, SKS",
+      "format": "PDF checked mechanically against its working text",
+      "filename": "SKS 16 PCS - Hr. Phister som Captain Scipio.pdf",
+      "sha256": "9ceec3b26b1f8061c8355882d77dfaf276f07c2d6e8216cbce29474dfe0d6b40"
+    },
+    {
+      "source_id": "PF",
+      "work": "Literair Politi-Forretning",
+      "edition_or_witness": "SKS 14 PF, Det dialektiske Resultat af en literair Politi-Forretning. Danish edition of Søren Kierkegaards Skrifter, Det Kgl. Bibliotek, 3 PDF pages.",
+      "format": "Working Markdown",
+      "filename": "SKS 14 PF - Det dialektiske Resultat af en literair Politi-Forretning.md",
+      "sha256": "db22a3ab2e57de689d53c69cea6046ae7c1c14575c5b67f5ac5fc3ef7bfc1acd"
+    },
+    {
+      "source_id": "PF",
+      "work": "Literair Politi-Forretning",
+      "edition_or_witness": "Det Kgl. Bibliotek, SKS",
+      "format": "PDF checked mechanically against its working text",
+      "filename": "SKS 14 PF - Det dialektiske Resultat af en literair Politi-Forretning.pdf",
+      "sha256": "1cdd3912c06c5c774cd982924c55973acc38a6c9d4e9b29e50daac63484e0d2f"
+    },
+    {
+      "source_id": "PH",
+      "work": "Taksigelse til Heiberg",
+      "edition_or_witness": "SKS 14 PH, Taksigelse til Hr. Professor Heiberg. Danish edition of Søren Kierkegaards Skrifter, Det Kgl. Bibliotek, 3 PDF pages.",
+      "format": "Working Markdown",
+      "filename": "SKS 14 PH - Taksigelse til Hr. Professor Heiberg.md",
+      "sha256": "4609ce26d94121b0cb9f235460dbb26496272f628b0ef1a1b3c9539830064dcc"
+    },
+    {
+      "source_id": "PH",
+      "work": "Taksigelse til Heiberg",
+      "edition_or_witness": "Det Kgl. Bibliotek, SKS",
+      "format": "PDF checked mechanically against its working text",
+      "filename": "SKS 14 PH - Taksigelse til Hr. Professor Heiberg.pdf",
+      "sha256": "2b0e82bcb229ef6755cd60e770389f7a8a7f43778bc0a20e41c407f08cccd89e"
+    },
+    {
+      "source_id": "PPM",
+      "work": "En Opfordring",
+      "edition_or_witness": "SKS 14 PPM, En Opfordring til mig fra Pastor Paludan-Müller. Danish edition of Søren Kierkegaards Skrifter, Det Kgl. Bibliotek, 3 PDF pages.",
+      "format": "Working Markdown",
+      "filename": "SKS 14 PPM - En Opfordring til mig fra Pastor Paludan-Müller.md",
+      "sha256": "4d6e90cd307f03071b8d74809abd38ebe40025b33140695dd5ad9e4f6ec2e8b2"
+    },
+    {
+      "source_id": "PPM",
+      "work": "En Opfordring",
+      "edition_or_witness": "Det Kgl. Bibliotek, SKS",
+      "format": "PDF checked mechanically against its working text",
+      "filename": "SKS 14 PPM - En Opfordring til mig fra Pastor Paludan-Müller.pdf",
+      "sha256": "4acb7363bfdab58f2a6e732a08af65518c4ec6cb00daf3e83ff2685b26fc30b5"
+    },
+    {
+      "source_id": "PS",
+      "work": "Postscript I",
+      "edition_or_witness": "Concluding Unscientific Postscript to Philosophical Fragments, Princeton 1992, edited and translated by Howard V. and Edna H. Hong. Volume I is the main work, with an address by Climacus and a separate signed explanation. Scanned text with OCR noise.",
+      "format": "Working Markdown",
+      "filename": "Concluding Unscientific Postscript to Philosophical Fragments - Volume I.md",
+      "sha256": "20d298011461947c2030c21d16d42c2c93052155729dea4cd8d09e48f7d39db1"
+    },
+    {
+      "source_id": "PS",
+      "work": "Postscript I",
+      "edition_or_witness": "Container matched to the English working text. Hashed for lineage, not claimed as a second reading.",
+      "format": "PDF",
+      "filename": "Concluding Unscientific Postscript to Philosophical Fragments - Volume I.pdf",
+      "sha256": "cdd889c522928db95cc114fa493d43aa394009b23f562960db4762fbb1942311"
+    },
+    {
+      "source_id": "PS2",
+      "work": "Postscript II",
+      "edition_or_witness": "Container matched to the English working text. Hashed for lineage, not claimed as a second reading.",
+      "format": "PDF",
+      "filename": "Concluding Unscientific Postscript to Philosophical Fragments, Volume 2 (Kierkegaard, SørenHong etc.) ().pdf",
+      "sha256": "d628bdca6904abcd52fbea1a500f6a36cb80040fd00f91df33a0d91bbbfc2cb9"
+    },
+    {
+      "source_id": "PS2",
+      "work": "Postscript II",
+      "edition_or_witness": "Princeton 1992, edited and translated by Howard V. and Edna H. Hong. Historical introduction, supplementary papers and critical apparatus. A sketch, cancellation or marginal note is not a line of the final book.",
+      "format": "Working Markdown",
+      "filename": "Concluding-Unscientific-Postscript-to-Philosophical-Fragments-Volume-2-Kierkegaa.md",
+      "sha256": "a41d8fec96e45ae0e08d2de14f5730b0539b916478264cf9f84f18e15d573353"
+    },
+    {
+      "source_id": "RK",
+      "work": "Klemtningen",
+      "edition_or_witness": "SKS 14 RK, Var det rigtigst nu at »standse med Klemtningen«?. Danish edition of Søren Kierkegaards Skrifter, Det Kgl. Bibliotek, 2 PDF pages.",
+      "format": "Working Markdown",
+      "filename": "SKS 14 RK - Var det rigtigst nu at »standse med Klemtningen«.md",
+      "sha256": "45e13a2609af0339a5dad1c5b0231506f1af7232ba2e776d4c4672be0c05e644"
+    },
+    {
+      "source_id": "RK",
+      "work": "Klemtningen",
+      "edition_or_witness": "Det Kgl. Bibliotek, SKS",
+      "format": "PDF checked mechanically against its working text",
+      "filename": "SKS 14 RK - Var det rigtigst nu at »standse med Klemtningen«.pdf",
+      "sha256": "e9027dfb82809212cfb8cfa7962470a95fcbe3ce22582953cb76c6a20bf9db9d"
+    },
+    {
+      "source_id": "SA",
+      "work": "Salt",
+      "edition_or_witness": "SKS 14 SA, »Salt«; thi »Christenhed« er: Christendoms Forraadnelse; »en christen Verden« er: Affaldet fra Christendommen. Danish edition of Søren Kierkegaards Skrifter, Det Kgl. Bibliotek, 3 PDF pages.",
+      "format": "Working Markdown",
+      "filename": "SKS 14 SA - »Salt«; thi »Christenhed« er Christendoms Forraadnelse; »en….md",
+      "sha256": "8f09fe025f4ef464636fbd36ab1fd36a7fafc41ec56e0570c5c765504794d15d"
+    },
+    {
+      "source_id": "SA",
+      "work": "Salt",
+      "edition_or_witness": "Det Kgl. Bibliotek, SKS",
+      "format": "PDF checked mechanically against its working text",
+      "filename": "SKS 14 SA - »Salt«; thi »Christenhed« er Christendoms Forraadnelse; »en….pdf",
+      "sha256": "4b22bb6884fbfc204b177ef2ded76ef0d15485738644fbff6256021f815feb0b"
+    },
+    {
+      "source_id": "SBM",
+      "work": "Stridspunktet med Martensen",
+      "edition_or_witness": "SKS 14 SBM, Stridspunktet med Biskop Martensen; som, christeligt, afgjørende for det i Forveien, christeligt seet, mislige kirkelige Bestaaende. Danish edition of Søren Kierkegaards Skrifter, Det Kgl. Bibliotek, 3 PDF pages.",
+      "format": "Working Markdown",
+      "filename": "SKS 14 SBM - Stridspunktet med Biskop Martensen; som, christeligt….md",
+      "sha256": "4529d76897f27087625c55bb4af49981cb8cad6f2ead85cf3bf34d66b238a58e"
+    },
+    {
+      "source_id": "SBM",
+      "work": "Stridspunktet med Martensen",
+      "edition_or_witness": "Det Kgl. Bibliotek, SKS",
+      "format": "PDF checked mechanically against its working text",
+      "filename": "SKS 14 SBM - Stridspunktet med Biskop Martensen; som, christeligt….pdf",
+      "sha256": "115c80e1e3addc4fa2a1c950cce82ba169a90697bdc7e33fa893bb6b7f094144"
+    },
+    {
+      "source_id": "SD",
+      "work": "Sickness unto Death",
+      "edition_or_witness": "Container matched to the English working text. Hashed for lineage, not claimed as a second reading.",
+      "format": "EPUB",
+      "filename": "The Sickness Unto Death (Søren Kierkegaard, Alastair Hannay) ().epub",
+      "sha256": "68d923db645b313fa3b836ae45de443af3a9db34fff9607b8c28fc7fd69cb6d4"
+    },
+    {
+      "source_id": "SD",
+      "work": "Sickness unto Death",
+      "edition_or_witness": "English translation by Alastair Hannay. Anti-Climacus speaks under Kierkegaard’s editorship. The translator’s introduction is a separate voice.",
+      "format": "Working Markdown",
+      "filename": "The-Sickness-Unto-Death-Sren-Kierkegaard-Alastair-Hannay-.md",
+      "sha256": "660981bc58c630c02e53cdeb2a570215f69c8b0e14f6a68658a0f68ad9c10917"
+    },
+    {
+      "source_id": "SD",
+      "work": "Sickness unto Death",
+      "edition_or_witness": "Bilingual selection, title and edition metadata checked as an editorial derivative. No independent attribution.",
+      "format": "Selected Markdown",
+      "filename": "一件事也沒有成為現實，倒顯得事事都有可能（When Nothing Becomes Actual, Everything Seems Possible）.md",
+      "sha256": "fbf15132cd727b11b74256a83e6b5c9a35ddfcaeea0e968f9bf29f0b649a2f9f"
+    },
+    {
+      "source_id": "SD",
+      "work": "Sickness unto Death",
+      "edition_or_witness": "Bilingual selection, title and edition metadata checked as an editorial derivative. No independent attribution.",
+      "format": "Selected Markdown",
+      "filename": "人丟了自己，旁人竟可毫無察覺（A Man Can Lose Himself Without Anyone Noticing）.md",
+      "sha256": "e2413ad0d038bd38b6fd45fc77d13ed8cb8db0d618676c2b85b270aad0ce9b1d"
+    },
+    {
+      "source_id": "SD",
+      "work": "Sickness unto Death",
+      "edition_or_witness": "Bilingual selection, title and edition metadata checked as an editorial derivative. No independent attribution.",
+      "format": "Selected Markdown",
+      "filename": "人可以安穩到連自己的絕望也察覺不到（A Man Can Feel So Secure That He Never Notices His Despair）.md",
+      "sha256": "9665863246cb684bffb2bc1e7d0d7e51f2044dbfc91971ef675964bff046a9ca"
+    },
+    {
+      "source_id": "SD",
+      "work": "Sickness unto Death",
+      "edition_or_witness": "Bilingual selection, title and edition metadata checked as an editorial derivative. No independent attribution.",
+      "format": "Selected Markdown",
+      "filename": "人可能捨不得放下痛苦，因為那是他控訴整個存在的證據（A Man May Cling to His Pain as Evidence Against All Existence）.md",
+      "sha256": "641ede75bdd2ec9fa4b6ab014778b3f1fee6f972edc350a9acd370552e171f48"
+    },
+    {
+      "source_id": "SD",
+      "work": "Sickness unto Death",
+      "edition_or_witness": "Bilingual selection, title and edition metadata checked as an editorial derivative. No independent attribution.",
+      "format": "Selected Markdown",
+      "filename": "人為自己的軟弱而絕望，也可能是出於驕傲（Pride Can Make a Man Despair over His Own Weakness）.md",
+      "sha256": "7e7bf725451e1737ad349e374e15de3f18bef09979083e9d65094b464794498a"
+    },
+    {
+      "source_id": "SD",
+      "work": "Sickness unto Death",
+      "edition_or_witness": "Bilingual selection, title and edition metadata checked as an editorial derivative. No independent attribution.",
+      "format": "Selected Markdown",
+      "filename": "少年的幻想寄於希望，成年人的幻想寄於回憶（The Young Have Illusions About the Future and Their Elders About the Past）.md",
+      "sha256": "a5341ae58b6678af5f139f935787477c56a80a99d0dc67d79c8811232b1fea5c"
+    },
+    {
+      "source_id": "SFV",
+      "work": "Synspunktet",
+      "edition_or_witness": "SKS 16 SFV, Synspunktet for min Forfatter-Virksomhed. Danish edition of Søren Kierkegaards Skrifter, Det Kgl. Bibliotek, 43 PDF pages. Treat as textual evidence with its own manuscript or posthumous transmission, without presuming contemporary reception.",
+      "format": "Working Markdown",
+      "filename": "SKS 16 SFV - Synspunktet for min Forfatter-Virksomhed.md",
+      "sha256": "9499dec2c8a3cf985f7634a4f49481c1ed7a904a56deecae954338d54655edc1"
+    },
+    {
+      "source_id": "SFV",
+      "work": "Synspunktet",
+      "edition_or_witness": "Det Kgl. Bibliotek, SKS",
+      "format": "PDF checked mechanically against its working text",
+      "filename": "SKS 16 SFV - Synspunktet for min Forfatter-Virksomhed.pdf",
+      "sha256": "69b680b284c9d91ffe8fcbe263d3f7a9a38ecc645b1955bb77d4ca787ecf10bd"
+    },
+    {
+      "source_id": "SLV",
+      "work": "Stadier paa Livets Vei",
+      "edition_or_witness": "SKS 6 SLV, Stadier paa Livets Vei. Danish edition of Søren Kierkegaards Skrifter, Det Kgl. Bibliotek, 182 PDF pages.",
+      "format": "Working Markdown",
+      "filename": "SKS 6 SLV - Stadier paa Livets Vei.md",
+      "sha256": "0a167766f832190c99db422202c5a71ce5f94ff4aeb721e9912a7b6828826cbc"
+    },
+    {
+      "source_id": "SLV",
+      "work": "Stadier paa Livets Vei",
+      "edition_or_witness": "Det Kgl. Bibliotek, SKS",
+      "format": "PDF checked mechanically against its working text",
+      "filename": "SKS 6 SLV - Stadier paa Livets Vei.pdf",
+      "sha256": "53029dc20ff71af3719eba3675109a7e88f7e4f0d5c78e9ffa53600bd308ee29"
+    },
+    {
+      "source_id": "TA",
+      "work": "Two Ages",
+      "edition_or_witness": "Container matched to the English working text. Hashed for lineage, not claimed as a second reading.",
+      "format": "PDF",
+      "filename": "Kierkegaards Writings, XIV Two Ages The Age of Revolution and the Present Age A Literary Review (Kierkegaard, Søren Hong etc.) ().pdf",
+      "sha256": "84fff8941f2fe3126c4486101a4f9054e827a0428f2e1804a9b77107965d6554"
+    },
+    {
+      "source_id": "TA",
+      "work": "Two Ages",
+      "edition_or_witness": "Signed review of Thomasine Gyllembourg’s novel, English translation by Howard V. and Edna H. Hong, Princeton 1978. The critic, her characters and her own response to the review are distinct.",
+      "format": "Working Markdown",
+      "filename": "Kierkegaards-Writings-XIV-Two-Ages-The-Age-of-Revolution-and-the-Present-Age-A-L.md",
+      "sha256": "d1ebe5aca11c2960e7cbb60643e614f47e592866e9745c72aedbe0bd97afa89f"
+    },
+    {
+      "source_id": "TA",
+      "work": "Two Ages",
+      "edition_or_witness": "Bilingual selection, title and edition metadata checked as an editorial derivative. No independent attribution.",
+      "format": "Selected Markdown",
+      "filename": "今天附和公眾意見的人，明天就可能遭公眾喝倒采（The Public May Hiss Tomorrow at the Man Who Echoes Its Opinion Today）.md",
+      "sha256": "8a48ee7a7652db8ed0ae1dfac0c446e7e3443f9b48f977648756f48c255dbd83"
+    },
+    {
+      "source_id": "TA",
+      "work": "Two Ages",
+      "edition_or_witness": "Bilingual selection, title and edition metadata checked as an editorial derivative. No independent attribution.",
+      "format": "Selected Markdown",
+      "filename": "把別人拉平的人一旦得手，也就拉平了自己（Whoever Succeeds in Leveling Others Levels Himself）.md",
+      "sha256": "c4467efa0f75ffc4f1aec77d5698a426622960530f9ab4760f945907dc8a4e6a"
+    },
+    {
+      "source_id": "TA",
+      "work": "Two Ages",
+      "edition_or_witness": "Bilingual selection, title and edition metadata checked as an editorial derivative. No independent attribution.",
+      "format": "Selected Markdown",
+      "filename": "熱情到了最高處，明知怎樣做最穩妥也不肯照辦（The Highest Enthusiasm Knows What Prudence Advises and Refuses to Do It）.md",
+      "sha256": "3cdf4ff1667f5789b692486d64db143c7c0ef9e0c154d816ff29c2e69b899de5"
+    },
+    {
+      "source_id": "TA",
+      "work": "Two Ages",
+      "edition_or_witness": "Bilingual selection, title and edition metadata checked as an editorial derivative. No independent attribution.",
+      "format": "Selected Markdown",
+      "filename": "缺乏激情的時代為裝出來的勇敢喝采（An Age Without Passion Applauds a Show of Daring）.md",
+      "sha256": "8256f465df84ea0a2095c7467e843bb41347c855edecf835b0eff254cbbdd187"
+    },
+    {
+      "source_id": "TAF",
+      "work": "To Taler ved Altergangen",
+      "edition_or_witness": "SKS 12 TAF, To Taler ved Altergangen om Fredagen. Danish edition of Søren Kierkegaards Skrifter, Det Kgl. Bibliotek, 9 PDF pages.",
+      "format": "Working Markdown",
+      "filename": "SKS 12 TAF - To Taler ved Altergangen om Fredagen.md",
+      "sha256": "6098b0317a4245b8e05b709c6bf0ace13deef1b0c0239048881345a3f4c520e1"
+    },
+    {
+      "source_id": "TAF",
+      "work": "To Taler ved Altergangen",
+      "edition_or_witness": "Det Kgl. Bibliotek, SKS",
+      "format": "PDF checked mechanically against its working text",
+      "filename": "SKS 12 TAF - To Taler ved Altergangen om Fredagen.pdf",
+      "sha256": "0e682eb8b20c8c6cc2b2f8ee827bffcc26bbded8db85f8eb585be9341f37b4a9"
+    },
+    {
+      "source_id": "TNS",
+      "work": "To nye Sandhedsvidner",
+      "edition_or_witness": "SKS 14 TNS, To nye Sandhedsvidner. Danish edition of Søren Kierkegaards Skrifter, Det Kgl. Bibliotek, 2 PDF pages.",
+      "format": "Working Markdown",
+      "filename": "SKS 14 TNS - To nye Sandhedsvidner.md",
+      "sha256": "f1832ca920aff55bee7205a002cc9ffaeee142f151c117e2e0db69c2f4568670"
+    },
+    {
+      "source_id": "TNS",
+      "work": "To nye Sandhedsvidner",
+      "edition_or_witness": "Det Kgl. Bibliotek, SKS",
+      "format": "PDF checked mechanically against its working text",
+      "filename": "SKS 14 TNS - To nye Sandhedsvidner.pdf",
+      "sha256": "72e9b8a6380bf1dde3084677dfc9991a86a236fca3eb32788e8bb481847ef464"
+    },
+    {
+      "source_id": "TS",
+      "work": "Til selvprøvelse",
+      "edition_or_witness": "SKS 13 TS, Til selvprøvelse Samtiden anbefalet. Danish edition of Søren Kierkegaards Skrifter, Det Kgl. Bibliotek, 29 PDF pages.",
+      "format": "Working Markdown",
+      "filename": "SKS 13 TS - Til selvprøvelse Samtiden anbefalet.md",
+      "sha256": "dfd25e7c62684fa8a46d41393dd7e333688dc186d54469fc6636e28d3bf02406"
+    },
+    {
+      "source_id": "TS",
+      "work": "Til selvprøvelse",
+      "edition_or_witness": "Det Kgl. Bibliotek, SKS",
+      "format": "PDF checked mechanically against its working text",
+      "filename": "SKS 13 TS - Til selvprøvelse Samtiden anbefalet.pdf",
+      "sha256": "cb91c15d61618876b3b7a81adc997c9de86fdeb9cdf00744e07d03cddd03ae4f"
+    },
+    {
+      "source_id": "TSA",
+      "work": "Tvende Smaa-Afhandlinger",
+      "edition_or_witness": "SKS 11 TSA, Tvende ethisk-religieuse Smaa-Afhandlinger. Danish edition of Søren Kierkegaards Skrifter, Det Kgl. Bibliotek, 20 PDF pages.",
+      "format": "Working Markdown",
+      "filename": "SKS 11 TSA - Tvende ethisk-religieuse Smaa-Afhandlinger.md",
+      "sha256": "9d9377fc092a6d4ea568649b8a39c41f2d3eef854de50d228e90a564843c8be9"
+    },
+    {
+      "source_id": "TSA",
+      "work": "Tvende Smaa-Afhandlinger",
+      "edition_or_witness": "Det Kgl. Bibliotek, SKS",
+      "format": "PDF checked mechanically against its working text",
+      "filename": "SKS 11 TSA - Tvende ethisk-religieuse Smaa-Afhandlinger.pdf",
+      "sha256": "95543def8c7a676977b1a761012c11ba89610966cbe2bbb81d877373b42d3b1a"
+    },
+    {
+      "source_id": "TTL",
+      "work": "Tre Taler ved tænkte Leiligheder",
+      "edition_or_witness": "SKS 5 TTL, Tre Taler ved tænkte Leiligheder. Danish edition of Søren Kierkegaards Skrifter, Det Kgl. Bibliotek, 32 PDF pages.",
+      "format": "Working Markdown",
+      "filename": "SKS 5 TTL - Tre Taler ved tænkte Leiligheder.md",
+      "sha256": "edf498b1c75b6a0bfefbe8b7517e480731ff750701d5ab6fe323929559d4348c"
+    },
+    {
+      "source_id": "TTL",
+      "work": "Tre Taler ved tænkte Leiligheder",
+      "edition_or_witness": "Det Kgl. Bibliotek, SKS",
+      "format": "PDF checked mechanically against its working text",
+      "filename": "SKS 5 TTL - Tre Taler ved tænkte Leiligheder.pdf",
+      "sha256": "168ada78d06c49d3b197cf82999474c3a54a0b9dc27ca19558c00b9ac516cc4e"
+    },
+    {
+      "source_id": "WL",
+      "work": "Works of Love",
+      "edition_or_witness": "Container matched to the English working text. Hashed for lineage, not claimed as a second reading.",
+      "format": "EPUB",
+      "filename": "Works of Love (Kierkegaard Søren) ().epub",
+      "sha256": "aae6645c1919f50e42b73e153ebcf888a0781023e028707a544e2bd2f0ea9d00"
+    },
+    {
+      "source_id": "WL",
+      "work": "Works of Love",
+      "edition_or_witness": "Container matched to the English working text. Hashed for lineage, not claimed as a second reading.",
+      "format": "PDF",
+      "filename": "Works of Love (Kierkegaard Søren) ().pdf",
+      "sha256": "867a690afade670c66ff70d9360210a4b7542c080693f23f8cb6c73807020874"
+    },
+    {
+      "source_id": "WL",
+      "work": "Works of Love",
+      "edition_or_witness": "Signed deliberations, English translation by Howard V. and Edna H. Hong, Princeton 1995. The sermon-like address, quoted biblical text and journal supplement have different roles.",
+      "format": "Working Markdown",
+      "filename": "Works-of-Love-Kierkegaard-Sren-.md",
+      "sha256": "7494fc095cfbc0328d430d604e77bc10238b0821ea2b2202993260286b587c03"
+    },
+    {
+      "source_id": "WL",
+      "work": "Works of Love",
+      "edition_or_witness": "Bilingual selection, title and edition metadata checked as an editorial derivative. No independent attribution.",
+      "format": "Selected Markdown",
+      "filename": "彼得不認基督的那一刻，身陷危險、需要拯救的是彼得（When Peter Denied Christ, It Was Peter Who Needed Saving）.md",
+      "sha256": "c3cc4ccdaaa443538f0c9ac2d5212c1831b5f845d455e187d10c067674cb3317"
+    },
+    {
+      "source_id": "WL",
+      "work": "Works of Love",
+      "edition_or_witness": "Bilingual selection, title and edition metadata checked as an editorial derivative. No independent attribution.",
+      "format": "Selected Markdown",
+      "filename": "愛的功課是發現眼前這個人可愛（Love Means Finding the Person Before You Lovable）.md",
+      "sha256": "7b56916e2e558e5efe0af4d67ea2f5905ff31465cf96ace5d4c74ff1731e1318"
+    },
+    {
+      "source_id": "YDR",
+      "work": "Om Rudelbach",
+      "edition_or_witness": "SKS 14 YDR, Foranlediget ved en Yttring af Dr. Rudelbach mig betræffende. Danish edition of Søren Kierkegaards Skrifter, Det Kgl. Bibliotek, 5 PDF pages.",
+      "format": "Working Markdown",
+      "filename": "SKS 14 YDR - Foranlediget ved en Yttring af Dr. Rudelbach mig betræffende.md",
+      "sha256": "6763c0c0653208e0264fcd3ef32b1021b6c991e15defd8ea327e02f003c0ed2b"
+    },
+    {
+      "source_id": "YDR",
+      "work": "Om Rudelbach",
+      "edition_or_witness": "Det Kgl. Bibliotek, SKS",
+      "format": "PDF checked mechanically against its working text",
+      "filename": "SKS 14 YDR - Foranlediget ved en Yttring af Dr. Rudelbach mig betræffende.pdf",
+      "sha256": "4691b19a12b08e170ded21b27f6342e82c6c2eccef0d6adda0ac0cd10c76f89e"
+    },
+    {
+      "source_id": "YTS",
+      "work": "Ypperstepræsten m.fl.",
+      "edition_or_witness": "SKS 11 YTS, »Ypperstepræsten« - »Tolderen« - »Synderinden«. Danish edition of Søren Kierkegaards Skrifter, Det Kgl. Bibliotek, 12 PDF pages.",
+      "format": "Working Markdown",
+      "filename": "SKS 11 YTS - »Ypperstepræsten« - »Tolderen« - »Synderinden«.md",
+      "sha256": "e445ef6bd35a666cb32bf17ed2dd04fd8cb6630b0ca66daaa3aa98e596e98490"
+    },
+    {
+      "source_id": "YTS",
+      "work": "Ypperstepræsten m.fl.",
+      "edition_or_witness": "Det Kgl. Bibliotek, SKS",
+      "format": "PDF checked mechanically against its working text",
+      "filename": "SKS 11 YTS - »Ypperstepræsten« - »Tolderen« - »Synderinden«.pdf",
+      "sha256": "fa99873a21ec6625ba585700de49f9ce3e3e3457cc4144068763541f845a9984"
+    },
+    {
+      "source_id": "index",
+      "work": "Bilingual Notes",
+      "edition_or_witness": "Editorial directory for 19 selections. No additional author work.",
+      "format": "Index",
+      "filename": "Selected Writings - Bilingual Notes.md",
+      "sha256": "774d762c22a7564d9bb8e9e015c4cfec2f63f4d6d8d76c908c258b8e03df58b4"
+    }
+  ]
+}

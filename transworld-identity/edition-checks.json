@@ -1,0 +1,4095 @@
+{
+  "method": "SHA-256 on bytes. Normalized body comparison after removing headers, navigation, figures, PDF and margin markers, headings and whitespace differences. Line match means all substantive lines are present while section boundaries differ. Letter pointers have no independent body.",
+  "derivatives": [
+    {
+      "work": "Taler i forskjellig Aand",
+      "source_id": "OTA",
+      "complete_sha256": "a1388fb75b3097db85b85aba42bec924d55e09dae68d81a9c88bcabf2dd854ae",
+      "splits": [
+        {
+          "chapter": 1,
+          "filename": "01 - Forord.md",
+          "sha256": "c7aed01886b7d3479374cda7cc9e9e2082ad6693a9e9066e3cbac191aa0476c2",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 2,
+          "filename": "02 - Ved Anledningen af et Skriftemaal.md",
+          "sha256": "95b7302b6b8fa22660ab9e9104131c5c2783aad0ddde9018b07cb19181eacb40",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 3,
+          "filename": "03 - Anden Afdeling · Hvad vi lære af Lilierne paa Marken og af Himmelens….md",
+          "sha256": "c6cac1e36663888c1c2d2419d7e50c9809da8e99a35e5b3b2eecee82c6d94923",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 4,
+          "filename": "04 - Anden Afdeling · II.md",
+          "sha256": "7e15faead383800419b6259d6a91bdb1c967d4a8bcd5e58a8ffe6a7b133a54f3",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 5,
+          "filename": "05 - Anden Afdeling · III.md",
+          "sha256": "6150e86ea35edf8787c8f1b4591fa17729b5fff06fc225f50c2ac8711269732b",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 6,
+          "filename": "06 - Tredie Afdeling · Lidelsernes Evangelium · Forord.md",
+          "sha256": "51b77ce5401a65093b80d034e2255f07ddccbb3d3545aa50d4fc8d369cc92353",
+          "checked": "line match"
+        },
+        {
+          "chapter": 7,
+          "filename": "07 - I. Hvad der ligger i, og hvad Glædeligt der ligger i den Tanke at følge….md",
+          "sha256": "e7bba1fce51e4a25d58f45abfb4449e92e58e259ede3430a1a8377991d4f3ea6",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 8,
+          "filename": "08 - II. Hvor kan dog Byrden være let, naar Lidelsen er tung.md",
+          "sha256": "6a3442b2c435e4efbebd367dd65c097fa6fa71e2e96d06c2a75801dc20fff9b6",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 9,
+          "filename": "09 - III. Det Glædelige i, at Lidelsernes Skole danner for Evigheden.md",
+          "sha256": "524c0ad92a5b949b5c5697370b46de7672010591fc917d19bf3c72988703d732",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 10,
+          "filename": "10 - IV. Det Glædelige i, at et Menneske i Forhold til Gud altid lider….md",
+          "sha256": "2ba9882b586ec95584a80d365cd15adb6de69ad49501570fea571172c96e1501",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 11,
+          "filename": "11 - V. Det Glædelige i, at det er ikke Veien, der er trang, men Trængselen….md",
+          "sha256": "1e78c956a0014c0690d01e1916a7001e1d590a2022f6457a0d06a7892e80670f",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 12,
+          "filename": "12 - VI. Det Glædelige i, at selv naar den timelige Lidelse tynger meest….md",
+          "sha256": "3ac8e7a706dfbcd95f7d7b8da829c080214fb835c10059f1a80799c40ec942b6",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 13,
+          "filename": "13 - VII. Det Glædelige i, at Frimodigheden formaaer lidende at tage Magten….md",
+          "sha256": "d04b7d04680a817ca20f0517c5eb212ff56a86f046beab2256aca5c2c701fdf8",
+          "checked": "contiguous"
+        }
+      ]
+    },
+    {
+      "work": "Enten – Eller I",
+      "source_id": "EE1",
+      "complete_sha256": "fdfaeedd3fd3deec9311f134069759d8376316b414a392cbc5ad0a2dbdbe0ff9",
+      "splits": [
+        {
+          "chapter": 1,
+          "filename": "01 - Forord.md",
+          "sha256": "7fa170296246f05e9b973812d04f55ec946114e566ba7e9255b87444c35b0f0f",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 2,
+          "filename": "02 - ΔΙΑΨΑΛΜΑΤΑ.md",
+          "sha256": "9da1e4f62b75c70a1bdbed3ff763e9d67e742a6e73b2cf7fe879190ed5fcc106",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 3,
+          "filename": "03 - De umiddelbare erotiske Stadier eller det Musikalsk-Erotiske.md",
+          "sha256": "5173f7ef23490f4b36e3d17ecbd6162e4e0203e742370b8eb5589a3516a15d89",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 4,
+          "filename": "04 - Det antike Tragiskes Reflex i det moderne Tragiske.md",
+          "sha256": "40b171ad2b709812a2e6a1eb15d7ba9f8131fcc2097eea37548c333f82703f4e",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 5,
+          "filename": "05 - Skyggerids.md",
+          "sha256": "385caafa9aecbf31632af66abe49a4ae6d76bcc28b71f500a0476c460a353771",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 6,
+          "filename": "06 - Den Ulykkeligste.md",
+          "sha256": "31420c53f08dafd816b7190fe910b2ed6069ea089824d443f6b098dc175f7c97",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 7,
+          "filename": "07 - Den første Kjærlighed.md",
+          "sha256": "6da201aaa2b7c5182c4bc555e3143568c502ca09199dd5614871380430cca44e",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 8,
+          "filename": "08 - Vexel-Driften.md",
+          "sha256": "e1e8bd3c3949b5f42b8744a9478f5a5ee700e8b5cf1d9b15102c90125766d137",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 9,
+          "filename": "09 - Forførerens Dagbog.md",
+          "sha256": "9e02fd935348bd1a603572f808d3bec1cfef6dd8d0f806b9690fd76a6bb17751",
+          "checked": "contiguous"
+        }
+      ]
+    },
+    {
+      "work": "Bogen om Adler",
+      "source_id": "BOA",
+      "complete_sha256": "7ad5f8fd33433ee5282039c3eaf8a5d4d52764910394d91d83c255a0b9ad92dd",
+      "splits": [
+        {
+          "chapter": 1,
+          "filename": "01 - Forord.md",
+          "sha256": "59ebbdc6c74e666bf1e6848e7e9465eb1293695939e0e10dc6107724330efc80",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 2,
+          "filename": "02 - Indledning.md",
+          "sha256": "abc5c7677fc9fb301f4cf0f08b29c67e239cb5cf16c2b8506dc6d65d5d48a113",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 3,
+          "filename": "03 - Capitel I. Den historiske Situation.md",
+          "sha256": "31a2c3bc0a8da622f9d9f390bd60d878211ef558a4b5bf4dcd12905d7d3cf4f5",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 4,
+          "filename": "04 - Capitel II Det saakaldte Aabenbarings-Faktumselv som Phænomen indordnet….md",
+          "sha256": "775c6cf174edef88be22e3cb18d21890d2fd6b9257612f5cc1cdbd99997a75bc",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 5,
+          "filename": "05 - Capitel III. Forrykkelsen af Adlers væsentlige Standpunkt ved ham selv….md",
+          "sha256": "8b93c5bb6b68c5ebadf8ce6f88634df1c1a37fe857efb929868146bcac134f13",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 6,
+          "filename": "06 - Tillæg til Capitel III.md",
+          "sha256": "b48deebed6c385eea5da37c036f02f23cf2fdedece38ff8adaecb470e51ceea1",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 7,
+          "filename": "07 - Capitel IV. Psychologisk Opfattelse af Adler som Phænomen, og som….md",
+          "sha256": "8f20f083b48d5f03f4a28dadabf132906df38ad7001730c55d0c851568d85905",
+          "checked": "contiguous"
+        }
+      ]
+    },
+    {
+      "work": "Øieblikket 6",
+      "source_id": "OI6",
+      "complete_sha256": "e25555c5b8999932e7aa85e5abf3810eccfde9bc6850785a93436179892d6573",
+      "splits": [
+        {
+          "chapter": 1,
+          "filename": "01 - Kort og Spidst.md",
+          "sha256": "87fdb8982850eb28e977a41b74fc5d1f2676106ce4e859cb55ac28ca7453d4ee",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 2,
+          "filename": "02 - Afstands-Maal; og herved igjen om den egentlige Vanskelighed jeg har at….md",
+          "sha256": "3c57ac3baf139fd561994db835fa06d50c57520e452b962fd19cc761c1eaf907",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 3,
+          "filename": "03 - Frygt meest af Alt at være i en Vildfarelse.md",
+          "sha256": "cfcd6df0a658c088c59cef49a742ae87c939e693f05dcf497d6f30246290dd2a",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 4,
+          "filename": "04 - At vi, at »Christenhed« slet ikke kan tilegne sig Christi Forjættelser;….md",
+          "sha256": "c85d6abefb8b97fee0af1df9dc9839f2becb8f3039113e0503dc7168f8fecd3b",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 5,
+          "filename": "05 - Hvad siger Brand-Majoren.md",
+          "sha256": "5794d342c44c2071aac19d32ac6c9f242e75aeaf1ad9f5b8234a316bd998728a",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 6,
+          "filename": "06 - Smaa-Bemærkninger.md",
+          "sha256": "9ebcade7e0538596412bdd2e63bb5b925d7209aa7ace96cacc3e5e50356723a3",
+          "checked": "contiguous"
+        }
+      ]
+    },
+    {
+      "work": "Øieblikket 10",
+      "source_id": "OI10",
+      "complete_sha256": "c0eb4517ad1833b2357b1ef1d89a1c0d97aaa99686a1c93b24b2d71bc630d6c9",
+      "splits": [
+        {
+          "chapter": 1,
+          "filename": "01 - I · Det, jeg kalder Øienforblindelse.md",
+          "sha256": "d4b148695a5009426c7ac5844babdd30a08de8912586b27423d2ec846305d0b8",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 2,
+          "filename": "02 - II · »Hvorledes kunne I troe, I, som tage Ære af hverandre « (Joh 5,44.).md",
+          "sha256": "eb4c62ffa16ba80e62642465a9fe66eb1b511d077d009694c47aa5e64ebda853",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 3,
+          "filename": "03 - III · Hvad Gjensvaret svarer.md",
+          "sha256": "d58b80aba20f4b37c5d20d75207d33fe276878708daa9ca039e1220b098802b0",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 4,
+          "filename": "04 - IV · At »Christenheds« Forbrydelse er at sammenligne med det….md",
+          "sha256": "bc5c067c44cba852a56dd1616d7ad23eadf921f43c5e3cc278c39610599b8300",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 5,
+          "filename": "05 - V · Naar er »Øieblikket«.md",
+          "sha256": "04bdeb64a525595f2ac6842bd9c9d7ffb1195a99e7111ed0d1fb123fa724ecd5",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 6,
+          "filename": "06 - VI · Min Opgave.md",
+          "sha256": "bba0f797b50559a5c4eff8a159bc24f864b5caf42eef2eb55608001656d26b95",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 7,
+          "filename": "07 - VII · Smaae-Bemærkninger.md",
+          "sha256": "c97f09138ae1e71ce7ae54771c02c4cad1444f2ee7bacf84d275dd875e6b0d5f",
+          "checked": "contiguous"
+        }
+      ]
+    },
+    {
+      "work": "Øieblikket 1",
+      "source_id": "OI1",
+      "complete_sha256": "baa4a79e245933e89f68822834d786abce86f49972036b2e4941b5fbcfc5b76c",
+      "splits": [
+        {
+          "chapter": 1,
+          "filename": "01 - Stemning.md",
+          "sha256": "fc218e1b331766af1f9f647b2a1dafa9342620918b0b6ef3777a707323c9df60",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 2,
+          "filename": "02 - Til »dette skal siges«; eller hvorledes anbringes et Afgjørende.md",
+          "sha256": "1008562f543f26c4c4c492f224edb5c1815c0ef8004edbd93b8a9ddd818f5f34",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 3,
+          "filename": "03 - Er det forsvarligt af Staten – den christelige Stat – om muligt, at….md",
+          "sha256": "f987073672c808523d8ad2ccb55ff65b823e0f6f908dc6feb43f1f7b3c3dd7c9",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 4,
+          "filename": "04 - »Tag et Bræk-Middel «.md",
+          "sha256": "9c3b2f884e77f1f5efc7bd426dc6a40034af8e67e3641dbfd95d2cc13f9ac427",
+          "checked": "contiguous"
+        }
+      ]
+    },
+    {
+      "work": "Øieblikket 8",
+      "source_id": "OI8",
+      "complete_sha256": "ff478b2d1cb00a0c867a2b1b61d878d808526728e376ac7817260260f286adcd",
+      "splits": [
+        {
+          "chapter": 1,
+          "filename": "01 - Samtidigheden; hvad Du gjør i Samtidighed er det Afgjørende 1.md",
+          "sha256": "efcf16149c2972f1d551724df4cf767ece99cdd19d47923fe53552a1945ae0de",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 2,
+          "filename": "02 - Man lever kun een Gang.md",
+          "sha256": "2866c97a9dc28a1fe651e0f3b83f6b54ee724239c1cdb11151035df3c536ea4e",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 3,
+          "filename": "03 - En Evighed til at fortryde.md",
+          "sha256": "4dc015bf5a70facfea07ef99dbf91eebdfe512a78166da2aee6a50d9cffe9dbe",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 4,
+          "filename": "04 - Hvad der evigt lader sig erindre.md",
+          "sha256": "3c1202e846993054ce4724c5945d29bb76e66c0967798b4e6ab246dabda390c0",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 5,
+          "filename": "05 - Et Billede paa Livet, og Et Billede af Livet.md",
+          "sha256": "fd9c108d9b22f2eb82a13e3163a7e3635a33233fe38933ee5493c73d5c5bd2e4",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 6,
+          "filename": "06 - Den guddommelige Retfærdighed.md",
+          "sha256": "72b60ce93ff9397dd4c349ed91905383c3f4cc56a9a45b4ce6b2b55ba88803b3",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 7,
+          "filename": "07 - Skjælv – thi Gud er det i een Forstand saa uendeligt let at narre.md",
+          "sha256": "0118b3e5cca0eed2748c2692b7f11bde9c44e5c81f57ae21aaf7a91f9b75654e",
+          "checked": "contiguous"
+        }
+      ]
+    },
+    {
+      "work": "Øieblikket 2",
+      "source_id": "OI2",
+      "complete_sha256": "10735abeb652ea23ac97387d2ee52477cd062c4e9afd1c63f3a0877f4a305277",
+      "splits": [
+        {
+          "chapter": 1,
+          "filename": "01 - Til »min Læser «.md",
+          "sha256": "4630590e571a04f7430ede4987fcc3a18c4334d11a3a21be7c461127bd14947b",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 2,
+          "filename": "02 - At Opgaven er i en dobbelt Retning.md",
+          "sha256": "0b2e1602994eaf6eba78272c198c524bd99e8269211003d41331e2f8893e55a7",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 3,
+          "filename": "03 - Det Comfortable og – Bekymringen for en evig Salighed.md",
+          "sha256": "2da3cf5d0c6648a946f43ca2906e906baea8ad9baf08c483fcc31c902896c1c3",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 4,
+          "filename": "04 - Det Menneskelige beskytter (protegerer) det Guddommelige.md",
+          "sha256": "015df7ba6cdb64dfbce6cdc4db0e70d551a35dd4047c2641b141ebb0c496b73b",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 5,
+          "filename": "05 - Lovtale over Menneske-Slægten eller Beviis for, at det nye Testamente….md",
+          "sha256": "a5182791a0fb17d86c1c60678bb5a231d793eea43caad951c75a06e14472e135",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 6,
+          "filename": "06 - Vi ere Alle Christne.md",
+          "sha256": "722007c42f3471a2811dbe44404c6d471944974978f9dc5692c2d6f73555c23c",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 7,
+          "filename": "07 - En Vanskelighed ved det nye Testamente.md",
+          "sha256": "a5d125d0d7db10f4acc227f1f7d839c69db5840888705556bb2c88e1daf64ac4",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 8,
+          "filename": "08 - Ere vi virkeligen Christne – hvad er saa Gud.md",
+          "sha256": "8c65f52b0830831f26a6d173d05350b4432fb5f584ddc8733c089c49c8879807",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 9,
+          "filename": "09 - Dersom vi virkeligen ere Christne; dersom det, christeligt, er i sin….md",
+          "sha256": "944c9044026399b8c7d80095eb79c9206fbac49491bd65ebc6af9c4ece960ad1",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 10,
+          "filename": "10 - Hvilken Lykke, at vi ikke alle ere Præster.md",
+          "sha256": "67618dca4aec8c08f8949becd4dffe63c1c259c2750fcee3330af6158e5e6f7d",
+          "checked": "contiguous"
+        }
+      ]
+    },
+    {
+      "work": "Øieblikket 5",
+      "source_id": "OI5",
+      "complete_sha256": "d78f862b80e8732f3e14542085ab71fe4fecec5983b680846948acb384a5ce6f",
+      "splits": [
+        {
+          "chapter": 1,
+          "filename": "01 - Vi ere Alle Christne – uden engang at have Anelse om, hvad Christendom….md",
+          "sha256": "862438fcc5b691291dff1491f03e4c3e9f770a15aea951282df63c0691bccca6",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 2,
+          "filename": "02 - Et Genie – en Christen.md",
+          "sha256": "5e7da6bafc8537e504ed8043e245d8435e59496582d4e8c842020fc189ce9ea0",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 3,
+          "filename": "03 - Aands-Menneskets Christendom; vi Menneskers Christendom.md",
+          "sha256": "d09e04fa962f4c0920b97eab092fa6fcfedd499aff3dbf666bd457746e50f323",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 4,
+          "filename": "04 - Det nye Testamentes Christendom; »Christenheds« Christendom.md",
+          "sha256": "cb38e07015a75f3ea1705ba2821cc8427ad202f1564ea48ea623cc15b27f0c11",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 5,
+          "filename": "05 - Naar Alle ere Christne, er eo ipso Christendommen ikke til.md",
+          "sha256": "b7451859a35d9c158bc077956823b02daf810f24327f3ad44043e00fcfec1d77",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 6,
+          "filename": "06 - Et Oprør i Trods – et Oprør i Hyklerie eller Om Affaldet fra….md",
+          "sha256": "ed735eed78f0dfb94193b761df6264639e3ab2a17efc23f927bce999d58d9288",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 7,
+          "filename": "07 - En Eeds Aflæggelse eller Det Officielle det Personlige.md",
+          "sha256": "23731558fb418401b631de503987597f47758e64117bd0386aa9aed647dc5cb9",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 8,
+          "filename": "08 - Nymodens religieuse Betryggelser (Garantier).md",
+          "sha256": "11f82765dc76ac4f155b06d0169ee1659ae5b885aa2cad796168ed8e7b133835",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 9,
+          "filename": "09 - »Vogter Eder for dem, som gjerne gaae i lange Klæder « (Mc. 12, 38;….md",
+          "sha256": "f1e49f141c05dc7aad92c084d70b22424483cc102307366dbaea8726a878b88e",
+          "checked": "contiguous"
+        }
+      ]
+    },
+    {
+      "work": "Øieblikket 9",
+      "source_id": "OI9",
+      "complete_sha256": "9821a6c48a921976d7197afc63a65274ec0ebbc28d9df22da0bb1b58c8154291",
+      "splits": [
+        {
+          "chapter": 1,
+          "filename": "01 - Altsaa saaledes staaer Sagen.md",
+          "sha256": "06cbc9e79f782b6a6166d4f5270d8baf5bb3244ee18c6cd09f630021b14805e4",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 2,
+          "filename": "02 - At Idealerne skulle forkyndes – ellers er Christendommen i dybeste….md",
+          "sha256": "3dfdef8751e871c3162667dc30358ecd4db561531247760aa17898b111113012",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 3,
+          "filename": "03 - En Dosis Livslede.md",
+          "sha256": "2437287c1e8fb556cf3a523470910762e7762deb76807707517f167d1393def9",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 4,
+          "filename": "04 - Vær Piat – og Du skal see, alle Vanskeligheder forsvinde.md",
+          "sha256": "8663714e2c4373533dc6025f5d9396b1641004a4293db6362337c7011fb9c1b0",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 5,
+          "filename": "05 - At Præsterne ere Menneske-Ædere, og paa den afskyeligste Maade.md",
+          "sha256": "c33bdb6d7efef9ce83496490d0d5e8e54742ccfef372de042c0f97586fd6d305",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 6,
+          "filename": "06 - Præsten ikke blot beviser Christendommens Sandhed, men han modbeviser….md",
+          "sha256": "e0b188991cb6e1a2bba147657f7926aefe11776c8649fafe8f31aef976399162",
+          "checked": "contiguous"
+        }
+      ]
+    },
+    {
+      "work": "Øieblikket 7",
+      "source_id": "OI7",
+      "complete_sha256": "7d535d4ea05a9ffff83b425d5ffffdd8041ae39ca5878a80e7b6b43e83c90f04",
+      "splits": [
+        {
+          "chapter": 1,
+          "filename": "01 - Hvorfor elsker »Mennesket« fremfor Alle »Digteren « og Hvorfor er….md",
+          "sha256": "422edbe4d007e5eaf4239a3b8ef3cc33da89eac851f92e6dc9aec41bf416b930",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 2,
+          "filename": "02 - Menneske-Fiskeriet.md",
+          "sha256": "5a4bd50f0380df72993bb2a67fd0ff74e8e39a8f739b6da5a71e3c04da06d30c",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 3,
+          "filename": "03 - Hvad man saadan kalder en Christen.md",
+          "sha256": "2946f0cd306db326673caa91f937e08aec7c204e69de4f241cf4a45f19226647",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 4,
+          "filename": "04 - »Først Guds Rige.« Et Slags Novelle.md",
+          "sha256": "416e39997d26709dd1a47a4c545181676749d5f79e7e15a28d6e7d37166be929",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 5,
+          "filename": "05 - At »Christenhed« er fra Slægt til Slægt et Samfund af Ikke-Christne; og….md",
+          "sha256": "1082e6b02f19ab2e40021dbb265d787097bb37aab6554ddd93ca848260e28dc8",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 6,
+          "filename": "06 - Confirmationen og Vielsen; christeligt Comedie-Spil eller det som værre….md",
+          "sha256": "9e039503274f4a68e13505a8188e39ef55394e3430c8c97f26724259be274299",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 7,
+          "filename": "07 - At den, især i Protestantismen, saa meget priste det christelige….md",
+          "sha256": "0bd199527e946fc699511e28c561cd9e473019fab68396f33a10a32e69af209b",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 8,
+          "filename": "08 - Sandheden af »Præstens« Betydning for Samfundet.md",
+          "sha256": "726e797508713373e5317b67caae8845aa96d443a8c84d8dc7b885455b84dc49",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 9,
+          "filename": "09 - Om den Interesse, der vises min Sag.md",
+          "sha256": "7ee2a0f5d66a0b29b21515b7fac75442d46d612911e541a33fb8826776046ec8",
+          "checked": "contiguous"
+        }
+      ]
+    },
+    {
+      "work": "Øieblikket 3",
+      "source_id": "OI3",
+      "complete_sha256": "f6c8a8e96db339abbca59afe81ba3cb15fb66f13cec1c8ffdb3f211a88f4fce1",
+      "splits": [
+        {
+          "chapter": 1,
+          "filename": "01 - Stat – Christendom.md",
+          "sha256": "2c4dcac757fd2850562468b7b933e9b4eb2fa99a413160171dfb2ea818f6990b",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 2,
+          "filename": "02 - Er det forsvarligt af Staten, christeligt, at forlokke en Deel af den….md",
+          "sha256": "6714f37dd7a16ab501444a4e72964c775fdf8d3009b3fa9fd9e4e96dd7791381",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 3,
+          "filename": "03 - Er det forsvarligt af Staten at modtage en Eed, som ikke blot ikke….md",
+          "sha256": "779670b7328711aa01cd2b0a3501f597ffe49d868a9a6a6946e00b7f19550958",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 4,
+          "filename": "04 - Er det forsvarligt af Staten, christeligt, at vildlede Folket, eller at….md",
+          "sha256": "179d93512e7098fdc1d7021a1edaf215755c642c5d56e44fb655fa805d02720e",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 5,
+          "filename": "05 - Lad »Staten« gjøre Prøve paa Regningen, og det skal snart vise sig, at….md",
+          "sha256": "9dddf1556a870eb6e05a678e4b8426cd73879a2919d866bdf6f1bed46bc8cfbf",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 6,
+          "filename": "06 - Vil Staten i Sandhed tjene Christendommen, saa lad den tage de 1000….md",
+          "sha256": "346ba75bf60bbdfcb83df34f615662cf229e6f6e2fd716676689300019a6fc5a",
+          "checked": "contiguous"
+        }
+      ]
+    },
+    {
+      "work": "Øieblikket 4",
+      "source_id": "OI4",
+      "complete_sha256": "9f63032ed133dae56f29c2a48f176065d6f0cf420cc9632fd34fc15fa1502604",
+      "splits": [
+        {
+          "chapter": 1,
+          "filename": "01 - Læge-Skjønnet.md",
+          "sha256": "cf76626d88d07bd5c673bf4b021cc4fe46a1bb937224ea832b669cc8c9419f20",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 2,
+          "filename": "02 - Det der er det Oprørende.md",
+          "sha256": "f2af58c82a5f0c7b05e97e7d74da4f70d3c6c52f795ee6c3e8c95ad7fe7ca10f",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 3,
+          "filename": "03 - Sandhed og Levebrød.md",
+          "sha256": "b2f04ceb2ef651759629cc12e0e2c98a1244046078349ccd4967c4327c7e5b11",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 4,
+          "filename": "04 - Sande Christne Mange Christne.md",
+          "sha256": "de2de33fe656c0e20bcc3aabe7e5963d1d3e30ec7457ce4ec245938ce51147c8",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 5,
+          "filename": "05 - I »Christenhed« ere Alle Christne; naar Alle ere Christne, er eo ipso….md",
+          "sha256": "fad818ed111333102f336c39d4b278499fbd93d5dedf59e9491c8e8409bc7f68",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 6,
+          "filename": "06 - Min Opgaves Vanskelighed.md",
+          "sha256": "8bc21fc7ce55a4148709f4e2f60dfa96ba892be4c4d0199091e1b872e1ecaf44",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 7,
+          "filename": "07 - Det Officielle – det Personlige.md",
+          "sha256": "99a6d1cb66e21ae7de410b71b7a7089e3e224bff95989c5222a92af9ac50568d",
+          "checked": "contiguous"
+        }
+      ]
+    },
+    {
+      "work": "Papers of One Still Living",
+      "source_id": "LP",
+      "complete_sha256": "0d10dbd4eb5d341c3c3f391e4608997308458e5e64b094f7e41b180e8882fc5a",
+      "splits": [
+        {
+          "chapter": 1,
+          "filename": "01 - Forord.md",
+          "sha256": "2fdab4b61b0a2871054bbe3bda81820bd023311ddbb65e1a7816d02a311dee27",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 2,
+          "filename": "02 - Om Andersen som Romandigter.md",
+          "sha256": "cd3651ed06249f8e6c3da3463f7b7b3c1afe4b1bbb8e3a9869cb2dce4bd0ee74",
+          "checked": "contiguous"
+        }
+      ]
+    },
+    {
+      "work": "Til selvprøvelse",
+      "source_id": "TS",
+      "complete_sha256": "dfd25e7c62684fa8a46d41393dd7e333688dc186d54469fc6636e28d3bf02406",
+      "splits": [
+        {
+          "chapter": 1,
+          "filename": "01 - Forord.md",
+          "sha256": "eea565d4b24c59229f04d957bc4b6471fe2163866fb2a8e1e0849779077a1b86",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 2,
+          "filename": "02 - I · Hvad der fordres for til sand Velsignelse at betragte sig i Ordets….md",
+          "sha256": "93187f8f7193f3d378812938b7cecaf5c6618b3d0f148831b144ccee6a6eaf5e",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 3,
+          "filename": "03 - II · Christus er Veien.md",
+          "sha256": "cfa549e58d8ce3040888232d8f7898c3b3e860fd0274d6d5b714118b6ddc7fbc",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 4,
+          "filename": "04 - III · Det er Aanden der levendegjør.md",
+          "sha256": "16954f826171bc91937374b11eb1f33097d29e5e2edc277d8cec1a1635871d87",
+          "checked": "contiguous"
+        }
+      ]
+    },
+    {
+      "work": "Dømmer selv!",
+      "source_id": "DS",
+      "complete_sha256": "a7b81b4fb170e35d0865fba3a5fdeb1b0f1bd3ae8ea9a128be9fb68f09a79a94",
+      "splits": [
+        {
+          "chapter": 1,
+          "filename": "01 - Til »Dømmer Selv.« · Forord.md",
+          "sha256": "0d0df77bd851a850ee41ddc04c98734b6b2e7480fe5b1d2b59b76e9ddda1cdce",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 2,
+          "filename": "02 - At blive ædru.md",
+          "sha256": "cdecbc4d27700d2721e2c7c6d865175203624fb8fac6c97209396dfabcf463d9",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 3,
+          "filename": "03 - Christus som Forbilledet.md",
+          "sha256": "f67d78af004b74c111e7d104db4ab4a6e1248826c184eae689ccdfbfc9cad6ba",
+          "checked": "contiguous"
+        }
+      ]
+    },
+    {
+      "work": "Fire Taler 1843",
+      "source_id": "4T43",
+      "complete_sha256": "7f46d3723dc12b9112f5b16fb8f16f1ce254ad66b74fc75e71dc66a05811d94f",
+      "splits": [
+        {
+          "chapter": 1,
+          "filename": "01 - Forord.md",
+          "sha256": "b0d7a76ffddf14775ba2478fa86f60827c7d358afc49ed4b65aa787c71cfba15",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 2,
+          "filename": "02 - Herren gav, Herren tog, Herrens Navn være lovet.md",
+          "sha256": "d0d7ff61915355cd530868e9ec67df47291f6f19549688c9322f838e84fe0ba9",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 3,
+          "filename": "03 - Al god Gave og al fuldkommen Gave er ovenfra.md",
+          "sha256": "7d2c9f1e62be6e3bf62d0245aad193e3888a187fd350750215eed723ac74fe2c",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 4,
+          "filename": "04 - Al god Gave og al fuldkommen Gave er ovenfra.md",
+          "sha256": "142d8d2890af66881b28dad793f9570120c6b470d1353fdffde48c9af8f5cb5c",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 5,
+          "filename": "05 - At erhverve sin Sjel i Taalmodighed.md",
+          "sha256": "395876de72a19b9836998785a9174d72f9cb3a160c1ed02cefd5a0575a12a0b8",
+          "checked": "contiguous"
+        }
+      ]
+    },
+    {
+      "work": "Tre Taler 1843",
+      "source_id": "3T43",
+      "complete_sha256": "4f01bc492c9036967c3bb7a91ae82707401663a0b5dce43db6b3deadb5063198",
+      "splits": [
+        {
+          "chapter": 1,
+          "filename": "01 - Forord.md",
+          "sha256": "209ba427065d68a3d45ec015488396efb7b36b0f650aa35b0119c7180574f7ec",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 2,
+          "filename": "02 - Kjerlighed skal skjule Synders Mangfoldighed Ep. 1 Pet. 4, 7-12.md",
+          "sha256": "5d4ec04bb0f2ab22317fd905ee10a5112c07a8427e8492d2cd89713145e394bf",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 3,
+          "filename": "03 - Kjerlighed skal skjule Synders Mangfoldighed Ep. 1 Pet. 4, 7-12.md",
+          "sha256": "1d314b25b6686f889ae02821500a0f71aeb7a55a5e7fd73a2c78d5f2a369f43a",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 4,
+          "filename": "04 - Bekræftelsen i det indvortes Menneske.md",
+          "sha256": "6b6dad31da508ca10db95c32751b40527f559ba60af95bdd7d23aafeef56799e",
+          "checked": "contiguous"
+        }
+      ]
+    },
+    {
+      "work": "Fire Taler 1844",
+      "source_id": "4T44",
+      "complete_sha256": "40f20b708c4969360237b3485913979b89a46acab7bc43f17cb1f6c8d40b58ad",
+      "splits": [
+        {
+          "chapter": 1,
+          "filename": "01 - Forord.md",
+          "sha256": "8e23f3b1c62ace66670152f603db32f2eaa5d269d00195c8ac8b535c50440393",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 2,
+          "filename": "02 - At trænge til Gud er Menneskets høieste Fuldkommenhed.md",
+          "sha256": "3d63212a603757ddfd39474ae9b598611b62d4099383c314e4919bc8dea9f62c",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 3,
+          "filename": "03 - Pælen i Kjødet.md",
+          "sha256": "7f49cb329ec660f9b78f19a371a02ad19b164364aea986c110b01971158efa36",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 4,
+          "filename": "04 - Imod Feighed.md",
+          "sha256": "c62a893372b90934ce5b849ba59d2d6d21c14bb4b32f2da8880dce4ca18cbf81",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 5,
+          "filename": "05 - Den rette Bedende strider i Bønnen og seirer – derved, at Gud seirer.md",
+          "sha256": "3258c2dad82e6efb1e10ca6cc15e2a1a55302ce154f7fc79ed8c1a58213947ae",
+          "checked": "contiguous"
+        }
+      ]
+    },
+    {
+      "work": "To Taler 1844",
+      "source_id": "2T44",
+      "complete_sha256": "554479a7292a398ef8471119c7f97e19386253e52611018bfce6dd7ce00e9c21",
+      "splits": [
+        {
+          "chapter": 1,
+          "filename": "01 - Forord.md",
+          "sha256": "602ab6f4797cf5ebe0cf4c19d3a45822cca9abc4e02818d054dbe7cc97e065c0",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 2,
+          "filename": "02 - At bevare sin Sjel i Taalmodighed.md",
+          "sha256": "1ae5c89c2cbdb4b87eb558e5c4352f0da3f20e3a5b07bb96484243a4d12d710a",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 3,
+          "filename": "03 - Taalmod i Forventning.md",
+          "sha256": "83ed87a6c8728ca2b2405117d4ef8e74b0e340dd334986a0dd6904698f2292e8",
+          "checked": "contiguous"
+        }
+      ]
+    },
+    {
+      "work": "To Taler 1843",
+      "source_id": "2T43",
+      "complete_sha256": "dee3f78bcc3a89632336d7aba37562016b4a4096798dfcdcdf66efcc74e7b889",
+      "splits": [
+        {
+          "chapter": 1,
+          "filename": "01 - Forord.md",
+          "sha256": "5c614c2853c548d886fbaabba8d5fd34e81fc1c62f3c6a55285e11e5e0414968",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 2,
+          "filename": "02 - Troens Forventning Nytaarsdag.md",
+          "sha256": "0ef3f8af69e3801de6cdca887924992bacda0ceeaffd47fceb094e1b27ac7426",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 3,
+          "filename": "03 - Al god og al fuldkommen Gave er ovenfra.md",
+          "sha256": "5d84646f3833afd1b39b05c1b88bb681b238d730983df5201d1b44ffc4857e72",
+          "checked": "contiguous"
+        }
+      ]
+    },
+    {
+      "work": "Tre Taler 1844",
+      "source_id": "3T44",
+      "complete_sha256": "0920bbe5add25fdd4f462ce76df3c1bcc449072f44a5e3ceda57def847441f8f",
+      "splits": [
+        {
+          "chapter": 1,
+          "filename": "01 - Forord.md",
+          "sha256": "38426386fd59ba9c3305af99b2bddf9a56782fe43abd970d5c18204196b35c86",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 2,
+          "filename": "02 - Tænk paa din Skaber i din Ungdom.md",
+          "sha256": "c326b65350601286113f06e41a7791198a118df6b5cdb93649113d79188e299d",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 3,
+          "filename": "03 - Forventningen af en evig Salighed.md",
+          "sha256": "98a158ac5b064bad4d45c8801750f4014273f915a810a0999f74c0a4abdc61d1",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 4,
+          "filename": "04 - Ham bør det at voxe, mig at forringes.md",
+          "sha256": "33032b6f506257336630fbc0739f1215a2d149319c70f24c5cc39454f246bfc8",
+          "checked": "contiguous"
+        }
+      ]
+    },
+    {
+      "work": "Gjentagelsen",
+      "source_id": "G",
+      "complete_sha256": "d7fddb5cf40bdfe276d3ca8f4adeefea5af77429ce3681bf88077221b25d8fe1",
+      "splits": [
+        {
+          "chapter": 1,
+          "filename": "01 - Gjentagelsen.md",
+          "sha256": "cab711dfd843b4c662b51f20e1a2681f81e976980dcb2d15ec2a9ad8144d891b",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 2,
+          "filename": "02 - Gjentagelsen.md",
+          "sha256": "7bec2d66ea6c40f4c24f801d0decef77e3026022de1ef72fb21bcf1b49316612",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 3,
+          "filename": "03 - d. 15 Aug.md",
+          "sha256": "5122825164774761659fad7063cbf9197ad45e2298a6ec6f00d4cf4ad1b6a69e",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 4,
+          "filename": "04 - d. 19. September.md",
+          "sha256": "8fcbd2842563044edad11b8542dd561e8e7f51595368c3daa541c7377efcba68",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 5,
+          "filename": "05 - d. 11. October.md",
+          "sha256": "f85dd179ec10429733842091069fd14428231b78eb41a6d2fd6adb1674d0b1b2",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 6,
+          "filename": "06 - d. 15. November.md",
+          "sha256": "58e94fc2e395bda9d451a650bda82f193c0529e0c96e8dd6c91f95038386055b",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 7,
+          "filename": "07 - d. 14 December.md",
+          "sha256": "41ed8418491ecd1881a239c2abf0686668964d787b34db97379cb5ba901f5cff",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 8,
+          "filename": "08 - d. 13 Januar.md",
+          "sha256": "940ecf13e9cb8f48980ec4b8478d739d0abe216c06f8402032a8a5a448107b55",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 9,
+          "filename": "09 - d. 17 Februar.md",
+          "sha256": "c28a663fa4555bfe94b881c73a954d9fdd3656a945a4d8e546751a5555a41aa6",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 10,
+          "filename": "10 - d. 31. Mai.md",
+          "sha256": "7880f6d07935b20a217a73da6b27257749d9ef3b85593d473df48b3a3749b71d",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 11,
+          "filename": "11 - Min kjære Læser.md",
+          "sha256": "3a53f78dab22f534416a51b308532b0a9f6ce5edd1d7cd43233d86e2f78b97ed",
+          "checked": "contiguous"
+        }
+      ]
+    },
+    {
+      "work": "Lilien og Fuglen",
+      "source_id": "LF",
+      "complete_sha256": "494b09efcb3a30ce2df831227e055475ad38297a0c481a5859115ed776446e03",
+      "splits": [
+        {
+          "chapter": 1,
+          "filename": "01 - Forord.md",
+          "sha256": "6733b7bb148f69fc089413096f858f9468122505614fb0eec0ddff549e62ea66",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 2,
+          "filename": "02 - I »Seer til Himmelens Fugle; betragter Lilien paa Marken.«.md",
+          "sha256": "cd50647649c50238ff73b5e810592687f6ba889cfb364d0b411286df7b67e999",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 3,
+          "filename": "03 - II »Ingen kan tjene to Herrer; thi han maa enten hade den ene og elske….md",
+          "sha256": "514828b1223500fe98db69c835d8ea46558b9db780377c632b3bb2e675631fc5",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 4,
+          "filename": "04 - III »Seer til Himlens Fugle; de saae ikke, og høste ikke, og sanke ikke….md",
+          "sha256": "15c0a5d6fddc8db038b42286a6424b59e3ea818e7ccf40829764880da9de42b9",
+          "checked": "contiguous"
+        }
+      ]
+    },
+    {
+      "work": "Tvende Smaa-Afhandlinger",
+      "source_id": "TSA",
+      "complete_sha256": "9d9377fc092a6d4ea568649b8a39c41f2d3eef854de50d228e90a564843c8be9",
+      "splits": [
+        {
+          "chapter": 1,
+          "filename": "01 - Forord.md",
+          "sha256": "9a836a65d4ce320db97947025a55401e89c1574931e1790a09feafa2c68e035e",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 2,
+          "filename": "02 - Har et Menneske Lov til at lade sig ihjelslaae for Sandheden.md",
+          "sha256": "789826470086f3a075c8769ee29f40c120bd386870ad14bbdd38c7edcfa680c4",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 3,
+          "filename": "03 - Om Forskjellen mellem et Genie og en Apostel.md",
+          "sha256": "cc53a10fd7fedf33071774f08bbcf82bc95e8177d8a8108268bac0713d5a8c38",
+          "checked": "contiguous"
+        }
+      ]
+    },
+    {
+      "work": "To Taler ved Altergangen",
+      "source_id": "TAF",
+      "complete_sha256": "6098b0317a4245b8e05b709c6bf0ace13deef1b0c0239048881345a3f4c520e1",
+      "splits": [
+        {
+          "chapter": 1,
+          "filename": "01 - Forord.md",
+          "sha256": "049821daf907d6481c25b3748b1c55eaf2f3ebd76103f4ac3c4a3b905a646a31",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 2,
+          "filename": "02 - I Luc. VII, 47.md",
+          "sha256": "57075e8e00ea06eadc0886823803f7d019b71356b06943fbaf021de032eb4e0e",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 3,
+          "filename": "03 - II 1 Peter IV, 8.md",
+          "sha256": "c5ee74614c1b332a42f575b4fa91b1f97c84f542dd2eab516cbcd6327be48e3a",
+          "checked": "contiguous"
+        }
+      ]
+    },
+    {
+      "work": "Ypperstepræsten m.fl.",
+      "source_id": "YTS",
+      "complete_sha256": "e445ef6bd35a666cb32bf17ed2dd04fd8cb6630b0ca66daaa3aa98e596e98490",
+      "splits": [
+        {
+          "chapter": 1,
+          "filename": "01 - Forord.md",
+          "sha256": "224683a24f712ec3c5ffa941ad6e3dd482af2b1d1c27c8806311d28f85f8d670",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 2,
+          "filename": "02 - I · Hebr. IV, 15.md",
+          "sha256": "a0a7dbdc8d6004cd6d303e800e0499efe3c7f1350ff90aed3386be5e2c62b947",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 3,
+          "filename": "03 - II · Luc. XVIII, 13.md",
+          "sha256": "f5c520ec3fbdad031591da5e7c2606f9dc941987f3485d749bb8465ce26d0751",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 4,
+          "filename": "04 - III · Luc. VII, 47.md",
+          "sha256": "6ccb1d5445fecfff67bddc8c0375b408c9f16fd77089626f75724e0bd67ed06f",
+          "checked": "contiguous"
+        }
+      ]
+    },
+    {
+      "work": "Breve 043",
+      "source_id": "B43",
+      "complete_sha256": "4dcfca6a76f2881eb0ec920a34ce425c37041d7df92327b167463510c7c7274b",
+      "splits": [
+        {
+          "chapter": 1,
+          "filename": "01 - Fra SK · 6. juli 1835 · til P.E. Lind.md",
+          "sha256": "fb6dfd088eba5cded5c83c70f6726358609fd83711a1e819d663746de0850481",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 2,
+          "filename": "02 - Fra SK · 7. dec. 1837 · til Chr. Agerskov.md",
+          "sha256": "c59fea59661224ea78c42fa9d7f396c34cbc7c955d4385a1954e2527e0d5b8e5",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 3,
+          "filename": "03 - Fra SK · stemplet 18. nov. 1841 · til P.J. Spang.md",
+          "sha256": "275bf6ff51c3409cd8a412a69639c5d20f233c604eeed502adaa46dcd1f286d3",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 4,
+          "filename": "04 - Fra SK · 8. jan. 1842 · til P.J. Spang.md",
+          "sha256": "e7c78e53f7270b0b2d04799bc61f5139e61ff3d6701523618d1201db2b35f30a",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 5,
+          "filename": "05 - Fra SK · udateret 1846-47 · til Christiane Ph. Spang.md",
+          "sha256": "7ca448830b78d6a5428065af3ee5875b1d471c340f93e3d7b4e956391592b435",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 6,
+          "filename": "06 - Fra SK · udateret 1846-47 · til Christiane Ph. Spang.md",
+          "sha256": "a518ffbf5e98e836906ffe349ac58b589ae04325129694eaa7b04e922c52e063",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 7,
+          "filename": "07 - Fra SK · udateret 1846-47 · til Christiane Ph. Spang.md",
+          "sha256": "da827d7c1f45c4a43003f6bf3899e16c9ec4d9b3dd920c784bb75f3574a3eaf9",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 8,
+          "filename": "08 - Fra Christiane Ph. Spang · udateret 1846-47 · til SK.md",
+          "sha256": "043b21829ed1ab539e5a79937a00427fcc0abfa67bfbb54875c818d96e86d572",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 9,
+          "filename": "09 - Fra SK · udateret 1846-47 · til Christiane Ph. Spang.md",
+          "sha256": "4fc9dd8412de31bf340168cbacad83f8ca31663f7d0f9a5d83001024bfe94158",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 10,
+          "filename": "10 - Fra Christiane Ph. Spang · udateret 1851 · til SK.md",
+          "sha256": "4a8d7ca057517aff8ad75b88bc5fd1e15b27bebbb2d9f13212955a130bd558a4",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 11,
+          "filename": "11 - Fra J.F. Giødwad og SK · 25. og 27. dec. 1845 · til P.L. Møller.md",
+          "sha256": "82a90df5f07135f1107636eb03b24ce9151d29dc4a0d023efd96e2407394c024",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 12,
+          "filename": "12 - Fra SK · udateret april 1846 · til H.P. Kofoed-Hansen.md",
+          "sha256": "0f52886a402be9eea0ea919b20b9fc63a8e4648309e7ce7b9024bc271ad5fcfe",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 13,
+          "filename": "13 - Fra H.P. Kofoed-Hansen · 11. juli 1851 · til SK.md",
+          "sha256": "72bdfebbbc13e49d2cc70192a71589a975d8a81c8cf248730ec8d4ba6c140650",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 14,
+          "filename": "14 - Fra H.P. Kofoed-Hansen · 30. marts 1852 · til SK.md",
+          "sha256": "2ed8520ca295bb42eb025001e19fbc8f45467d9a944a8763ce641e9d5034efcf",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 15,
+          "filename": "15 - Fra H.P. Kofoed-Hansen · 13. juli 1852 · til SK.md",
+          "sha256": "9c9f9c870cc1e1eeddc56a244fd9ee28b34e48119d05f124ccd2f153804a85af",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 16,
+          "filename": "16 - Fra SK · udateret april 1847 · til Chr. Molbech.md",
+          "sha256": "d06d6236b620bba919d3e45511172c0150da8ff4096cefbf911d9bf6a48ce583",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 17,
+          "filename": "17 - Fra Chr. Molbech · 29. april 1847 · til SK.md",
+          "sha256": "7f66c0b7a735b9a17b76b9e724785ccd512cf588b0629ea81b4747f804fce9f6",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 18,
+          "filename": "18 - Fra SK · 30. okt. 1848 · til Chr. Molbech.md",
+          "sha256": "87280f52f7385a2a8135606f213af004fbf3b1baa4b3d8ca2f8e4f6f03bfb68c",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 19,
+          "filename": "19 - Fra F.L.B. Zeuthen · 11. maj 1848 · til SK.md",
+          "sha256": "e95c24b15d141d85381eedbe09d302c56442ff81b9a03ee4f26fc1c366fb8168",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 20,
+          "filename": "20 - Fra SK · udateret maj 1848 · til F.L.B. Zeuthen.md",
+          "sha256": "c854472d4bf3b59e718187e6f17a486da351fc39d68351e83d8b981d8442ea2f",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 21,
+          "filename": "21 - Fra SK · udateret 1848 49 · til J.L. Phister.md",
+          "sha256": "f222c33f5f98c64ab38d2b935b0345810d5515da3f3446df94d687c3839a8162",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 22,
+          "filename": "22 - Fra SK · 31. dec. 1850 · til J.L. Phister.md",
+          "sha256": "9ddbaa18cb8fe80221535781330967b39c764f76504501284a8346e3ccb5856a",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 23,
+          "filename": "23 - Fra SK · 4. aug. 1849 · til C.E. Kiellerup.md",
+          "sha256": "448656873ba2d378653bcb1a26423453968ac63b279c3e36dac950ff363ab5ce",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 24,
+          "filename": "24 - Fra SK · udateret dec. 1849 · til P.M. Stilling.md",
+          "sha256": "dec81366a6140b89cb137bdec531f0e3d18b85fe474a9e3b6c0e48eae3be214e",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 25,
+          "filename": "25 - Fra O.L. Bang · 28. dec. 1849 · til SK.md",
+          "sha256": "4b20ba7b7d81e91092b3b791c87b2cedf5b75a5158da8b192a9b3a12875d871f",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 26,
+          "filename": "26 - Fra O.L. Bang · 25. sept. 1850 · til SK.md",
+          "sha256": "04c2717f9f31aff8902e5c08e32ed3ef9aa790327daaffe82d8cf69bfb246649",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 27,
+          "filename": "27 - Fra O.L. Bang · 17. aug. 1851 · til SK.md",
+          "sha256": "733be62bb95a9e02b8c7e980b9f35a08b11adb91323a2062d15bd0d9e799d83c",
+          "checked": "contiguous"
+        }
+      ]
+    },
+    {
+      "work": "Breve 259",
+      "source_id": "B259",
+      "complete_sha256": "86c67ef552637bc6be79ab541c13a5e37973c0aea1af0852bd118de2e8e36063",
+      "splits": [
+        {
+          "chapter": 1,
+          "filename": "01 - Fra J.L.A. Kolderup-Rosenvinge · 30. sept. 1847 · til SK.md",
+          "sha256": "7ec2ad20563755794e4f4a75e9b15860f22a7b20820ee0376eef94d47dda097e",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 2,
+          "filename": "02 - Fra J.L.A. Kolderup-Rosenvinge · 18. feb. 1848 · til SK.md",
+          "sha256": "f6f6c43229de19621c2ad98e9eb7aca9128a4d5a28867d3f8a8f01ea9551634f",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 3,
+          "filename": "03 - Fra J.L.A. Kolderup-Rosenvinge · 6. marts 1848 · til SK.md",
+          "sha256": "02804fa37801a32e797547629669751155f25e9170dd21c3569ac1ab06a847ad",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 4,
+          "filename": "04 - Fra SK · udateret juli 1848 · til J.L.A. Kolderup-Rosenvinge.md",
+          "sha256": "c5ef23577dd994c41a7e38b7c65cae468c51fa21184aaff1eafd705646a2a38b",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 5,
+          "filename": "05 - Fra J.L.A. Kolderup-Rosenvinge · 26. juli 1848 · til SK.md",
+          "sha256": "e49cf1b1fccb7c3f8c908d8dc94c037e04280217e02e4930427f35c88cb00f36",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 6,
+          "filename": "06 - Fra SK · udateret juli-aug. 1848 · til J.L.A. Kolderup-Rosenvinge.md",
+          "sha256": "ed3d13e1789a1f1f3f2dbe3ab94e6096c297711e0dc9e6e612986409415072e4",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 7,
+          "filename": "07 - Fra J.L.A. Kolderup-Rosenvinge · 8. aug. 1848 · til SK.md",
+          "sha256": "aa1643fd85b4aaad250a15bf5654146232bcf84a1a982d7a208e0b183e7cf6cf",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 8,
+          "filename": "08 - Fra SK · udateret aug. 1848 · til J.L.A. Kolderup-Rosenvinge.md",
+          "sha256": "89a909bb4e8d6585fe7e20104765fc9b0af3de3753b218f43d869e48196fb83f",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 9,
+          "filename": "09 - Fra J.L.A. Kolderup-Rosenvinge · 20. aug. 1848 · til SK.md",
+          "sha256": "d048f96bfc0b2f1d4f6b96227d3c5518ae801d4da1cc8092d3f63c33fcff9692",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 10,
+          "filename": "10 - Fra SK · udateret aug. 1848 · til J.L.A. Kolderup-Rosenvinge.md",
+          "sha256": "385d9ed86148537d780c9626fb6787175917ffacaaea937aa1a27cdeb85cc865",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 11,
+          "filename": "11 - Fra SK · udateret sept. 1848 · til J.L.A. Kolderup-Rosenvinge.md",
+          "sha256": "5fd1e68161f77d40cb58f169770188339a923adfcd03278903031033e1e1b1c2",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 12,
+          "filename": "12 - Fra SK · udateret sept.-okt. 1848 · til J.L.A. Kolderup-Rosenvinge.md",
+          "sha256": "2f703228b8b43ea33f994ccbef15eaac401cd2f5970a7f763697881ac8492813",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 13,
+          "filename": "13 - Fra SK · udateret juli 1849 · til J.L.A. Kolderup-Rosenvinge.md",
+          "sha256": "dee61f1730fa11195e017c04a336ca6dbc1ec6c84d95f4fc240106b730e05613",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 14,
+          "filename": "14 - Fra SK · 28. juli 1849 · til J.L.A. Kolderup-Rosenvinge.md",
+          "sha256": "22dc0e832f834f537d41cde2d4f0bea5aa3cf7f97f4a09356449b55369a266a9",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 15,
+          "filename": "15 - Fra J.L.A. Kolderup-Rosenvinge · 1. aug. 1849 · til SK.md",
+          "sha256": "01bb86e7a851514af5bf82e6417edba7d9fdf26f6d01e7687d3f5699471d18da",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 16,
+          "filename": "16 - Fra SK · udateret aug. 1849 · til J.L.A. Kolderup-Rosenvinge.md",
+          "sha256": "c613e6e9b9d6e3c8db350083f2f9b1b1f0f38fbdbb449243145db6ad4e091121",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 17,
+          "filename": "17 - Fra J.L.A. Kolderup-Rosenvinge · 28. april 1850 · til SK.md",
+          "sha256": "ed023f7d6be655b48d371661414b55d24c08586317067cd645e3707e7f28b2af",
+          "checked": "contiguous"
+        }
+      ]
+    },
+    {
+      "work": "Breve 208",
+      "source_id": "B208",
+      "complete_sha256": "fa14175876e78ba8cbaafea8a91ef8e04d7026bcdd901a8e18c240cb25a0ad97",
+      "splits": [
+        {
+          "chapter": 1,
+          "filename": "01 - Fra SK · udateret feb. 1843 · til M.L. Nathanson.md",
+          "sha256": "139db788d41c15d2edd8c1bfd283e79e7dafbd0baf9409a5e5bdd54afeff5d8c",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 2,
+          "filename": "02 - Fra SK · udateret aug. 1844 · til J.F. Giødwad.md",
+          "sha256": "075c3d73eef35f84b07a11bd07f0b818dd1c9e8b12e93798d0c5240e51903297",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 3,
+          "filename": "03 - Fra SK · udateret 1846-47 · til J.F. Giødwad.md",
+          "sha256": "85a56444aef76f340ab0d0459d3e76354ac9d4c11edb2e977a7a46da1983fc97",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 4,
+          "filename": "04 - Fra SK · udateret 1853-55 · til J.F. Giødwad.md",
+          "sha256": "a498a708f281d1927a4f8393e9861cee43b5e5f830d673bf0d66a954aefd79ce",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 5,
+          "filename": "05 - Fra SK · udateret 1844 · til Israel Levin.md",
+          "sha256": "1a13a87d4187c90ea93924d659429b5f71865f29666ee3936626c988d11205b3",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 6,
+          "filename": "06 - Fra SK · udateret feb.-marts 1845 · til Israel Levin.md",
+          "sha256": "e5e40f49d895e01d949c40d833016dcf745f14ff52c4c0c075d5d0396f6e8621",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 7,
+          "filename": "07 - Fra SK · udateret feb.-marts 1845 · til Israel Levin.md",
+          "sha256": "5ca4bc510569fe9abf5b1ea4ce83c8387763044c0e38cceb0493869114489608",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 8,
+          "filename": "08 - Fra SK · udateret marts-arpil 1845 · til Israel Levin.md",
+          "sha256": "09bae995a64446345fc738e2743bef048ce5c16f4f48ae0e6086de260cec1ab6",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 9,
+          "filename": "09 - Fra SK · udateret marts-april 1845 · til Israel Levin.md",
+          "sha256": "ed75c75f5006450d2e3c4a583d494a39589b2491dad31b56f528973996767e0b",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 10,
+          "filename": "10 - Fra SK · udateret maj-juni 1845 · til Israel Levin.md",
+          "sha256": "507d86cb81c9cb53cce42cc967bc241aac6ed186775e2cdd16c0f931e2ecdbe2",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 11,
+          "filename": "11 - Fra SK · udateret jan.-feb. 1846 · til Israel Levin.md",
+          "sha256": "b7d682b1a72b619510a165bbf23dfd387eca4cad2120a5c47b9afafdcc093450",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 12,
+          "filename": "12 - Fra SK · udateret jan.-feb. 1846 · til Israel Levin.md",
+          "sha256": "60f66bf72916ff6f4bba2c56c3ead8c08d06f140537b56543c6f0a0d5c0c520a",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 13,
+          "filename": "13 - Fra SK · udateret jan.-feb. 1846 · til Israel Levin.md",
+          "sha256": "d0b19d76fd66c2db16d5bb8e47c311cc3d5c1c5e0d8123c71e644e7a7126ba17",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 14,
+          "filename": "14 - Fra SK · 10. maj 1845 · til Bianco Luno.md",
+          "sha256": "1297be144d3cea4e91969def043bd763bda9c23c47bc8c18fbc506ba61f550e2",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 15,
+          "filename": "15 - Fra Bianco Luno · 30. juli 1847 · til SK.md",
+          "sha256": "f2ba5d780200afe4bf522219102aea7509861dbc63e6097d82b6306df2e97fed",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 16,
+          "filename": "16 - Fra SK · udateret okt. 1849 · til Bianco Luno.md",
+          "sha256": "c112fd7d1dd61c1ba95e8f1c3ea6c88fff6ff44605ab6ce0eef455284bc2cbee",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 17,
+          "filename": "17 - Fra SK · juli-aug. 1847 · til C.A. Reitzel.md",
+          "sha256": "c051f8ff540022d3a5226a1751ac9cc55435eac60abe7edf740059fcbf9ad5bb",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 18,
+          "filename": "18 - Fra SK · udateret feb. 1849 · til C.A. Reitzel.md",
+          "sha256": "579cd4340e14ca4b59eb53b9b3a9ab0d5f905719fa13e647d56882968caec1a4",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 19,
+          "filename": "19 - Fra P.G. Philipsen · 23. aug. 1847 · til SK.md",
+          "sha256": "2ad79c8fd65258693d39d5f85e79ae13b8fe74996e475a55e06ea56ec492fdda",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 20,
+          "filename": "20 - Fra SK · udateret aug. 1847 · til P.G. Philipsen.md",
+          "sha256": "a224ca9806261cd64d7f1e4d71d7d62e6621999e65639e73e5f787dd5facde44",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 21,
+          "filename": "21 - Fra P.G. Philipsen · 28. aug. 1847 · til SK.md",
+          "sha256": "1c107fcffb503b68483b540e6f3a709ff324533151d2adbf7a465126fc024cea",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 22,
+          "filename": "22 - Fra SK · 30. aug. 1847 · til P.G. Philipsen.md",
+          "sha256": "36c105b11015b5a8c072c7a28efe7e9bec12b570b66baacfa23dbc9a3277d02c",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 23,
+          "filename": "23 - Fra SK · udateret jan.-feb. 1852 · til B.S. Langhoff.md",
+          "sha256": "8e4a54ddbc5f4fe065b25d2636ef2bb1c0d8f2e866903fbc982eebbb165b38d5",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 24,
+          "filename": "24 - Fra SK · udateret 1852 · til A.C.F.G. Iversen.md",
+          "sha256": "1e42898285496fab40036e72763f165ee1a5758cc51fec7e30629ac38508efc4",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 25,
+          "filename": "25 - Fra SK · 19. juli 1855 · til C.F. Reitzel.md",
+          "sha256": "5a98c07521b8cef7525dbdd421f39ae73bb6ec90a7adb0a02b96551dff760cc7",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 26,
+          "filename": "26 - Fra SK · 19. juli 1855 · til C.J. Schou.md",
+          "sha256": "89bd9ce30bfdb273a9a2b1c891ff1f939b415734ded950bb9a1ccd0262ced4b0",
+          "checked": "contiguous"
+        }
+      ]
+    },
+    {
+      "work": "Breve 171",
+      "source_id": "B171",
+      "complete_sha256": "f1a6bf89f11eb80923ab539d34f2afdeecd656f02707557678fd845f3f4264fd",
+      "splits": [
+        {
+          "chapter": 1,
+          "filename": "01 - Fra SK · 8. dec. 1841 · til Carl Lund.md",
+          "sha256": "0adc0505c556c93d5d17ebe0be5021b1b3a9b232da914221237c842ee13bd029",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 2,
+          "filename": "02 - Fra SK · 31. dec. 1841 · til Carl Lund.md",
+          "sha256": "5da08e9c489352c616f96c1e9628f48e825ebe1c5bade90ad2a52e8006ca4a1f",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 3,
+          "filename": "03 - Fra SK · 22. jan. 1842 · til Carl Lund, se Brev 193.md",
+          "sha256": "15cbcb76fec1a9a64f3d27a49d0c6a239a63f729c7f61b0644f5ab00f134dce7",
+          "checked": "letter pointer only"
+        },
+        {
+          "chapter": 4,
+          "filename": "04 - Fra SK · 20. jan. 1847 · til Carl Lund.md",
+          "sha256": "c88ac4b9c94ba2733398846917375210bb637908f31754bd6baf5085c716a089",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 5,
+          "filename": "05 - Fra SK · udateret · til Carl Lund.md",
+          "sha256": "e2c3e7eefddd9f2175a0b1f772b214f2fd3b2848bb1aed323fd2b0d38e7c7c65",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 6,
+          "filename": "06 - Fra SK · udateret 2. juli · til Carl Lund.md",
+          "sha256": "25bb6ebc42855fad6953cb4038a76c9f47534d544661c2609e237b9e9fd76def",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 7,
+          "filename": "07 - Fra SK · 13. dec. 1841 · til Henriette Lund.md",
+          "sha256": "ea61fd32173adc904141f87e4d9cb9c40146212e5d2003217892ccfb8049fceb",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 8,
+          "filename": "08 - Fra SK · udateret feb. 1842 · til Henriette Lund, se Brev 194.md",
+          "sha256": "dec690dd3f60523767dab78b6f282d8f6a3e9b1b4ce6ececb2ab67d4cf74e361",
+          "checked": "letter pointer only"
+        },
+        {
+          "chapter": 9,
+          "filename": "09 - Fra SK · udateret nov. 1843 · til Henriette Lund.md",
+          "sha256": "4a7219bf56f6547e715f74fed42835d02757dc0ee2ee1497233586024f20ab06",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 10,
+          "filename": "10 - Fra SK · udateret 13. nov. 1844 · til Henriette Lund.md",
+          "sha256": "ed29a17810bdc97004affef7e4c73b0d89bb212d403731f7f0d45202fa369f5a",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 11,
+          "filename": "11 - Fra SK · udateret 1845 · til Henriette Lund.md",
+          "sha256": "0090780aa064c50d5704b020c1d305413ab110fde72b9876c588779fd13877a6",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 12,
+          "filename": "12 - Fra SK · 23. april 1846 · til Henriette Lund.md",
+          "sha256": "a6aeeba6fac7a143ff1cf90136ea866b2dd362c8c5b3b195cc13b41c4806c855",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 13,
+          "filename": "13 - Fra SK · 16. nov. 1846 · til Henriette Lund.md",
+          "sha256": "f9d8bcfc8a8c2787030b85258ada146b6808d6197ab22f3f42b5b39d3ebd978c",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 14,
+          "filename": "14 - Fra SK · udateret 16. nov. 1846 · til Henriette Lund.md",
+          "sha256": "8f51d5ef0964e0b4ad86318f14d64d5240c0dfff06a639c1c32ea9f120641613",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 15,
+          "filename": "15 - Fra SK · udateret 1847 · til Henriette Lund.md",
+          "sha256": "eb5e4873cce2efdc8fa9ad2b3fe8b860857442740904e65d351980545fbcd40c",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 16,
+          "filename": "16 - Fra SK · udateret 13. nov. 1848 · til Henriette Lund.md",
+          "sha256": "23ca6c52af8baab26902669964d255e7d5c948a9540de6ad9db1ae6e8509d709",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 17,
+          "filename": "17 - Fra SK · udateret nov. 1848 · til Henriette Lund.md",
+          "sha256": "8e0739f2de96d364f9c76f47794df00287da709f8bd7d6f56ffb71a92859ba38",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 18,
+          "filename": "18 - Fra SK · udateret · til Henriette Lund.md",
+          "sha256": "249321aeb93e2a6f5c930cb682871628773967649568288953617c484c2d1481",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 19,
+          "filename": "19 - Fra SK · udateret · til Henriette Lund.md",
+          "sha256": "c9d9c1de564f27ee2932778524c6ca24d0b71ca719ae4f9eda357483d2aa7027",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 20,
+          "filename": "20 - Fra SK · stemplet 28. dec. 1841 · til Michael Lund.md",
+          "sha256": "c10b5009676006208973cfca3f172664410495c9b4d5a20c773088052964351b",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 21,
+          "filename": "21 - Fra SK · 16. jan. 1842 · til Michael Lund.md",
+          "sha256": "08c5cc2ebfc0912b3d775bd3fbe0776244bc67998aeccb490f4acca4f212df29",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 22,
+          "filename": "22 - Fra SK · 31. jan. 1842 · til Michael Lund.md",
+          "sha256": "2cab325551ad4d5980326e591e389660709318d98aa3c5002c1fe755c2196310",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 23,
+          "filename": "23 - Fra SK · udateret 2. sept. 1845 · til Michael Lund.md",
+          "sha256": "07ce71b4da0ab7b4fb1cd252ed902c4be68381aea3f12178f5a039c9579e4e4a",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 24,
+          "filename": "24 - Fra Michael Lund · 5. maj 1849 · til SK.md",
+          "sha256": "01add80bc92e06b855430ef1e7d0745ee3b07dd3e03bc89ccd0b6ce822385367",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 25,
+          "filename": "25 - Fra SK · 22. jan. 1842 · til Sophie Lund og Carl Lund.md",
+          "sha256": "b87b0a3909e1b09d4cf0f2d8f90b7b36869df1b52ac2acdb93b3b1de83ce91f4",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 26,
+          "filename": "26 - Fra SK · udateret feb. 1842 · til Henriette Lund og Wilhelm Lund.md",
+          "sha256": "544b8c5024b03cc8e1a8dc7153a1dbef36177199efc39fdde185e53cc5b21a81",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 27,
+          "filename": "27 - Fra SK · udateret feb. 1842 · til Wilhelm Lund, se Brev 194.md",
+          "sha256": "acd7f15b7c26ae081a9479903f2d8fcf988d53602bab50e2bf15879e0deb2aef",
+          "checked": "letter pointer only"
+        },
+        {
+          "chapter": 28,
+          "filename": "28 - Fra SK · udateret 1847 · til Wilhelm Lund.md",
+          "sha256": "947b03b001db7c2ce6c327061db431cd620e0379ef9c75fc29d7a434337adea5",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 29,
+          "filename": "29 - Fra SK · udateret 1842-49 · til Henrik Lund.md",
+          "sha256": "6f2be9daacbca86da11fc72869b5ea5ee33964a5eda3189da45b8d3c1cef5f79",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 30,
+          "filename": "30 - Fra Henrik Lund · 3. maj 1849 · til SK.md",
+          "sha256": "d1c6467e3044ef0a2c3eee837082dc1e5553a35c37566cd86842d3bc33b42ae0",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 31,
+          "filename": "31 - Fra SK · udateret maj. 1849 · til Henrik Lund.md",
+          "sha256": "f4e0690c7585c276c0996382bd42b94bd428f8852d126be01f88f050a477bd12",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 32,
+          "filename": "32 - Fra Henrik Lund · 14. jan. 1850 · til SK.md",
+          "sha256": "ac71cea9a16a2c5dd5a9631c0cb0278526c3c9db2cacf6c7446a75340ad69f3a",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 33,
+          "filename": "33 - Fra Henrik Lund · 18. feb. 1850 · til SK.md",
+          "sha256": "4c619541aad740698c16c6a67837d70f5ce7700e219eb7a6c7a550c145555ad2",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 34,
+          "filename": "34 - Fra Henrik Lund · 8. marts 1850 · til SK.md",
+          "sha256": "c554a90a34f6043e4a18485276b0bed5fe2bf0b7c805946b336d7d02141ee8fc",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 35,
+          "filename": "35 - Fra Henrik Lund · 12. april 1850 · til SK.md",
+          "sha256": "f77248770fbf436dd5892c21603c19c1384adcfd0a1860a98c67d008c63d1964",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 36,
+          "filename": "36 - Fra Henrik Lund · 5. maj 1850 · til SK.md",
+          "sha256": "c9d7ca67fc93f1977ac6fc99e1ca106546ddaed658f969914f3726340954bff3",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 37,
+          "filename": "37 - Fra Henrik Lund · 24. dec. 1850 · til SK.md",
+          "sha256": "8cbfe9e4eecd5e21a6539bc046f987b561daa96fb2c830b8636100725a33f410",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 38,
+          "filename": "38 - Fra Henrik Lund · 1. jan. 1851 · til SK.md",
+          "sha256": "20605afd0de8c85b3490c00a51d04836297ff9fdff53a15e7b8975660d26bb78",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 39,
+          "filename": "39 - Fra SK · udateret 1852 · til Henrik Lund.md",
+          "sha256": "fd8b636151edcfc43e318cc7d56f106100ba259ff9403d080702822160f281eb",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 40,
+          "filename": "40 - Fra SK · udateret · til Ferdinand Lunds børn.md",
+          "sha256": "f9c219da516324d9504f168026069a3edc5a250fea9627187d4d450da0a19833",
+          "checked": "contiguous"
+        }
+      ]
+    },
+    {
+      "work": "Breve 127",
+      "source_id": "B127",
+      "complete_sha256": "373d3d725114ce7698ee9c2b76571dd9aa60b589acc908a6650fdc44cb7511f5",
+      "splits": [
+        {
+          "chapter": 1,
+          "filename": "01 - Fra SK · udateret 1840 · til Regine Olsen.md",
+          "sha256": "94621b970dda47d62211c2de4a9347686f9b777c6404dc6707876ad4db633316",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 2,
+          "filename": "02 - Fra SK · udateret 1840 · til Regine Olsen.md",
+          "sha256": "1c8a855663a5de4c078629d3490d660c2d5a6be815aed39f2fc0b14c0324e58a",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 3,
+          "filename": "03 - Fra SK · udateret 1840 · til Regine Olsen.md",
+          "sha256": "8a43c76c05f193251cb4219540f87059ab3b22e9b8e937667fed8a3a0fe18b81",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 4,
+          "filename": "04 - Fra SK · udateret 1840 · til Regine Olsen.md",
+          "sha256": "021d37c0894d7641931edb31958fad5bb29e5e85da4d5f128fdc2f30d4bf29f0",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 5,
+          "filename": "05 - Fra SK · udateret 1840 · til Regine Olsen.md",
+          "sha256": "9cb2c8bf487320b68a414e4c0872219121a752298fd7a1768ee26e2d7382e94b",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 6,
+          "filename": "06 - Fra SK · 28. okt. 1840 · til Regine Olsen.md",
+          "sha256": "0a8481f3c8b950e45d06ca19af791505c83447ab086c91d1670dfc0f0690aed2",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 7,
+          "filename": "07 - Fra SK · udateret 1840 · til Regine Olsen.md",
+          "sha256": "81197fa9414ab8274f2f9807abb0b2ff94b7da14d03417c5c0eb1d37010a95aa",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 8,
+          "filename": "08 - Fra SK · udateret 1840 · til Regine Olsen.md",
+          "sha256": "a428c125ba65be51737dcbe4ffdf87e8ae93fb1303d2aa3488a92de474409257",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 9,
+          "filename": "09 - Fra SK · udateret 1840 · til Regine Olsen.md",
+          "sha256": "395f2e324b9bc3f7e18f18410a590e42672f6c0240a603c705812a1646c097f7",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 10,
+          "filename": "10 - Fra SK · udateret 1840 · til Regine Olsen.md",
+          "sha256": "e9007ac73b5a5a7dd5aa199c8267f52ddad006fad74275206317932ddd5f0848",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 11,
+          "filename": "11 - Fra SK · udateret 1840 · til Regine Olsen.md",
+          "sha256": "2fa05259c5861c9ac5d0745af57d9f8c013bfa26b43982efd8d3881b3990dccc",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 12,
+          "filename": "12 - Fra SK · 9. dec. 1840 · til Regine Olsen.md",
+          "sha256": "18a2bbfa8278b2a148cfbfbb56e2622792aff19b412ad8700b87335bb723d69d",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 13,
+          "filename": "13 - Fra SK · udateret 1840 · til Regine Olsen.md",
+          "sha256": "46f83d8f1770709d8ecfbeaaee06492a2ce45cf8caa98cb855a25dda1b5618a6",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 14,
+          "filename": "14 - Fra SK · udateret 1840 · til Regine Olsen.md",
+          "sha256": "dd8d12e47118551b6e6bd442b33ea30d52f74be243f543898905870d41f6a9f3",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 15,
+          "filename": "15 - Fra SK · 30. dec. 1840 · til Regine Olsen.md",
+          "sha256": "4fb72f81d102db58a40dff480576053703774fa3cc5839e27ab94baf4ff80dac",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 16,
+          "filename": "16 - Fra SK · udateret 1840 41 · til Regine Olsen.md",
+          "sha256": "c777931e9bbf4e3338bd3b19caaca7be6a20b1ff36018e9172dbcc6d4f02fc37",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 17,
+          "filename": "17 - Fra SK · udateret 1841 · til Regine Olsen.md",
+          "sha256": "6e9b048e092ac147341effc5a518936c88760623ceb00c9139972a110691536a",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 18,
+          "filename": "18 - Fra SK · udateret 1841 · til Regine Olsen.md",
+          "sha256": "738ee3c260421c62e307e4b0bfd6f49e915387a6b9401a7056efe098cc9bde65",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 19,
+          "filename": "19 - Fra SK · udateret 1841 · til Regine Olsen.md",
+          "sha256": "a2ce85c5080f88883ac4f19b8168676f9ce2d5029f66b802878f1bf013b65ddd",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 20,
+          "filename": "20 - Fra SK · udateret 1841 · til Regine Olsen.md",
+          "sha256": "541a834fa7f9a8853f3283aae14ce551a35acccec901a81905fc0320e2c032a8",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 21,
+          "filename": "21 - Fra SK · udateret 23. jan. 1841 · til Regine Olsen.md",
+          "sha256": "ec97bfa9eda01b1550a0f5729a446ea2d0e3e06bcfcdde1e2d711fb6b803dbd9",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 22,
+          "filename": "22 - Fra SK · udateret 1841 · til Regine Olsen.md",
+          "sha256": "23ab73c81f1999425f932f1fab05798d9daf0d0c1dfae6ce974fad175faa7486",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 23,
+          "filename": "23 - Fra SK · udateret 1841 · til Regine Olsen.md",
+          "sha256": "cef2886de5fd00a92c0d84dc40065486330fa649038d4eb47c5bdcbaeb7e006e",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 24,
+          "filename": "24 - Fra SK · udateret 1841 · til Regine Olsen.md",
+          "sha256": "eab7e6e519399cfdaa29ca0c91126918cc43eeb1810830effe9a3d579ec12022",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 25,
+          "filename": "25 - Fra SK · udateret 1841 · til Regine Olsen.md",
+          "sha256": "66e3094c86b8edeb070e56aa97c9f34419eea10e4e2bbd82d6fd2e7e0f2f24f1",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 26,
+          "filename": "26 - Fra SK · udateret 1841 · til Regine Olsen.md",
+          "sha256": "30d8e3f9195e9b04cf4b73e60d379b80a58cf896be514413081dd62d00e916c7",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 27,
+          "filename": "27 - Fra SK · 11. sept. 1841 · til Regine Olsen.md",
+          "sha256": "332d9e8f1420416739e662e37b2da8943ba811c8a4262c06a9a1f0d33ab8087b",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 28,
+          "filename": "28 - Fra SK · udateret 1841 · til Regine Olsen.md",
+          "sha256": "80b4f14693af6bcdb059167c317e3e3f970445a17285b2705f38704b85f56b6d",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 29,
+          "filename": "29 - Fra SK · udateret 1841 · til Regine Olsen.md",
+          "sha256": "a9cfa33dc7df17778ea1d05ebe9ed6de37259089077609656d388422b77487e0",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 30,
+          "filename": "30 - Fra SK · udateret 1841 · til Regine Olsen.md",
+          "sha256": "17f7fcf1dd276c311ae9be9e4b511ffd04939ab4272f00e4d706f803a3ce8584",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 31,
+          "filename": "31 - Fra SK · udateret 1841 · til Regine Olsen.md",
+          "sha256": "0326bfa263b4d47dccd8a0f34c48667f8ce3ecd63a311898a717fe872d91c99d",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 32,
+          "filename": "32 - Fra SK · udateret 1841 · til Regine Olsen.md",
+          "sha256": "ceea77d8be83fc9d20624f41f5d642b5ca6d8ed957300ba31bc916b9aa0b07d3",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 33,
+          "filename": "33 - Fra SK · udateret 19. nov. 1849 · til Johan Frederik og Regine Schlegel.md",
+          "sha256": "28b1c7676465c4c0fb0e4b95c8e460f53fd8332395d32c239679a4b934465984",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 34,
+          "filename": "34 - Udkast til Brev 159.md",
+          "sha256": "6dc41df0576393b7cd7df28cf5db0476c8e126f5f1b07d52ccd58f4cf68188fb",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 35,
+          "filename": "35 - Udkast til Brev 159.md",
+          "sha256": "c4413b1a6554055013e0c19f0ab2a9e5a74c8978bdbf34741ccc60e2db1bc459",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 36,
+          "filename": "36 - Kladde til Brev 159.md",
+          "sha256": "3cd32e262896cc5f362e0ad523f3d434e1acb0353e42bc5dad0a046e2e07efa4",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 37,
+          "filename": "37 - Kladde til Brev 159.md",
+          "sha256": "54581eed5d22ad68bbd9770826d7e42072c0951350558b6a053293d33c7c1d2e",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 38,
+          "filename": "38 - Kladde til Brev 159.md",
+          "sha256": "a7cabe6f45a6e028f5739bfbb6d4538e3453c4900e93f13ff7a56b0974201298",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 39,
+          "filename": "39 - Kladde til Brev 159.md",
+          "sha256": "6a82af149d363a0231657f24815e29f21093cf30a2495a49c4b8e27a7e32d6fb",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 40,
+          "filename": "40 - Kladde til Brev 159.md",
+          "sha256": "7422279bcff205f05f0cd8d983d1fcb58985c177c19589d44b4da954b195065c",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 41,
+          "filename": "41 - Kopi af Brev 159.md",
+          "sha256": "1bc34086b89e8942ad65d6a35693251a8ba2482e7103f11b4858f2b16f5f4427",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 42,
+          "filename": "42 - Notat om forlovelsens ophævelse · nov. 1849.md",
+          "sha256": "61c9023c2db02845c9d7cd45d18622c56ef33a1434a5bbf03c7a76125849eaa2",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 43,
+          "filename": "43 - Testamentarisk bestemmelse · nov. 1849.md",
+          "sha256": "cb5d22aeec029be66f1d2be53881427c5eb4ded24e4b23876eb59fd48ce1262a",
+          "checked": "contiguous"
+        }
+      ]
+    },
+    {
+      "work": "Breve 070",
+      "source_id": "B70",
+      "complete_sha256": "2f43fde1b858b2991113721c1acb8cfc12f053af1a49285917d11dd66700b4b2",
+      "splits": [
+        {
+          "chapter": 1,
+          "filename": "01 - Fra J.L. Heiberg · 16. marts 1836 · til SK.md",
+          "sha256": "2ef7b28509611aca635137847685fbb518b558ae81dd0fd528f8cf32e844e719",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 2,
+          "filename": "02 - Fra SK · 28. juli 1838 · til J.L. Heiberg.md",
+          "sha256": "00b33f4aca7aef707a546c84c9723e2a0d57539736357cecae6ece5f344f58bc",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 3,
+          "filename": "03 - Fra SK · 29. marts 1846 · til J.L. Heiberg.md",
+          "sha256": "7d911900d9d37475f9d3571fcbe92b0e52211f07c1dd026a53dadfc40cf534c9",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 4,
+          "filename": "04 - Fra J.L. Heiberg · 2. april 1846 · til SK.md",
+          "sha256": "18472b85c4306531c76e4567c881b057f7c9a36e913235ec39261a14dbfddf72",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 5,
+          "filename": "05 - Fra SK · 6. april 1846 · til J.L. Heiberg.md",
+          "sha256": "66c4ee67b6ff0db217faadacc6a283e206f560e27e686cdb84c0638ccc647e82",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 6,
+          "filename": "06 - Fra Thomasine Gyllembourg · 26. april 1846 · til SK.md",
+          "sha256": "0989a6085d30519bb3e7d82f9c30ca0c6bd5e8b7c33847f7dfde2b37e60f5620",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 7,
+          "filename": "07 - Fra SK · udateret 1849 · til J.L. Heiberg.md",
+          "sha256": "d5a46fa78baa1fbbccc43e5863e29119192e36c7c803184740f194789a7d9f54",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 8,
+          "filename": "08 - Fra SK · udateret aug. 1851 · til J.L. Heiberg.md",
+          "sha256": "fcf145ae470f6777c38094aa0b67e109ce5e70a00fa398ccf1f2d5d62b565b9c",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 9,
+          "filename": "09 - Fra SK · udateret aug. 1851 · til Johanne Luise Heiberg.md",
+          "sha256": "08a01271757f79b3409f96c0e93d225e0848d88af66336965d7652cdd5f39bbe",
+          "checked": "contiguous"
+        }
+      ]
+    },
+    {
+      "work": "Breve 001",
+      "source_id": "B1",
+      "complete_sha256": "3f5b74d3cbf82922796aa87e342403bbb4e84ced3912ef9d1488be5ec708b38a",
+      "splits": [
+        {
+          "chapter": 1,
+          "filename": "01 - Fra SK · 8. marts 1829 · til P.C. Kierkegaard.md",
+          "sha256": "b3d48f2e62c95ed4dcfad5a9ef3472ff127d507f6d2f84cd6fbd698b666e3c27",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 2,
+          "filename": "02 - Fra SK · 25. marts 1829 · til P.C. Kierkegaard.md",
+          "sha256": "00ecb0af7879dbd27c2133ea9e64dff64674c0d127e57ce0543b67db31f55caa",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 3,
+          "filename": "03 - Fra M.P. Kierkegaard og SK · 13. og 15. juli 1829 · til P.C. Kierkegaard.md",
+          "sha256": "d30a0be457e56348c5e8023ea024c91f65ba6eea785beeb549e407da165d80cb",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 4,
+          "filename": "04 - Fra SK · stemplet 27. feb. 1842 · til P.C. Kierkegaard.md",
+          "sha256": "641f2715cc15633fbc02337fa9c36d8882c808ce811ed33142163e6ddf043970",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 5,
+          "filename": "05 - Fra SK · udateret 18. eller 19. jan. 1843 · til P.C. Kierkegaard.md",
+          "sha256": "e5b6f513563e8c527af1485a829827e178b6ab302f06c78e221873eaa754a452",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 6,
+          "filename": "06 - Fra SK · stemplet 5. eller 6. feb. 1843 · til P.C. Kierkegaard.md",
+          "sha256": "40b52f44827064c4275a8b6eb524cae887b07bbc7c506449dad2d68e9e8276ae",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 7,
+          "filename": "07 - Fra SK · 18. feb. 1843 · til P.C. Kierkegaard.md",
+          "sha256": "8da208911c552659f84fc0f66df3189bd314581ad3d5371a2ff4dd2cb173d344",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 8,
+          "filename": "08 - Fra SK · 6. maj 1843 · til P.C. Kierkegaard.md",
+          "sha256": "de6ec9aac18b79b9e49dccd2010a76879764e02c7dee6202c8f3c5a763efc9ae",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 9,
+          "filename": "09 - Fra SK · 29. juni 1843 · til P.C. Kierkegaard.md",
+          "sha256": "a5387d1fe7f5fdb80d023f3daab40a8b1fbb936e0b9efbd475ee3c44dcc86862",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 10,
+          "filename": "10 - Fra SK · udateret 2. eller 3. juli 1843 · til P.C. Kierkegaard.md",
+          "sha256": "ac4514169241ad5b179939d4be4d3ded589761f01387fd3372a6847f2d9532fa",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 11,
+          "filename": "11 - Fra SK · udateret 16. eller 17. maj 1844 · til P.C. Kierkegaard.md",
+          "sha256": "29b69e24fb8bac76edd3de3e0c7d38fdcbed5833cfe1ad5962e35e729861764c",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 12,
+          "filename": "12 - Fra SK · stemplet 17. jan. 1845 · til P.C. Kierkegaard.md",
+          "sha256": "525962c70e7183524a6c1f65b3de739b208975b1a937c78740721cb927f1a34d",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 13,
+          "filename": "13 - Fra SK · udateret 10. eller 11. feb. 1845 · til P.C. Kierkegaard.md",
+          "sha256": "8ce9be935e93a48e217f7019415e92f51e8b5f40043d7ecccde2ced4efcdf3bd",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 14,
+          "filename": "14 - Fra SK · 18. feb. 1845 · til P.C. Kierkegaard.md",
+          "sha256": "f26b91e4ef1b16c65cb42e32bbecbb16c900971c45af12479f184113bb537bff",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 15,
+          "filename": "15 - Fra SK · 10. marts 1845 · til P.C. Kierkegaard.md",
+          "sha256": "f05c23e2440c76d9443f04d680a74429c648bed140af4481159e6973b926d13e",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 16,
+          "filename": "16 - Fra SK · 19. marts 1846 · til P.C. Kierkegaard.md",
+          "sha256": "a45e3cb896b2d8c14c4bb1348850156d5c8885afce5c22e4c1c634972a5f6dfe",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 17,
+          "filename": "17 - Fra SK · udateret 19. maj 1847 · til P.C. Kierkegaard.md",
+          "sha256": "13d3d9fa7f1bf4b05cd03c92975835323a30e8060a0e13ca4e5d7735e21920dc",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 18,
+          "filename": "18 - Fra SK · 22. dec. 1847 · til P.C. Kierkegaard.md",
+          "sha256": "764eb1248355cbc3cbf8df460d9189a64786f208c481a326720b6872e7c01dd3",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 19,
+          "filename": "19 - Fra SK · udateret dec. 1848 · til P.C. Kierkegaard.md",
+          "sha256": "2004f489c6a0b41c3530d1b219c8fbe130bea6f9d297a4aafdfed82a19a6cd48",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 20,
+          "filename": "20 - Fra SK · udateret nov. 1849 · til P.C. Kierkegaard.md",
+          "sha256": "9abc2cb1b9f86da4b2ac6c95b6fabb8f033e9ddc725394d7155af6fb55c0dcc9",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 21,
+          "filename": "21 - Fra SK · udateret dec. 1849 · til P.C. Kierkegaard.md",
+          "sha256": "9bc7a53e90ab58d1ccb8661c3f6373bc97ec28bac89ff841123343d6a2d2162b",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 22,
+          "filename": "22 - Fra SK · aug. 1851 · til P.C. Kierkegaard.md",
+          "sha256": "d57191a54e0d024198a2526bfeb44306c61aa3d7b4f1ab51d4a599d48bbd2c58",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 23,
+          "filename": "23 - Fra M.P. Kierkegaard · 4. juli 1835 · til SK.md",
+          "sha256": "380d5d5e37187b044682e901dc90e150a2921cf3cb6425a1b5f19ac0b999de77",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 24,
+          "filename": "24 - Fra SK · udateret 1837-39 · til H.P. Kierkegaard.md",
+          "sha256": "38d71fa1ba1ba55e0b48960426bd85612fb3bf60619fe47e6cb4a16fda38a05d",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 25,
+          "filename": "25 - Fra SK · udateret 1843-44 · til H.P. Kierkegaard.md",
+          "sha256": "d64306efa28f9222f25fb607ca49822249302f4d81eb75f176ebcbc676f09f05",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 26,
+          "filename": "26 - Fra SK · udateret 1844-48 · til H.P. Kierkegaard.md",
+          "sha256": "37736cbbcfb06af8ebdff3f8e25511b2ca1d739b20532b146c479351ae5a1032",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 27,
+          "filename": "27 - Fra SK · udateret jan. 1848 · til H.P. Kierkegaard.md",
+          "sha256": "84b537ca282d2ca579ee85076be21dcdb9d69356de967dd163dfb9ceaa315f52",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 28,
+          "filename": "28 - Fra H.P. Kierkegaard · 14. maj 1849 · til SK.md",
+          "sha256": "869e96bc2d0356757a268fb4470864eb75d6ca92961444b44473cf4b51cc253b",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 29,
+          "filename": "29 - Fra Else P. Kierkegaard · 4. sept. 1838 · til P.C. Kierkegaard og SK.md",
+          "sha256": "da53e43b6cbe4bfd779d4141f7e50a8d79e9b0ba6f6150f2659ac0c9d125c560",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 30,
+          "filename": "30 - Fra Else P. Kierkegaard · 24. marts 1840 · til P.C. Kierkegaard og SK.md",
+          "sha256": "cbe3da4e6bc4deb1d2b5f8bc35ce0a186de3e6912f740d3f6d439fd0eebba1be",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 31,
+          "filename": "31 - Fra Else P. Kierkegaard · 24. jan. 1842 · til P.C. Kierkegaard og SK.md",
+          "sha256": "3de903443e792f52bc021df7e75762cb339d07e8b33c4c57243865d23723e638",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 32,
+          "filename": "32 - Fra M.A. Kierkegaard · 16. marts 1839 · til P.C. Kierkegaard og SK.md",
+          "sha256": "c4ba3f05da0d5937c84f43c5f396bcd95e944c79c1c482f26c222a4c6e0c560e",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 33,
+          "filename": "33 - Fra SK · 16. april 1846-54 · til M.A. Kierkegaard.md",
+          "sha256": "26d6965e9fc230203c7ff0728d22a70206e61735dbdb0f222a3748d7d299519d",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 34,
+          "filename": "34 - Fra SK · 4. maj 1855 · til M.A. Kierkegaard.md",
+          "sha256": "6d07911d521b55c05e8aaf805bc4c0ab9cfbe6f0d5fb207a9fc064cc57917602",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 35,
+          "filename": "35 - Fra SK · udateret aug. 1844 · til Henriette Kierkegaard.md",
+          "sha256": "555448997a46fb39640f6d1305e76aeabdd3c53626ad2cffbc004098f175642a",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 36,
+          "filename": "36 - Fra SK · udateret okt. 1847 · til Henriette Kierkegaard.md",
+          "sha256": "ec1902888798f54b5974e9fab64ebe17956850e05deb5e694e17ee3801090fd5",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 37,
+          "filename": "37 - Fra SK · udateret dec. 1847 · til Henriette Kierkegaard.md",
+          "sha256": "40a43fa0e56fb8cfe453d33bf5e221c395cb4cc3a0d082a92c395908fbaf79a8",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 38,
+          "filename": "38 - Fra SK · udateret juni 1848 · til Henriette Kierkegaard.md",
+          "sha256": "cab8f2864bbc616d85446522641503aab3c1835e16eeb1cf31d25c8de3cc5272",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 39,
+          "filename": "39 - · til familien.md",
+          "sha256": "8905ea1a4c7438b0d85ceee17389b256be751590a006081a19c6358e40861775",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 40,
+          "filename": "40 - Fra SK · feb. 1847 · til Julie Thomsen.md",
+          "sha256": "1c577b42c641bf05a5d860ae96d7dc5563c65c14780e22a4dcafbf8e4bb56442",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 41,
+          "filename": "41 - Fra SK · udateret 1847-48 · til Julie Thomsen.md",
+          "sha256": "407b13e2116dfae54321edc259de54df33bc206ac5aaef6208427c2f4b492571",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 42,
+          "filename": "42 - Fra SK · udateret jan. 1849 · til Julie Thomsen.md",
+          "sha256": "08a51f9d332eea26f9c4e5362078e0bcedb9ecc7b575bf8b62f703cf1aec86f5",
+          "checked": "contiguous"
+        }
+      ]
+    },
+    {
+      "work": "Breve 241",
+      "source_id": "B241",
+      "complete_sha256": "37288b4bbd5c247c0f35d95456301ef0422a899a6921fab28a24794e8c3c0d14",
+      "splits": [
+        {
+          "chapter": 1,
+          "filename": "01 - Fra SK · udateret 13. maj 1845 · til Hr. Hastrup.md",
+          "sha256": "a9cf5cdb8dbc86241ff096a1881107455d0f11c6205039a8d311fe971ad24b55",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 2,
+          "filename": "02 - Fra SK · 30. sept. 1845 · til Ole Cold.md",
+          "sha256": "bc337bb34bf08b7ca64ebad7826262c588e259d04cd225c934ce27f7c42b4c87",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 3,
+          "filename": "03 - Fra C.R. · udateret 1845-50 · til SK.md",
+          "sha256": "64f49ddba393ebd652a44a97a66dcbcfd3229a7cb4b3c37278a982a13eef5ada",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 4,
+          "filename": "04 - Fra SK · sept. 1847 · til ukendt.md",
+          "sha256": "7398565c557f5eacee989e654186133e36639a7598e113cbd9f6191a01bc9702",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 5,
+          "filename": "05 - Fra Magnús Eiríksson · 14. okt. 1847 · til SK.md",
+          "sha256": "944e90fcd35cd4336719ce414be3369329690deba4bceb3f17db887c9a700c74",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 6,
+          "filename": "06 - Fra SK · udateret okt. 1847 · til Magnús Eiríksson.md",
+          "sha256": "6b538c09eaef0cdad9458cc61dd750600c4113f34e0fee4b26c6b7539b232c9d",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 7,
+          "filename": "07 - Fra SK · 17. jan. 1848 · til Julia C. Werliin.md",
+          "sha256": "6732713f4101a46856990f810de056503243f5428a6d4bd53bb1d6b1aeec60fa",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 8,
+          "filename": "08 - Fra A.T. Schmidt · 7. maj 1849 · til SK.md",
+          "sha256": "d84371aec4f6332780824b8a55cbd0961e2bfb38dddb504f4e39a43dbbd6cbd1",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 9,
+          "filename": "09 - Fra H.C. Andersen · 15. maj 1849 · til SK.md",
+          "sha256": "77c9dff26382aa6008fab55c2acdeb11893f8d347d1ea78256211ef4df691ff8",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 10,
+          "filename": "10 - Fra Fr. Paludan-Müller · 15. maj 1849 · til SK.md",
+          "sha256": "c1551097e465e6ef878273582158526a603c841a684cdc02afb3154c9fd95d7f",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 11,
+          "filename": "11 - Fra Carsten Hauch · 17. maj 1849 · til SK.md",
+          "sha256": "d117cc75083b28a7c6c435dcab91ba1e72a75c3011f1d560fe21784cd7a07f07",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 12,
+          "filename": "12 - Fra SK · udateret nov. 1849 · til N.P. Nielsen.md",
+          "sha256": "8ee9ea0aa3e5e20116e3fba2a7429ab53b0eded93e92991eeb6f5df4a849a247",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 13,
+          "filename": "13 - Fra ukendt · 15. okt. 1850 · til SK.md",
+          "sha256": "3067a3faa3e6dddd23e83b965637d15d9e0accbe709339e169207ccbbaf9a46a",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 14,
+          "filename": "14 - Fra SK · udateret april 1852 · til Jonas Collin d.æ.md",
+          "sha256": "ad0024f112f49689d5acdc3647742f60025cacb42d5568af298bad8fde891e78",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 15,
+          "filename": "15 - Fra SK · udateret april 1852 · til A.S. Ørsted.md",
+          "sha256": "aeec0589c387cffdb6d44941cbdc1eb7cfe2fa9e80b74c06ec392cc9faf1ee39",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 16,
+          "filename": "16 - Fra SK · udateret · til ukendt.md",
+          "sha256": "dfe23b0f43042181266a534baa4d90cdf8f489691782af0e1ce3b321658bdd5a",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 17,
+          "filename": "17 - Fra SK · udateret · til ukendt.md",
+          "sha256": "515b907b1625527fa9d0a1aa28e5a426ff238d4c58a78996a6e52469a0e9552c",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 18,
+          "filename": "18 - Fra SK · udateret · til ukendt.md",
+          "sha256": "386068ed222025d0b5fa0feadae454413f3f28d6170636e67f5070c54cea37d5",
+          "checked": "contiguous"
+        }
+      ]
+    },
+    {
+      "work": "Breve 276",
+      "source_id": "B276",
+      "complete_sha256": "9883d110b52f414067ab52b8cb0cbd44fd5f8bca23a4811ccbc05d653f0aa410",
+      "splits": [
+        {
+          "chapter": 1,
+          "filename": "01 - Fra Rasmus Nielsen · udateret 1848 · til SK.md",
+          "sha256": "509a4b320896838dd001ab42359163065e651b69dd5046cbdfdb2b114a7d0b7c",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 2,
+          "filename": "02 - Fra Rasmus Nielsen · udateret 1848 · til SK.md",
+          "sha256": "17ae9fa2ad3925441cf39f3784c764e34412f91d72c8659daaec3ef218e438d1",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 3,
+          "filename": "03 - Fra Rasmus Nielsen · 21. juli 1848 · til SK.md",
+          "sha256": "9a1538e0de599340694caeffa8ec4c20c740251a8e210f1eee1a78a411cf6ffd",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 4,
+          "filename": "04 - Fra Rasmus Nielsen · aug. 1848 · til SK.md",
+          "sha256": "5969d9c30caf5d84730d8e0cc203b54c39fdf19463e7c4a855b7edd953415c7a",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 5,
+          "filename": "05 - Fra SK · udateret aug. 1848 · til Rasmus Nielsen.md",
+          "sha256": "e583b754cc3e5205905e1e23fc9ea78872ef36fda61d9e93da4a22a5a443cf41",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 6,
+          "filename": "06 - Udkast til brev 278.md",
+          "sha256": "428c66a7202daaa76a9b85ff0081633471b9881eb37666f64f0984aa7c9fbc9f",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 7,
+          "filename": "07 - Fra SK · udateret 1848-49 · til Rasmus Nielsen.md",
+          "sha256": "4d0d0edcbf4c23c5f17e30c1ebd37678945d98a9236c955cb5c13074b95da518",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 8,
+          "filename": "08 - Fra Rasmus Nielsen · 2. maj 1849 · til SK.md",
+          "sha256": "78d664645484f0f7559e906f84010d428a8fbb59f61eb28bd443bee9c3f5c3f7",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 9,
+          "filename": "09 - Fra Rasmus Nielsen · 29. maj 1849 · til SK.md",
+          "sha256": "244c4663b6d214d432cab9f139725f88f86dd2fe46e412f773931131754664a4",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 10,
+          "filename": "10 - Fra SK · udateret 30. maj 1849 · til Rasmus Nielsen.md",
+          "sha256": "05c2a7b1970dca6f0fcc94acc6322c5ab16fce2b7bafdd1c2a9f3a32a7994522",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 11,
+          "filename": "11 - Fra Rasmus Nielsen · 20. juli 1849 · til SK.md",
+          "sha256": "17e548cee7ed7e7075742afcc6114db121ba72e2ed845410792d34842ba8cba1",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 12,
+          "filename": "12 - Fra SK · juli 1849 · til Rasmus Nielsen.md",
+          "sha256": "6aca03ee34060f8a377bc25ba70483fd9947aedbfa341222879c45dd8bd1e136",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 13,
+          "filename": "13 - Fra Rasmus Nielsen · 28. juli 1849 · til SK.md",
+          "sha256": "e89a77f42dfd3bbf9e3363272c902455bb5cbdc46b29c7f95709a15bcd980b66",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 14,
+          "filename": "14 - Fra SK · 4. aug. 1849 · til Rasmus Nielsen.md",
+          "sha256": "1738a342936ad72dc030db401025ebf43d6449cb9f5513596465e08998c60769",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 15,
+          "filename": "15 - Fra Rasmus Nielsen · 10. aug. 1849 · til SK.md",
+          "sha256": "1db1d126b1532a132552e0c98201f779df82fa71f346f90936c0ae6d4a0f4998",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 16,
+          "filename": "16 - Fra SK · udateret aug. 1849 · til Rasmus Nielsen.md",
+          "sha256": "7d5e1d8fd62fe6bdcde4678d50c506c1aab86785cd83fdff288b9955fdf98901",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 17,
+          "filename": "17 - Fra Rasmus Nielsen · 28. aug. 1849 · til SK.md",
+          "sha256": "37f48092a8625e931e1aa588eb021e66288c760b75995ca5d82a98aa6f007ac1",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 18,
+          "filename": "18 - Fra SK · udateret aug. 1849 · til Rasmus Nielsen.md",
+          "sha256": "2eedc63791915b5b54b42b6b0aa4bead8a67e26521e0c12b1a343d4e944f2824",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 19,
+          "filename": "19 - Fra Rasmus Nielsen · 28. aug. 1849 · til SK.md",
+          "sha256": "fce42a89509792495d81431a8e1efcf18e8eadda35e1d34f5d0efb917b243d52",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 20,
+          "filename": "20 - Fra SK · udateret sept. 1849 · til Rasmus Nielsen.md",
+          "sha256": "7ba00eecd5a623d0afed7e04a07af487c82600bb64d29398031e94f4d3e5865f",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 21,
+          "filename": "21 - Fra Rasmus Nielsen · udateret sept. 1849 · til SK.md",
+          "sha256": "c29f5fb0926ba2c6ace38ac1073a3ea46f576d0daba832b22a40067ee0bf1afe",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 22,
+          "filename": "22 - Fra SK · udateret sept. 1849 · til Rasmus Nielsen.md",
+          "sha256": "882da60b3704eb10cc4b073f29b32a9a0c640ae9a240cf1931caf73579239d01",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 23,
+          "filename": "23 - Fra Rasmus Nielsen · udateret sept. 1849 · til SK.md",
+          "sha256": "17ac4eae876164c7b417d58026899aa55376ba4bcc5f85985f9cb771dd623c6e",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 24,
+          "filename": "24 - Fra SK · udateret sept. 1849 · til Rasmus Nielsen.md",
+          "sha256": "850167420b51e34a0080742267edcb6c6d0bbe9699cef998da1c31b3bd63393f",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 25,
+          "filename": "25 - Fra Rasmus Nielsen · 20. sept. 1849 · til SK.md",
+          "sha256": "071c54701f6e39bf9eb0721b52ffe2b92942a574521b72d6dcb03de5441a949c",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 26,
+          "filename": "26 - Fra Rasmus Nielsen · 17. jan. 1850 · til SK.md",
+          "sha256": "10f7400147767eccbeefe0617db3eaa2a005e0ff23af0747f03aa7b418409958",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 27,
+          "filename": "27 - Fra Rasmus Nielsen · 22. feb. 1850 · til SK.md",
+          "sha256": "a542a1691b35454addefd6c6d12767ad6690ab0d406dea87ab928e2f440d2dbc",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 28,
+          "filename": "28 - Fra Rasmus Nielsen · 4. april 1850 · til SK.md",
+          "sha256": "c14d01024f471471ef4ed0116815895b6fe8ebb401c6203c7344f6322f09b93c",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 29,
+          "filename": "29 - Fra Rasmus Nielsen · marts-april 1850 · til SK.md",
+          "sha256": "24a3a605d19f48058408c2e1a57aa9d6ae503131b03a843d2540c231cab1bcb7",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 30,
+          "filename": "30 - Fra SK · udateret 29. april 1850 · til Rasmus Nielsen.md",
+          "sha256": "2ced61955c058959b940a2edd41fe20bbfdfba782376516230e4130ba03a665c",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 31,
+          "filename": "31 - Udkast til brev 302.md",
+          "sha256": "e35b75f303ecc0e55501ef5b0aa961308f752e0b32ab33a87093aa1fed48237f",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 32,
+          "filename": "32 - Udkast til brev 302.md",
+          "sha256": "fc75d88d37d9ccbf3275e3e6c2fcef26409e099aeab29509cf6a268facded380",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 33,
+          "filename": "33 - Udkast til brev 302.md",
+          "sha256": "069d33794da75f3312c42981478d4c4f9f7a4e08f5e932988ed4fdb305ad94ea",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 34,
+          "filename": "34 - Udkast til brev 302.md",
+          "sha256": "96c63b9d4c6dcd2e5e15bbee87926333d9f8e494f8ac4c325d1d93d5c25a705d",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 35,
+          "filename": "35 - Udkast til brev 302.md",
+          "sha256": "04a0b84da4a756a6a7377a5443a68aecaf9bb3d63612f59ba893eacf43ef8df9",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 36,
+          "filename": "36 - Fra Rasmus Nielsen · 4. feb. 1852 · til SK.md",
+          "sha256": "685de013b26d3d6d83e680f2fa5fc4766fdb0f4ab863a6d41ca351fb33654371",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 37,
+          "filename": "37 - Fra Rasmus Nielsen · 2. juni 1852 · til SK.md",
+          "sha256": "e789a131742745e9111bd136d8de650c910f8621fd3e2084d31dcedf4ec29bf0",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 38,
+          "filename": "38 - Fra SK · udateret nov.-dec. 1853 · til Rasmus Nielsen.md",
+          "sha256": "d87fbd15987277216991aa50a97215d2b7fedd76f56cab661d31146fd0d9996d",
+          "checked": "contiguous"
+        }
+      ]
+    },
+    {
+      "work": "Dedikationer",
+      "source_id": "DED",
+      "complete_sha256": "7bb6ab5b7ac2384e5f55f1c237e96b1e5bac099c0f31af9419325b17080dc8bd",
+      "splits": [
+        {
+          "chapter": 1,
+          "filename": "01 - Dedikationer i Af en endnu Levendes Papirer · udkom den 27. sept. 1838.md",
+          "sha256": "72d372864f9a2ee0273133977db0ebe2e4587bd7b920b967a1555fe084fd9ddb",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 2,
+          "filename": "02 - Dedikationer i Om Begrebet Ironi · udkom den 29. sept. 1841.md",
+          "sha256": "ecaf1ab0ee62c90807ee613417c1b909fe4ed30b1aec08d350c909f97989497f",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 3,
+          "filename": "03 - Dedikationer i Tre opbyggelige Taler · udkom den 16. okt. 1843.md",
+          "sha256": "e730b7b95ab96c76a5bf286401fd7660cec0c71e5ee9efada40fd2a2e7f46216",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 4,
+          "filename": "04 - Dedikationer i Fire opbyggelige Taler · udkom den 6. dec. 1843.md",
+          "sha256": "d7bb9493b970ddda2d5097e0b6ffaa1685e2dd918dbefd5c8e65fcee4342c61c",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 5,
+          "filename": "05 - Dedikationer i To opbyggelige Taler · udkom den 5. marts 1844.md",
+          "sha256": "a57ca526c041a799413346fb37afea198fa33976aae5ecd3cf191851fd6ec537",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 6,
+          "filename": "06 - Dedikation i Tre opbyggelige Taler · udkom den 8. juni 1844.md",
+          "sha256": "010f54dd3c9c162f67a0cc30e03f9f249379872da6c272929cd232a374d9b04d",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 7,
+          "filename": "07 - Dedikation i Philsophiske Smuler · udkom den 13. juni 1844.md",
+          "sha256": "14a2420c1c63e20f752b49340f9c3cf6476a897333733c7a39e22b0fd29aa625",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 8,
+          "filename": "08 - Dedikation i Tre Taler ved tænkte Leiligheder · udkom den 29. april 1845.md",
+          "sha256": "c0deeaae772b032c1c096e0c88d49017d7adee913cab61ad4cfa2af76e9b2ce7",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 9,
+          "filename": "09 - Dedikationer i Afsluttende uvidenskabelig Efterskrift · udkom den 27….md",
+          "sha256": "ab57d4f97fc6a9e614c7bd9c153fe12ae8566d9fdb765b00a2c021b8e271f052",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 10,
+          "filename": "10 - Dedikationer i En literair Anmeldelse · udkom den 30. marts 1846.md",
+          "sha256": "693f192149a054be8896e6a1b9b054bda86180aabf14674667e156f33a491d91",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 11,
+          "filename": "11 - Dedikationer i Opbyggelige Taler i forskjellig Aand · udkom den 13….md",
+          "sha256": "06960b259138fb051146d2b165053eaac8ab33c114587344b445cec67deaf970",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 12,
+          "filename": "12 - Dedikationer i Kjerlighedens Gjerninger · udkom den 29. sept. 1847.md",
+          "sha256": "63eb7b9ca8b21a1f990109b01b9ab8688a3ea3157dfd2628b9c83ad4a2dacb26",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 13,
+          "filename": "13 - Dedikationer i Christelige Taler · udkom den 25. april 1848.md",
+          "sha256": "acc4b5c07222cb35d39aa175f7a0e2796530ae75fb07febccb802c09cb64e98e",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 14,
+          "filename": "14 - Dedikationer i Enten – Eller, anden udgave · udkom den 14. maj 1849.md",
+          "sha256": "459582f54167eba5eaacd2f61cc26e2d60423a6360bffff07eeacfe686ba8386",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 15,
+          "filename": "15 - Dedikationer i Lilien paa Marken og Fuglen under Himlen · udkom den 14….md",
+          "sha256": "f3b3f1fa6666decc6e1ad914ba051e60e4bea55c3d5113f207f4457ad61adf41",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 16,
+          "filename": "16 - Dedikationer i Sygdommen til Døden · udkom den 30. juli 1849.md",
+          "sha256": "5b263a22a8ef079b64c6842056ecaa6b346fd6e574174b113f6dc9caea194216",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 17,
+          "filename": "17 - Dedikationer i »Ypperstepræsten« – »Tolderen« – »Synderinden« · udkom….md",
+          "sha256": "7d508e203e227afb8e001e190f7115859747cfac93ab03d949f232b0a009ebea",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 18,
+          "filename": "18 - Dedikationer i Indøvelse i Christendom · udkom den 25. sept. 1850.md",
+          "sha256": "7c1d136c764671ee68cd5a71c80c0486b2a3857e99044341a3933900168d2923",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 19,
+          "filename": "19 - Dedikationer i En opbyggelig Tale · udkom den 20. dec. 1850.md",
+          "sha256": "2add63a5728356f9095b56e2a0f9f7dc802c1fd8b49ecfbeabfb3c5e0b1b08b3",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 20,
+          "filename": "20 - Dedikation i ukendt skrift.md",
+          "sha256": "fde2c78594b9d323d895beae3394fc2a662d1f77484a1e92ac4a83538794b049",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 21,
+          "filename": "21 - Dedikationer til Om min Forfatter-Virksomhed · udkom den 6. aug. 1851.md",
+          "sha256": "202fba01b5612145979df7e9484522428cd8b5469430cf36e7483958f77b4e66",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 22,
+          "filename": "22 - Dedikationer til Om min Forfatter-Virksomhed (udkast) · udkom den 6….md",
+          "sha256": "a3902331273f88ecc743e69f8520e0992e16669a8f56afd75e80091f85ffb1b7",
+          "checked": "contiguous"
+        }
+      ]
+    },
+    {
+      "work": "Breve 079",
+      "source_id": "B79",
+      "complete_sha256": "5751c57e84fcc6d29512a506e6c948c25493d07edbae89a749260ef0ff2f6353",
+      "splits": [
+        {
+          "chapter": 1,
+          "filename": "01 - Fra SK · 17. juli 1838 · til Emil Boesen.md",
+          "sha256": "a9c81f66c3091f41df7f3019851e30a18fd5271a03dd933a62e95d68accb9423",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 2,
+          "filename": "02 - Fra SK · stemplet 31. okt. 1841 · til Emil Boesen.md",
+          "sha256": "3f98ba4b80300c153c77f8fa35811e4ed8f7e49fa2c50361f9dd9a29c131ea45",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 3,
+          "filename": "03 - Fra SK · 16. nov. 18 41 · til Emil Boesen.md",
+          "sha256": "6e8e332a63b9d99359fe0ba7382c31b9d67e600f2ceab99ec3ec9990ce5ebb5f",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 4,
+          "filename": "04 - Fra SK · 14. dec. 1841 · til Emil Boesen.md",
+          "sha256": "192caa771896c264082ffb96041d45fbc777ec8b5a6ac2c8474d73c9a61c585b",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 5,
+          "filename": "05 - Fra SK · 1. jan. 1842 · til Emil Boesen.md",
+          "sha256": "d7b0989b31c385ef61995c87501a4fe943e178786afdf074da99c5c69766a716",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 6,
+          "filename": "06 - Fra SK · 16. jan. 1842 · til Emil Boesen.md",
+          "sha256": "ab7ac25d813c9166af143e2663453708dbea8709b43e0a528c7d56899eb9f2f6",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 7,
+          "filename": "07 - Fra SK · 6. feb. 1842 · til Emil Boesen.md",
+          "sha256": "0ad453341595945d30f8bb9bca4e13b9310cafc882f0809102e9c3408738b13f",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 8,
+          "filename": "08 - Fra SK · stemplet 27. feb. 1842 · til Emil Boesen.md",
+          "sha256": "7b5f6a852a5dfe6fc0c1cb2d334652c194571d987aaff018f6da4f0c375eadf4",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 9,
+          "filename": "09 - Fra SK · udateret 10. maj 1843 · til Emil Boesen.md",
+          "sha256": "6648c63799f69eb85ce8dea321ad99e4624f195863db107f7a1394b287c2e157",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 10,
+          "filename": "10 - Fra SK · 15. maj 1843 · til Emil Boesen.md",
+          "sha256": "256b369af8d6932c85aef3593e56bb32503b4c48ffd61a3a9d1867ffae0a70fa",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 11,
+          "filename": "11 - Fra SK · stemplet 25. maj 1843 · til Emil Boesen.md",
+          "sha256": "c93c15dd0124c07d2bdf43427ac2d44866638b235ab42a9489949b4206abcf13",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 12,
+          "filename": "12 - Fra SK · udateret okt. 1843 · til Emil Boesen.md",
+          "sha256": "e11a0480bc7413e8b0f11487526d253821a29dd79c7ed13377d85446dfa322eb",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 13,
+          "filename": "13 - Fra SK · udateret 1843-44 · til Emil Boesen.md",
+          "sha256": "245f08c2f068d70a3df647fc7f52feb12e49591fd1e7761ffc393fb9f1547b55",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 14,
+          "filename": "14 - Fra SK · udateret 1843-44 · til Emil Boesen.md",
+          "sha256": "c3f07c9dee641fea7ff7bf1f0418ecbe0e690e86bb982c6c194858da3dd86be5",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 15,
+          "filename": "15 - Fra SK · udateret 1843-44 · til Emil Boesen.md",
+          "sha256": "2a4bdfc64db2cfeec13395fe2c732279b861129d55928391c9b059edbc755670",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 16,
+          "filename": "16 - Fra SK · udateret 1843-44 · til Emil Boesen.md",
+          "sha256": "969f0b934254d2f2551befb64d327b8942578905784fc4425727eb857e1a8432",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 17,
+          "filename": "17 - Fra SK · udateret 31. marts 1844 · til Emil Boesen.md",
+          "sha256": "5b29e0f83d74ebef06e50cf5d1ed07460963864f515c89aed7f8f7584b78d5f2",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 18,
+          "filename": "18 - Fra SK · udateret maj-juni 1844 · til Emil Boesen.md",
+          "sha256": "3cf087859004505b6d19bde061fe09dacd88b9113b63ef0ab5b1c479213fc3f7",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 19,
+          "filename": "19 - Fra SK · udateret juni 1844 · til Emil Boesen.md",
+          "sha256": "8d12ed94720c7ae05c9cde9f081f6602e82c8d228a3e6ca1639bdf9659d63f0f",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 20,
+          "filename": "20 - Fra SK · udateret 1844-48 · til Emil Boesen.md",
+          "sha256": "3ae1cecb616ca21708fd2e89b5181d93c81bd97d64da40111420cd775ecce5d5",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 21,
+          "filename": "21 - Fra SK · udateret 1844-48 · til Emil Boesen.md",
+          "sha256": "49810b95671d40aa0313cc21ae5119cd9b6d1b507f36ea3a472bf5af54171db8",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 22,
+          "filename": "22 - Fra SK · udateret 1844-48 · til Emil Boesen.md",
+          "sha256": "aed6f198d2d23ed8c727be993240542a748dd8ea37f5ae0105be2cec6b9bb77f",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 23,
+          "filename": "23 - Fra SK · udateret 1844-48 · til Emil Boesen.md",
+          "sha256": "d358a6be80927affdd52b522d0ff664db48291d1bdfe4ebf63d70ee09804ab1d",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 24,
+          "filename": "24 - Fra SK · udateret 1844-48 · til Emil Boesen.md",
+          "sha256": "e29f905652c60f2494d6ca9e2b227a3a7b16ec7b47f356d5a3c817835d5305bf",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 25,
+          "filename": "25 - Fra SK · udateret 1844-48 · til Emil Boesen.md",
+          "sha256": "6e1c938ed41b61244d50faa7d38c283610c0a6811d41d1e44f9278f645f7613f",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 26,
+          "filename": "26 - Fra SK · udateret 1844-48 · til Emil Boesen.md",
+          "sha256": "90358c17a6a0a59fb90ac6f89dfb773b0ad1efc8e5d6394b6ea3e8aa7940ac79",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 27,
+          "filename": "27 - Fra SK · udateret 1844-48 · til Emil Boesen.md",
+          "sha256": "4e844b1f8090552670e824ef8bd83d7d28bf5cb9429dd4f31ec4180ab0016310",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 28,
+          "filename": "28 - Fra SK · udateret 1844-48 · til Emil Boesen.md",
+          "sha256": "cd7bd8048d0ffab5ac4e8fb4f49ffacc3db6a61cda6ac501b7da65c25751f879",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 29,
+          "filename": "29 - Fra SK · udateret 1844-48 · til Emil Boesen.md",
+          "sha256": "bf275e763e3be252bb7cd621de212ab0be70b92c5f9066e666700ab22c5302d3",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 30,
+          "filename": "30 - Fra SK · udateret 1844-48 · til Emil Boesen.md",
+          "sha256": "3522bf73e2a0256e151b2d13d853347ea2f67d14ffd9e6cf2782c146adb96e4a",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 31,
+          "filename": "31 - Fra SK · udateret 1844-48 · til Emil Boesen.md",
+          "sha256": "8fd382543b160dc13f12ca94444ea52bee3ebe248df5bcede2eebba9ea9d9b2c",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 32,
+          "filename": "32 - Fra SK · udateret 1844-48 · til Emil Boesen.md",
+          "sha256": "e8fa2162bf88c82475c29c3f722b21c30d0a84337db9a3adbd05f72b8559ef65",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 33,
+          "filename": "33 - Fra SK · udateret 1848 · til Emil Boesen.md",
+          "sha256": "a27834e293f992d1493cd72fde9d4896c680c70c857ed7634fa843a7d663e90f",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 34,
+          "filename": "34 - Fra SK · udateret okt.-nov. 1849 · til Emil Boesen.md",
+          "sha256": "3e35d71b1448d787460752704860a2cffa1187c605cadd309363731c937c4bd1",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 35,
+          "filename": "35 - Fra SK · udateret okt.-nov. 1849 · til Emil Boesen.md",
+          "sha256": "b56563eae203a467722ce558d46f166449a85936fe8e2f694c62f4f02f647e70",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 36,
+          "filename": "36 - Fra SK · 7. jan. 1850 · til Emil Boesen.md",
+          "sha256": "97dfb2b139638a37ddddac55da517a927abff005f28c4af9ea64b1a53bdb2578",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 37,
+          "filename": "37 - Fra Emil Boesen · 7. marts 1850 · til SK.md",
+          "sha256": "1e3af03fb7d87b0ece42b19915d4c871c90b3b721028c5c68f4c11fee8548d19",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 38,
+          "filename": "38 - Fra SK · stemplet 12. april 1850 · til Emil Boesen.md",
+          "sha256": "df353f5daae4e53ebe1e320ea96e3b1f9497d6c37d78c6c96bf61445a489928a",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 39,
+          "filename": "39 - Fra Emil Boesen · 29. april 1850 · til SK.md",
+          "sha256": "4607f8044219425de2276aacb1a6fe26666ef0a3a4bcb72efe60f3c6ecc1a7d4",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 40,
+          "filename": "40 - Fra Emil Boesen · 20. dec. 1850 · til SK.md",
+          "sha256": "b2aa5f8b99521e53999862900493aeb637eea729e78598b800a7bb3982b01b70",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 41,
+          "filename": "41 - Fra Emil Boesen · 25. sept. 1851 · til SK.md",
+          "sha256": "c67cfa643099ede057cb4b6a2106e85d91edbf3934733a951da9c3b2a51e1981",
+          "checked": "contiguous"
+        }
+      ]
+    },
+    {
+      "work": "Breve 161",
+      "source_id": "B161",
+      "complete_sha256": "3f6f31834534ef53f732c4d4b355b84755e19079d0d57d693da4d31720df03cb",
+      "splits": [
+        {
+          "chapter": 1,
+          "filename": "01 - Fra SK · udateret sept. 1841 · til E.F.C. Bojesen.md",
+          "sha256": "e5548cfa6758c2f27cb2c158a271c32560d78fa5dbbe636766fe58abe3b159ae",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 2,
+          "filename": "02 - Fra SK · udateret 15. dec. 1841 · til F.C. Sibbern.md",
+          "sha256": "3b942ee8a49548aeb302859f7af17d19fe2b333baa8faa66bbf029d7dd1a3801",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 3,
+          "filename": "03 - Fra SK · udateret 1846 · til F.C. Sibbern.md",
+          "sha256": "dec7127ba6ba3d4eeffd4e7bb5ffe709ffe0a5afcfedf92e30b0ca5aa5813fbf",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 4,
+          "filename": "04 - Fra SK · udateret 6. maj 1844 · til Michael Nielsen.md",
+          "sha256": "881f591c4475f441e996755866b8a628c8344efcc8f22210f4a8ce2ad00b9ebf",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 5,
+          "filename": "05 - Fra H.N. Clausen · 25. sept. 1847 · til SK.md",
+          "sha256": "1316688a5a499e65f405b111a578da82b9f96697c1ce18d586af1c57c4d7a444",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 6,
+          "filename": "06 - Fra SK · sept. 1847 · til H.N. Clausen.md",
+          "sha256": "fb57f1fe51ffc052ba57457524cdfe88f51bfffd8bb93d9e850f6938fe2052a7",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 7,
+          "filename": "07 - Fra H.N. Clausen · 8. nov. 1851 · til SK.md",
+          "sha256": "d2e0a9d10786232d40dbbd1e12c5213c4bdb2ff7e457e985338f82e73798383f",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 8,
+          "filename": "08 - Fra SK · nov. 1851 · til H.N. Clausen.md",
+          "sha256": "0142b6d809723f38b84152bd280c14d8cd99443e7016c84a39df1e0196f56bc4",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 9,
+          "filename": "09 - Fra F.C. Petersen · 1. okt. 1847 · til SK.md",
+          "sha256": "45bc87267af0d1b8b1c84d2c016270023326bc1b10722cf31280eac35b3f0d4d",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 10,
+          "filename": "10 - Fra F.C. Petersen · 19. nov. 1849 · til SK.md",
+          "sha256": "641d1f4f4a970ba47e2fe9f0e82817439507d08fa5e108fd4c7554e4db2557b7",
+          "checked": "contiguous"
+        }
+      ]
+    },
+    {
+      "work": "Breve 234",
+      "source_id": "B234",
+      "complete_sha256": "3ca993dbbbba74f5f9c45a0270bef266f415c65210eaf10dbd4b2afc2a0c9bb6",
+      "splits": [
+        {
+          "chapter": 1,
+          "filename": "01 - Fra SK · udateret juli 1844 · til P.D. Ibsen.md",
+          "sha256": "86b1441d5a051d86d162d40282ef9c044988de1d6e1bd4c0ed0e6c29fa6ba974",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 2,
+          "filename": "02 - Fra SK · udateret 10. juli 1847 · til P.D. Ibsen.md",
+          "sha256": "04768c4ab0a58b26bb5d8068e4f02464aa010f7111cd0c747e0b8ac98a7b348b",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 3,
+          "filename": "03 - Fra SK · 30. okt. 1848 · til J.P. Mynster.md",
+          "sha256": "2a93a916c5d1df7614993fbb62b39e81603cd371a08aa819ae287da4f5bc3b90",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 4,
+          "filename": "04 - Fra SK · udateret april 1849 · til J.P. Mynster.md",
+          "sha256": "645b7fb645826d0ac9fbcd0f4349ed2dafb8702e849cd22b11e31df9cad88a74",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 5,
+          "filename": "05 - Fra A.G. Rudelbach · 18. nov. 1850 · til SK.md",
+          "sha256": "b27809affbf6cff88993911f747636d4547449d67b9737d345a41572adba2ad4",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 6,
+          "filename": "06 - Fra SK · udateret april 1854 · til F.J. Mynster.md",
+          "sha256": "290e0cbd69c4ee6a625d4746cf3318dc472d7ccd746de56c1ecc4a7de2a9e54e",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 7,
+          "filename": "07 - Fra SK · udateret · til E.C. Tryde.md",
+          "sha256": "d4dedcd63535a568b63765133fd9522d09ab76dcc615f1a1eb01f567634ea038",
+          "checked": "contiguous"
+        }
+      ]
+    },
+    {
+      "work": "Breve 308",
+      "source_id": "B308",
+      "complete_sha256": "4068bb18a4332856ac0ecb0188ce8d1c615efb4c842fef531ea0610f332bcd49",
+      "splits": [
+        {
+          "chapter": 1,
+          "filename": "01 - Fra Fredrika Bremer · udateret maj 1849 · til SK.md",
+          "sha256": "17ef42f0202333d1f4bce38409ff37ac612da572362f162e616b827d74060f64",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 2,
+          "filename": "02 - Fra Fredrika Bremer · udateret maj 1849 · til SK.md",
+          "sha256": "1ba5ce8ca7fa9eaa3a3268ae06d4ed563e06891dd306a74020467b3d0be70ff9",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 3,
+          "filename": "03 - Fra SK · udateret maj 1849 · til Fredrika Bremer.md",
+          "sha256": "6e1f1fbd66c13a8c47db04af2d7c84584bfbfb7043d6b76dfc82824ab7829dff",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 4,
+          "filename": "04 - Fra F. Lodovica de Bretteville · 10. dec. 1850 · til SK.md",
+          "sha256": "77ebc8aaa66e97d96351e6be54a63c4d23690875fa6e909bd3f8513246f7e34b",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 5,
+          "filename": "05 - Fra SK · udateret dec. 1850 · til F. Lodovica de Bretteville.md",
+          "sha256": "69e1db8b1244d45d7660f44ca2bfc25b010be0d8491b376fb6a39877a0012c11",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 6,
+          "filename": "06 - Fra e – e · 21. maj 1851 · til SK.md",
+          "sha256": "8ebbdb02efa898fd3e1ad55e7e9cd38de3eb8706509a8b0be8cdafe57c218cc7",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 7,
+          "filename": "07 - Fra S F · 21. maj 1851 · til SK.md",
+          "sha256": "1b497a98e84f8a3f5b6f681fdbb53b7ac2c87cde59f377dc75406a47a3dbb1b4",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 8,
+          "filename": "08 - Fra Petronella Ross · 12. juli 1851 · til SK.md",
+          "sha256": "755ef3f20df35741fd5413f33a8092476c47a62a16113e6a443a23474806887e",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 9,
+          "filename": "09 - Fra Ilia Fibiger · 21. nov. 1851 · til SK.md",
+          "sha256": "6ef55bd08c7873b3804fc27bbb2ce05ced7dca5d7421ba105b371df56cc85aea",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 10,
+          "filename": "10 - Fra L.H. · 19. marts 1852 · til SK.md",
+          "sha256": "1d0c49d3681ca6c3c9904f689cdf7e75a087d38adf88679ebd7179ac04a2b985",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 11,
+          "filename": "11 - Fra ukendt · udateret · til SK.md",
+          "sha256": "5c2ca2ba419d4b8aa7d5b400d0904996dcdd7135fe19adc742f7fdb7e4622bf7",
+          "checked": "contiguous"
+        }
+      ]
+    },
+    {
+      "work": "Breve 120",
+      "source_id": "B120",
+      "complete_sha256": "2b38e5e76028aaa276ba98a9f2368b47036216bd6d79234e3993d27dd621f016",
+      "splits": [
+        {
+          "chapter": 1,
+          "filename": "01 - Fra SK · udateret sept. 1838 · til F. Fabricius.md",
+          "sha256": "5b328e8c8247b66b71c356d881d50bfdc28d4a5e39129066b4be1e7621a42671",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 2,
+          "filename": "02 - Fra SK · 2. juni 1840 · til Københavns Universitet.md",
+          "sha256": "76db9a8460c51ba58aed59a5b13821dcff871a04835f88fd9bb40d06510bdf42",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 3,
+          "filename": "03 - Fra SK · 2. juni 1841 · til kong Christian VIII.md",
+          "sha256": "361102c9a02d57cdcc7f2975008a40e9c42f9580944ccbdab1eea298a0a1fceb",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 4,
+          "filename": "04 - Fra SK · 31. okt. 1844 · til Det Kongelige Bibliotek.md",
+          "sha256": "edc195588aaee96f02853273285b7e0ee4cc4934d93f6e2068f640acfdd59563",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 5,
+          "filename": "05 - Fra SK · udateret dec. 1848 · til S.M. Trier.md",
+          "sha256": "cb8753f9f5576a27bcb3a3e811d8c975960fd914aa03859f6bc234d5ab156b75",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 6,
+          "filename": "06 - Fra SK · 25. juni 1849 · til T. Algreen-Ussing.md",
+          "sha256": "9d4620df52b476e279fa249c38f926f6a152ebbc380b3b384c269281205e174d",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 7,
+          "filename": "07 - Fra SK · udateret april 1852 · til dronning Caroline Amalie.md",
+          "sha256": "058fddb8bd243e8b304f331660a826d8d56254459b0a19aa5bc9f1159f506166",
+          "checked": "contiguous"
+        }
+      ]
+    },
+    {
+      "work": "Indøvelse i Christendom",
+      "source_id": "IC",
+      "complete_sha256": "e0205659a72c4149ed729c514ce8256ab8068357736ea12042d970a767c11dc2",
+      "splits": [
+        {
+          "chapter": 1,
+          "filename": "01 - Nr. I · »Kommer hid alle I som arbeide og ere besværede, jeg vil give….md",
+          "sha256": "4a6d4af8111dc18328a87898adc05a0f60bebaa7e8f395c458e986d949b14337",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 2,
+          "filename": "02 - Nr. II · »Salig Den, som ikke forarges paa mig.«.md",
+          "sha256": "6eb133ab61f02edb7e3c9ece8083cb842576bc3af721a033ea8fae77c0f61101",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 3,
+          "filename": "03 - Nr. III · Fra Høiheden vil han drage Alle til sig.md",
+          "sha256": "27c39541e1f62f6253edd9e2a8ad5a325a17d2effeac14973666a57716cda3e7",
+          "checked": "contiguous"
+        }
+      ]
+    },
+    {
+      "work": "Synspunktet",
+      "source_id": "SFV",
+      "complete_sha256": "9499dec2c8a3cf985f7634a4f49481c1ed7a904a56deecae954338d54655edc1",
+      "splits": [
+        {
+          "chapter": 1,
+          "filename": "01 - Indledning.md",
+          "sha256": "cc85e3a4ec525cab323c454d9bcc3009d52b46770a8916cd07602000c07c075d",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 2,
+          "filename": "02 - Første Afsnit.md",
+          "sha256": "1bb02b3dd070f0d4108939cb134ef9553b46f5ed745081e99ae59505ecc0abcc",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 3,
+          "filename": "03 - Andet Afsnit – Capitel I.md",
+          "sha256": "2d5d0920ae8a9a68fa683ade2af51e2c23c6b651e56b43ada79abd5b215519aa",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 4,
+          "filename": "04 - Andet Afsnit – Capitel II.md",
+          "sha256": "8ec47f2a993ac1881145383fdfd1cca3abb3dddb87f8e90a401df0c620423dc2",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 5,
+          "filename": "05 - Andet Afsnit – Capitel III.md",
+          "sha256": "87445231a0fc7ca39d5ad6847bca33f202b3c6c9509943e38af9b54bb40b034a",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 6,
+          "filename": "06 - Epilog.md",
+          "sha256": "b450ac4f40fee87a9ec23c14eabad0c81e9e2ccfb133b8ee8a8306981c808160",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 7,
+          "filename": "07 - Slutning.md",
+          "sha256": "ea461edf6e25c2716a1c0865a75b05f1eb721323768b66d80ddf2cd26cffec7c",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 8,
+          "filename": "08 - Bilag.md",
+          "sha256": "e155c07374dca6aef2e909e09d39a8c8f4fdaf614c28e597d4d368077b167110",
+          "checked": "contiguous"
+        }
+      ]
+    },
+    {
+      "work": "Stadier paa Livets Vei",
+      "source_id": "SLV",
+      "complete_sha256": "0a167766f832190c99db422202c5a71ce5f94ff4aeb721e9912a7b6828826cbc",
+      "splits": [
+        {
+          "chapter": 1,
+          "filename": "01 - Lectori benevolo.md",
+          "sha256": "99a0e35dade437defa55539ed65197e21492f57244f26742da8952d3502ab695",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 2,
+          "filename": "02 - »In vino veritas«.md",
+          "sha256": "f4ca6228cec628b5a357598a7833b0aede71adcbadc6c47f7fa80892ddd08c43",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 3,
+          "filename": "03 - Adskilligt om Ægteskabet mod Indsigelser.md",
+          "sha256": "5e854dffa05a3f032bb198d00bc611022a40a8d59bb7e394fe57e743e62c29f2",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 4,
+          "filename": "04 - »Skyldig « – »Ikke-Skyldig «.md",
+          "sha256": "9d14e17b3d9ac41c9e6783c3c7585e1af002a1d6b8834308ea48b3ea127653e1",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 5,
+          "filename": "05 - Skrivelse til Læseren fra Frater Taciturnus.md",
+          "sha256": "0a8041c3bfb5a5127ab656cfb06045e6289bcfcfab4d58d5302071f3c11ac7e6",
+          "checked": "contiguous"
+        }
+      ]
+    },
+    {
+      "work": "Tre Taler ved tænkte Leiligheder",
+      "source_id": "TTL",
+      "complete_sha256": "edf498b1c75b6a0bfefbe8b7517e480731ff750701d5ab6fe323929559d4348c",
+      "splits": [
+        {
+          "chapter": 1,
+          "filename": "01 - Forord.md",
+          "sha256": "179f16d49a5c7b0f5acbcacb467e5cc8b8401350d2aa6c02ce46d7bbf1248fee",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 2,
+          "filename": "02 - Ved Anledningen af et Skriftemaal.md",
+          "sha256": "2aaeef628195108b23b9dca88cced3db493f824cbec1e5438468d06a447e3b96",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 3,
+          "filename": "03 - Ved Anledningen af en Brudevielse.md",
+          "sha256": "dcaf7630ec83d1ba81b38a5eba6a9479dbec2bc7aed9f49d01f36741cac82d87",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 4,
+          "filename": "04 - Ved en Grav.md",
+          "sha256": "0f5b33a84f9480da168e0fc52e7f91f8876b03e4ef8f3d7e2f8fa63b0b3fa813",
+          "checked": "contiguous"
+        }
+      ]
+    },
+    {
+      "work": "Begrebet Ironi",
+      "source_id": "BI",
+      "complete_sha256": "383c705704a654113a483191701682d1517e3e7ad44a9b5d52d3c8c2f95b29e8",
+      "splits": [
+        {
+          "chapter": 1,
+          "filename": "01 - Theses.md",
+          "sha256": "44770f07051de3106f4f737769a97bd63ffcff7dadb602b23201ea7acd000a66",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 2,
+          "filename": "02 - Første Deel – Indledning.md",
+          "sha256": "8a6c423ca5c70a960cfd461dceb430e6ce3c766de100c1c37abe90d9c6e539bf",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 3,
+          "filename": "03 - Capitel I Opfattelsens Muliggjørelse.md",
+          "sha256": "bf149ae8e95d2afbc83a8e99e33c9dc577145cf547fd3043f87eab3a784d12b0",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 4,
+          "filename": "04 - Capitel II Opfattelsens Virkeliggjørelse.md",
+          "sha256": "2cff4ee29291fc5618ae1765f08c2a2e85859940a4042f249ac009035acde867",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 5,
+          "filename": "05 - Capitel III Opfattelsens Nødvendiggjørelse.md",
+          "sha256": "73f039e8253cb7a29f75bc27617962883af77e4b55e4d78da2c0237b06a15da2",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 6,
+          "filename": "06 - Tillæg Hegels Opfattelse af Socrates.md",
+          "sha256": "910c7a36f16265d529f868fcafb1bb76994719678bea49d5784eefec7c761c38",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 7,
+          "filename": "07 - I hvilken Forstand er Socrates Stifter af Moralen.md",
+          "sha256": "acdfbec368c6a07a2cce2dc0c0168f934cd4b4f29909a43178bed5e56aa330c1",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 8,
+          "filename": "08 - Anden Deel – Indledning.md",
+          "sha256": "c0b0828bc8761091bd167403af3a99e5c9e7bc83634a908f70b7c59b22dd34f8",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 9,
+          "filename": "09 - Orienterende Betragtninger.md",
+          "sha256": "3c3e9838e7ecdb0cacebe721b2e0c3c88d43a2e9ddb714d042f40ee015832406",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 10,
+          "filename": "10 - Ironiens verdenshistoriske Gyldighed, Socrates' Ironi.md",
+          "sha256": "4ef78bfa98bb23a557bedddd47a4af18e8369b1c749d8ebbdad7683527ee3026",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 11,
+          "filename": "11 - Ironien efter Fichte.md",
+          "sha256": "aa4fa7157a7e7677dd1f9835111ec2f85b06536212df49ac1c4fcf93c2361b66",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 12,
+          "filename": "12 - Friedrich Schlegel.md",
+          "sha256": "b616e937c38e2d9699e5547f3e427f47b3b4444a825b72e6b04531e94b022450",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 13,
+          "filename": "13 - Tieck.md",
+          "sha256": "0ece4b564a9a8bd91644fbeca4341f766095d950999442b4f30e504a42fc6b50",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 14,
+          "filename": "14 - Solger.md",
+          "sha256": "fa2ce9a3c0c25f6bb0d62b0191795e86b49e64ecdd1c31e1939ec2815d6e8e8b",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 15,
+          "filename": "15 - Ironi som behersket Moment. Ironiens Sandhed.md",
+          "sha256": "d51047225f60eed86f0e9585262de178b1a0ef09cc8100233509917365f3f97a",
+          "checked": "contiguous"
+        }
+      ]
+    },
+    {
+      "work": "Christelige Taler",
+      "source_id": "CT",
+      "complete_sha256": "c1144ed6a3d4e46751d11f725b83a820d170087ddb494cc8d7a80f212c8e6eb0",
+      "splits": [
+        {
+          "chapter": 1,
+          "filename": "01 - Indgang · Bøn.md",
+          "sha256": "e308974108e5568f0483331c17f4bd89d366bef1138484f7239b4016e831d4f7",
+          "checked": "line match"
+        },
+        {
+          "chapter": 2,
+          "filename": "02 - I Armodens Bekymring.md",
+          "sha256": "4aa2b6d7b2f45a482ba3f6e8f5c4e0b60d92e673540294c7bee3c3a372e48fb8",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 3,
+          "filename": "03 - II Overflodens Bekymring.md",
+          "sha256": "ac3ac6aeb1e230be8b3e849791d25f3b47cc3db3cb9bc504b40fd54b2351ef24",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 4,
+          "filename": "04 - III Ringhedens Bekymring.md",
+          "sha256": "d2c9ff39c0e835ea9eb758f3a43e07b99cbb1060e436d4b262436f6d80106cfa",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 5,
+          "filename": "05 - IV Høihedens Bekymring.md",
+          "sha256": "62fe0b8af92dc5aa7346b03ac8564f8635dd1067bd62ae15a9f22cc93baef9e5",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 6,
+          "filename": "06 - V Formastelighedens Bekymring.md",
+          "sha256": "e09dd2ede568b082682e4aa6c94172745f103464c6829c4cd576269bd8e7b457",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 7,
+          "filename": "07 - VI Selvplagelsens Bekymring.md",
+          "sha256": "81481189592424a46fe0244b7855386c43a746918e060f83da652bd7f5c55cc2",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 8,
+          "filename": "08 - VII Tvivlraadighedens, Vankelmodighedens, Trøstesløshedens Bekymring.md",
+          "sha256": "043ebacff762d4290ee27b3e080c82097aebb5fb07673b46f1a2b9018241e3b0",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 9,
+          "filename": "09 - I Det Glædelige i at man lider kun een Gang, men seirer evigt.md",
+          "sha256": "bed8f7263ecfbcb4900e64797ef294fcc0b4a0147360c6b6b3e6593e699bad67",
+          "checked": "line match"
+        },
+        {
+          "chapter": 10,
+          "filename": "10 - II Det Glædelige i at Trængselen ikke berøver men forhverver Haab.md",
+          "sha256": "744b388c7881e4fb3ebee7ce404afc27f6f5e963c932859902de08829a039f46",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 11,
+          "filename": "11 - III Det Glædelige i at jo fattigere Du bliver, desto rigere kan Du….md",
+          "sha256": "4db7ee27b27ec3e3c5f595c1b7c27e450f2a33f474a45141ed450eb777aba85d",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 12,
+          "filename": "12 - IV Det Glædelige i at jo svagere Du bliver, desto stærkere bliver Gud i….md",
+          "sha256": "567ca77ae4bd4901e10b7c4377b52bde4406a924c4a02a7d4323719607c79010",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 13,
+          "filename": "13 - V Det Glædelige i at hvad Du taber timeligt, det vinder Du evigt.md",
+          "sha256": "9098bdfd7066d2c83656395cd1a24516d460cf6a5234d8ccb1e67bffb0b9af23",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 14,
+          "filename": "14 - VI Det Glædelige i at naar jeg »vinder Alt«, saa taber jeg jo slet Intet.md",
+          "sha256": "51229252c09653d2f37b2b712aacb083d0a423bbb5100c98e67b9f54ef2aedf3",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 15,
+          "filename": "15 - VII Det Glædelige i at Modgang er Medgang.md",
+          "sha256": "915982baf14f42bc87389046b580ee4e1d5fcfdffd74ab32fbc35f0a1b65745b",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 16,
+          "filename": "16 - I Forvar Din Fod, naar Du gaaer til Herrens Huus.md",
+          "sha256": "7b48a0a68261b625e7bed1221e21fb6ce382c086d27e4684169f9b1b62c77379",
+          "checked": "line match"
+        },
+        {
+          "chapter": 17,
+          "filename": "17 - II »See, vi have forladt alle Ting og fulgt Dig, hvad skulle vi have «….md",
+          "sha256": "9e5e020b8fc6d69da1aca248b7b90fced53ce1c9e71a7143d11f45c81173d3f0",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 18,
+          "filename": "18 - III Alle Ting maae tjene os til Gode – naar vi elske Gud.md",
+          "sha256": "06a0a269d1165e5b595d8c9ab3f47aa1f91ecaf25d53fee9b1be61daac9fff09",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 19,
+          "filename": "19 - IV De Dødes Opstandelse forestaaer, de Retfærdiges – og de Uretfærdiges.md",
+          "sha256": "d091830b2960fa0e428d519b7df6a63323fcf371d4a94f6e53ecf572ba2f835f",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 20,
+          "filename": "20 - V Vi ere nu Frelsen nærmere – end da vi bleve Troende.md",
+          "sha256": "a338e642129c5cda7e00887e94fd04604e72ffcaa3187be846759e20ceb1f932",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 21,
+          "filename": "21 - VI Det er dog saligt – at lide Forhaanelse for en god Sag.md",
+          "sha256": "a5ce1c28260364759fa7c39959786b395140c72f3478e5605ad14585b3807313",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 22,
+          "filename": "22 - VII Han er troet i Verden.md",
+          "sha256": "8e3c7207e7ef8b1413c68389e29c2e593736ab37679f73508c3ac73d9bc3ee2e",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 23,
+          "filename": "23 - Fjerde Afdeling · Forord.md",
+          "sha256": "c3aa9c63c163df42090c52261816f83486c7d104605b4c88f164dff565c1a5a4",
+          "checked": "line match"
+        },
+        {
+          "chapter": 24,
+          "filename": "24 - I · Luc. XXII, 15.md",
+          "sha256": "591aa738387b48377abd296c7269a3b6be44a4c5f67050cb8a59fa7cbcc22a28",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 25,
+          "filename": "25 - II · Matth. XI, 28.md",
+          "sha256": "359a401e10890bae173b42e2d7101b0100ae15dc347e250ca496edb6e650c237",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 26,
+          "filename": "26 - III · Joh. X, 27.md",
+          "sha256": "60a90ae62db05443a6f30b23c07371c45af615fbe76fa30714765876355e6a68",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 27,
+          "filename": "27 - IV · I Cor. XI, 23.md",
+          "sha256": "a8b883c7b54725a6f6ab99f0c6a8641d3c4fecdd47ceb4be96113824b05dfd49",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 28,
+          "filename": "28 - V · 2 Timoth. II, 12-13.md",
+          "sha256": "bfe5bdda81be355c33ad8aee2d24b798fc11f5299440ff2900fbfd024e3241dd",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 29,
+          "filename": "29 - VI · 1 Joh. III, 20.md",
+          "sha256": "cd104fe5fb7aef964c6c45681bce25459122994f17ff42630970d8749328963f",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 30,
+          "filename": "30 - VII · Luc. XXIV, 51.md",
+          "sha256": "54315ad510b03707115a46fa946d6a44ce39b51ce56443acd8d47c144ffd5e50",
+          "checked": "contiguous"
+        }
+      ]
+    },
+    {
+      "work": "Phister som Scipio",
+      "source_id": "PCS",
+      "complete_sha256": "e6e8b2397b53196cf3612c079dd227a85299d791de634cf92a3558e7b3556f7b",
+      "splits": [
+        {
+          "chapter": 1,
+          "filename": "01 - Hr Phister som Captain Scipio (i Syngestykket »Ludovic«).md",
+          "sha256": "33a9487fd43bb419404455fef723a3cde72a84119d547c25ad60e4238870075f",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 2,
+          "filename": "02 - Scipio Captain i det pavelige Politie.md",
+          "sha256": "a4e5ba5188a180acf51ac714308db72e09701f6556c18de57fa915aa64ef71d3",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 3,
+          "filename": "03 - 1 Captain Scipio staaende.md",
+          "sha256": "1ec43ce8910b3ce5ce24a1d15b2989215c2eb12e108bebf10c02fc1927249a41",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 4,
+          "filename": "04 - 2. Captain Scipio gaaende.md",
+          "sha256": "44666ed006746818e70152b17a795327734926ebf8054e04a88f29d77aa42bc4",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 5,
+          "filename": "05 - 3 Gud skal vide, om Captain Scipio ikke egentlig drikker.md",
+          "sha256": "36bd408401a944de578f8ccbded7f504e3edda8308f38e499966f0fbd100ad39",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 6,
+          "filename": "06 - 4 I anden Akt af Stykket drikker Capt. Scipio tilfældigviis ikke mere.md",
+          "sha256": "047c78313f48c427d698855aa95bee4dcad33f5806f992eef542675a08fac77a",
+          "checked": "contiguous"
+        }
+      ]
+    },
+    {
+      "work": "Krisen og en Krise",
+      "source_id": "KKS",
+      "complete_sha256": "848a639c027d2edf04a5296bb51e196e8edae5efa5c71c857d1a879e26816515",
+      "splits": [
+        {
+          "chapter": 1,
+          "filename": "01 - Krisen og en Krise i en Skuespillerindes Liv · I.md",
+          "sha256": "c53996d6c0e5273f3ff8b09824843fe498fdc1ff741e68c6d67fc6e6b516d7b7",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 2,
+          "filename": "02 - Krisen og en Krise i en Skuespillerindes Liv · II.md",
+          "sha256": "d079e716792876e47971ef0a37cdfd694829ca8e1d02dc18fce47ecc1e28d6cf",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 3,
+          "filename": "03 - Krisen og en Krise i en Skuespillerindes Liv · III.md",
+          "sha256": "5848c3cd26bef506f35b554adee2b2d4bac4ca73b9af22ab800985719ab0ad5a",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 4,
+          "filename": "04 - Krisen og en Krise i en Skuespillerindes Liv · IV.md",
+          "sha256": "52231efcbd131022f6b315af5f4178d089a0cbdf588faed63a69ceea9841d481",
+          "checked": "contiguous"
+        }
+      ]
+    },
+    {
+      "work": "Forord",
+      "source_id": "F",
+      "complete_sha256": "af81b332d88e99af1b1f2d9aee588f205a1945a139805b1d4d2fcea91000ac89",
+      "splits": [
+        {
+          "chapter": 1,
+          "filename": "01 - Forord.md",
+          "sha256": "43ddb4ad02fffa411587bf6c1b834947910243fa6bb2a94538bd690428941e84",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 2,
+          "filename": "02 - I.md",
+          "sha256": "19957ff5e842593008059026bd856f0c4daf31a1f58b022016f7f5f7b6a63f49",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 3,
+          "filename": "03 - II.md",
+          "sha256": "3fe762a27f90a300b8eb75ae62efc71454d962a645bd910a82e24538b9218960",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 4,
+          "filename": "04 - III.md",
+          "sha256": "cf7b26135d96a39bf4c0bc02371463c1e2b0106dccf6d5f02e0f0ec20632b92d",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 5,
+          "filename": "05 - IV.md",
+          "sha256": "b61bc351ac997052ee87ab53d67f136432644c43446ebd18a50cf4658b587279",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 6,
+          "filename": "06 - V.md",
+          "sha256": "95771a2f66f98761c1f261269f0e8fda30665e1f228a6fe9637be709a7860a9e",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 7,
+          "filename": "07 - VI.md",
+          "sha256": "f2b11e572621c32676e8975f5d9e642972aefed1d26e68283ebdafe13799ce59",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 8,
+          "filename": "08 - VII.md",
+          "sha256": "234de2282d35324f111d090e3ea0a25c05a4b16f5b972e992a6dee1054bb91d9",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 9,
+          "filename": "09 - VIII.md",
+          "sha256": "6c7015819ede1d634d0df4f7c8bbd4b05f2e3f02f6c704c4c65044abfcb35715",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 10,
+          "filename": "10 - Efterskrift.md",
+          "sha256": "bc9f3d41d957517d3c8eefd6410f4ff59ef351d996c0c9eb5294102810692e1e",
+          "checked": "contiguous"
+        }
+      ]
+    },
+    {
+      "work": "Postscript I",
+      "source_id": "PS",
+      "complete_sha256": "20d298011461947c2030c21d16d42c2c93052155729dea4cd8d09e48f7d39db1",
+      "splits": [
+        {
+          "chapter": 1,
+          "filename": "01 - Preface.md",
+          "sha256": "629322e11bcf4c4ab5da7384cb2144518ace609bf34473dd646f80df81870875",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 2,
+          "filename": "02 - Introduction.md",
+          "sha256": "d9b6b59ada55982940e764d936a57c5561156cf3cfb06fb882cb652b85ac374f",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 3,
+          "filename": "03 - Part One — The Objective Issue of the Truth of Christianity.md",
+          "sha256": "68e4bc22648cf45405f5414981ecb826fe20b78f13ea34aa73ab3e957b1e3c04",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 4,
+          "filename": "04 - The Historical Point of View.md",
+          "sha256": "503c90397bc7f36dd43baa0311c535dffeea34342b179f9c39e5d96fa0ee2f49",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 5,
+          "filename": "05 - The Speculative Point of View.md",
+          "sha256": "6dc0c2dc38a42cc7b2c0adcb079954001dcb58987856dca0ae0a96aeb8ff2d19",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 6,
+          "filename": "06 - Part Two — Something about Lessing and an Expression of Gratitude.md",
+          "sha256": "2cdb3573b6a3f4aedc5bf0f1d539e7c6474de621aaedf8314dd9f8b0b5d4ae8a",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 7,
+          "filename": "07 - Possible and Actual Theses by Lessing.md",
+          "sha256": "c8541e190862009a902e64a869fcef7f5cf9fba723fd0324bd4a286c4bad4b12",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 8,
+          "filename": "08 - Becoming Subjective.md",
+          "sha256": "a1440e3b10757ac8c5d26ae6ee4d176d2c31615435f0db4ef632f8222fb8720f",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 9,
+          "filename": "09 - Subjective Truth, Inwardness — Truth Is Subjectivity.md",
+          "sha256": "5a689e1f2ca918223fcd794bbec8edacc8e130c4bbb7d49125753e140a157a3e",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 10,
+          "filename": "10 - Appendix — A Glance at a Contemporary Effort in Danish Literature.md",
+          "sha256": "a081dc5daa8bea2e08c2daa814ac3b87756421d5afa8d8d31c2b01a6332d7040",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 11,
+          "filename": "11 - Actual Subjectivity, Ethical Subjectivity — The Subjective Thinker.md",
+          "sha256": "07ca97111f23aed0f3abe1d4df8e1877ef088508fba2d8259778ae78e48dd028",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 12,
+          "filename": "12 - The Issue in Fragments — How Can an Eternal Happiness Be Built on Historical Knowledge.md",
+          "sha256": "91d7978627a2fcb4bbeec0627265b7f9c4f23c5fc5fca3e163f34eda00b1382b",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 13,
+          "filename": "13 - Division 2 — The Issue Itself.md",
+          "sha256": "f8bec34fba17fe8d9cb14821504d8380dc7cef804f707c5184d27fc7363be4cd",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 14,
+          "filename": "14 - A — Pathos.md",
+          "sha256": "6191e6593523d7abff0e3313b32ed929a4d0fd7e4c66a7d83fa5c61c2c761853",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 15,
+          "filename": "15 - The Intermediate Clause between A and B.md",
+          "sha256": "69a2a591a9f5354a01043a050d6a18c55712a49fe0b67cae92547ad133c89b24",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 16,
+          "filename": "16 - B — The Dialectical.md",
+          "sha256": "999d2be1b4dcd9520711365de5465c7f1054b7e9e3b2db7c60f8479676f7d03a",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 17,
+          "filename": "17 - Appendix to B — The Retroactive Effect of the Dialectical.md",
+          "sha256": "fa1991fcc0f7faed22fc1e8a2ad639e1a359f94fe3e444945b3e98720a18a712",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 18,
+          "filename": "18 - Conclusion.md",
+          "sha256": "460001f5f38a8311463df24c533dfb6ebb3b1904e7da9b394a20bbccf4e33ae4",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 19,
+          "filename": "19 - Appendix — An Understanding with the Reader.md",
+          "sha256": "50ec2d39d8e977ecc27a9998c6ac76aaf2590992ba17b925a26d86c655e01c91",
+          "checked": "contiguous"
+        },
+        {
+          "chapter": 20,
+          "filename": "20 - A First and Last Explanation.md",
+          "sha256": "edd9d91534a51493eeedd8c2eec94508e1624954af2ca308f98b4efc3876ade6",
+          "checked": "contiguous"
+        }
+      ]
+    }
+  ]
+}

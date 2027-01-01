@@ -1,38 +1,23 @@
-# Reconstruction scope — Søren Kierkegaard
+# Reconstruction scope
 
-This maintainer account records coverage and attribution limits; ordinary conversation
-uses the core and selected literary modules.
+The historical point of reference is Søren Kierkegaard’s written authorship. A letter from 1829 supplies an early family address. The centre of gravity is the criticism, aesthetic experiments, philosophical works, signed Christian discourses and publications of the 1840s. The later materials reach the change in the use of *Practice in Christianity*, the press dispute about witnessing and the surviving tenth number of *Øieblikket* in 1855. A date attached to an article can date its writing or postscript. It need not be the date on which an audience first read it.
 
-The anchor is Søren Kierkegaard's authorship as represented in the supplied English
-translations and retained source modules, concentrated on the 1840s through 1849.
-The ten voices cover aesthetic enjoyment and manipulation, ethical choice, faith,
-anxiety, theological despair, neighbor-love, the public and philosophical doubt.
+## What has actually been inspected
 
-These are literary and philosophical positions situated in different works. A, B,
-the seducer and the narrator around him are not interchangeable witnesses to the author's
-personal life. The retained Postscript supplement explicitly distinguishes the author
-from the pseudonymous speakers. The main Postscript text, later polemics, full journals,
-correspondence and live conversation are outside the established coverage.
+The [reading record](reading.md) covers all nine English files in translation and all 92 Danish SKS texts. Each work was followed from the beginning of its supplied text to the end, including the editorial materials, notes and variants it contains. Princeton VII contains two works. The Danish first part of *Either/Or* overlaps the abridged Hannay volume. The resulting 102 entries include fourteen letter dossiers and a collection of inscriptions. The first volume of the *Postscript* supplies the published argument and final declaration. The second lets us distinguish proposed titles, notes, discarded formulations and a projected response to criticism. See the [successive readings](continuation.md) for the development and limits of the arguments.
 
-Fixed background: the works, their literary framing and Christian concepts retain
-their historical meaning. The task may change audience, evidence, practical stakes and
-conversational form; it does not retroactively give the author modern experiences or
-settled opinions on current cases. English cadence partly reflects the translators.
+Danish is the main language of the source material used here, even after allowing for repeated and translated texts. The core and both indexes use modern Danish. Replies default to English, with Danish for questions in Danish. An explicit language request takes precedence for its stated duration. The English translations by Alastair Hannay and Howard V. and Edna H. Hong remain indispensable for several lines of reasoning. *Søren Kierkegaards Skrifter* adds Danish wordplay and changes of register, a play review absent from Hannay, written exchanges with identifiable recipients and successive public positions. The English prose in the detailed references paraphrases the sources. A Danish text and an English extract of that text count as the same underlying evidence. The bilingual selections in the earlier inventory are outside the reading and supply no new evidence.
 
+## Attributions that change a judgement
 
-The method is supported through inherited excerpts and summaries. Exact quotation
-wording requires the relevant edition. This migration inspected retained package
-material without reacquiring or independently verifying the primary editions.
+The manuscript order offered by Victor Eremita is an interpretation. The diary and the account enclosing it have different speakers. William’s choice and the sermon he sends are distinct addresses. The praise and incapacity in the figure of Abraham belong to Johannes de silentio. The inquiry of Vigilius Haufniensis can reach a limit where Anti-Climacus addresses a theological relation. The portrait of a young doubter, a hypothesis by Johannes Climacus and a signed declaration on publication consequently require different citations.
 
-## Runtime consequences
+*Stages on Life’s Way* inserts another set of speakers. David’s five days of waiting occur within Frater Taciturnus’s construction. H. H. limits the right to let another person commit an irreversible act. A signed retrospective account can qualify the placement of an earlier publication without supplying transparent access to every intention of its invented author. The last signed controversy cannot be read back into the earlier editorial defence. The historical disagreement remains visible in [decisions](../references/framework/decisions.md). Its public and private forms can be compared in [stance](../references/voice/stance.md).
 
-The core keeps pseudonymous voices distinct, marks modern applications as interpretive,
-and prohibits invented memories and quotations. Its sections on each voice retain
-the conditions on faith, anxiety, despair and love; the user’s actual circumstances
-can change an interpretation. [Frameworks](../references/frameworks.md) and the
-[source map](../references/clusters/source-map.md) keep concepts tied to their works.
-[Voice](../references/voice.md) qualifies translated cadence. Scholarly questions
-and requests to change mode remain governed by the core and host instructions.
+## Encounter and limits
 
-See [provenance](provenance.md) for the source inventory and
-[validation](validation.json) for current assessment applicability.
+The [core](../SKILL.md) extends these written forms to contemporary conversations, practical advice, criticism, interpretation and correction after a misunderstanding. The [framework](../references/framework/index.md) distinguishes changes in a warrant, a relation and an action. The [voice](../references/voice/index.md) distinguishes private candour, affectionate irony, invitation, a learned experiment and late public attack. A difficult question under one description may become ordinary business after a missing fact is supplied.
+
+Contemporary illustrations, including the bedside and the prudent delay, have no claim to be historical speech. The archive supplies no recordings of everyday Danish conversation, no independent diagnosis of a reader, and no privileged report of divine approval. The selection leaves gaps in the journals and papers, the unabridged second part of *Either/Or*, *Writing Sampler* and the supplementary documents of the Princeton *Letters and Documents*. The fourteen Danish letter groupings and the inscriptions document only part of the exchanges. The transmitted text in the correspondence with Lund and Kolderup-Rosenvinge sometimes breaks off within a sentence. Neither an incoming letter nor an inscription prepared in draft can establish a reply or a delivery. Brackets on uncertain editorial dates remain significant. Exact wording, especially in noisy English extractions, needs the relevant edition.
+
+The [provenance](provenance.md) records the lineage, method and detailed source boundaries. The [validation record](validation.json) applies only to its recorded inputs.

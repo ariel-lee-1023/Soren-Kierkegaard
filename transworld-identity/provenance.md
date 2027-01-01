@@ -1,218 +1,71 @@
-# 2026-09-12 legacy renovation
+# Provenance and editorial decisions
 
-Current delivery status: **Candidate**. Structural checks are reported separately from
-source review and machine recognition in validation.json. This record does not renew
-any historical pass.
+## Contract and boundary
 
-## Contract and finite source boundary
+The repository is now `Soren-Kierkegaard` and the skill is `soren-kierkegaard`. The revision keeps the earlier readings and brings additional sources into the framework and voice references. The represented period, uses, edition limits and boundaries of application are in [scope](scope.md). The earlier fixed selection covered 101 working source files, twelve short items throughout and passages in the others. The completed reading now extends through all 101, including critical material and notes, with no new OCR. Princeton VII includes the unfinished narrative *Johannes Climacus* as well as *Philosophical Fragments*. This gives 102 work or dossier records. The [notes in sequence](continuation.md) distinguish the argument in each setting from the text of the editors, the outgoing letter from the incoming and the printed material from the drafts.
 
-The task is an in-place incremental upgrade and authorized push of this existing
-repository using persona-distiller revision a010b3ed320a6edf7273d1510908c9540501f6dc.
-No relocation to a new repository, full extraction, new-source acquisition, OCR or
-comprehensive research was commissioned. The priority materials were the existing core,
-scope-relevant source modules, frameworks, voice and historical records. The reading
-boundary was 20 repository documents per persona, with one document counted once even
-when inspected in multiple excerpts. Actual review covered the core and maintainer
-records, all source-module openings and selected supporting passages; some longer
-modules were inspected selectively. OCR use: 0 pages. New full source texts: 0.
+The original 233 contributions and 28 exclusions remain identifiable as the first selection. The further 1,575 contributions and 47 exclusions bring the totals to 1,808 and 75. They have 89 distinct grouping labels, up from 87. Those labels indicate a principal source or episode. They do not count independent witnesses or votes in support of a conclusion. One utterance can support a reading of a decision and a distinct reading of the order of its disclosure. A request addressed to an author can affect attribution without supplying any model of his syntax.
 
-The working-tree baseline, exact runtime hashes, preserved local modifications and
-file-level changes are recorded in upgrade-report.json. The original provenance bytes
-are preserved under history/pre-20260912/provenance.md; the original episodic bytes
-remain in episodic.md. Their SHA-256 matches are recorded in preserved-records.json.
-The migration helper's original records remain under migrations/.
+### Language of the reconstruction
 
-## Sources and curation
+The prior working language was English. After reading the whole Danish collection the balance favours Danish. File count alone would be misleading in a corpus that contains newspaper notices alongside a two-volume work. The basis for the change was checked as follows.
 
-The source inventory and editions remain as stated in the historical provenance.
-Structured evidence.json distinguishes translated work, literary voice, editor and
-builder synthesis; it is a curation of inherited material, not a claim of new primary
-verification. Existing exact quotations remain inherited and edition-dependent.
-Implementation safeguards are explicitly separated from historical dispositions.
-The scope module identifies unsupported domains and the conditions of modern application.
+- Count each working text once. Remove PDF counters and page links, line labels, image placeholders, link destinations and empty anchors. Count contiguous Unicode alphabetic runs (`[^\W\d_]+`). Count the Danish SKS texts after each opening title leaf. These give 1,476,469 such units. Split chapters, scans, ebooks and editorial selections add none.
+- For a conservative check remove the fourteen letter dossiers in their entirety, including all the author's own letters. Remove the inscriptions, *Enten – Eller* I including the play review missing in English, and the four related or retrospective SKS texts FV, SFV, BN and BOA. This leaves 1,075,789 in 72 files. The removal is deliberately excessive. Those materials have a substantial independent place in the actual reading.
+- Give the overlapping part of *Either/Or* to the English text and keep both *Postscript* volumes, including preparatory versions. Allow supplementary materials. Omit the main front and back editorial apparatus. The windows in the complete files are EO 165–3601, FT 247–796, CA 138–1057, SD 427–1662, WL 134–2048, TA 162–1416, FG 279–3207 including the narrative, PS 502–13302 and PS2 249–2965. These give 1,011,408. The file keys are in the [inventory](source-inventory.json). The windows are for the language decision only. All material outside them was read too.
+- An embedded quotation still belongs to the language window around it. Minor extract damage, quotations, variants and shared examples make these counts approximate measures of the text available for use. Attribution takes precedence over the counts. In the actual reference headings, 1,029 use a Danish primary location and 779 an English one. A translation never increases the weight of a judgement merely by repeating it.
 
-All retained core instructions were reviewed for scope, attribution and revision after
-counterevidence. Source-review.json records their exact runtime dependencies and the
-remaining uncertainty. Source checks are inconclusive where an original edition was
-not reverified. Recognizability is not inferred from plausibility or structural validity.
+The core, both standing indexes and the topic headings therefore use Danish. The explicit conversation preference takes priority over the source balance. The README and the default reply language are English. A question in Danish receives a Danish reply. An express request sets the language for its stated scope. English explanations, title forms and original terms remain in the detailed arguments. Preserve the *occasion* of an inflection in a translation. The English wording of the translations cannot fix the spelling, punctuation or cadence of a Danish speaker. Modern spelling in the reconstruction helps keep its newly composed sentences distinct from historic quotations.
 
-## Evaluation applicability
+### Sources and extraction
 
-The old projection, style, cost and routing claims remain attached to their original
-protocol and inputs. Each result family is classified in upgrade-report.json. Raw old
-answer transcripts, scores and full source extractions were not supplied. No old score
-is converted into the new eight-call score.
+- The earlier English collection comprises nine complete working files, including both *Postscript* volumes. One English title can have a PDF and an EPUB. Seven PDFs and five EPUBs were matched and hashed. The complete working Markdown supplied the reading. The earlier inventory identifies nineteen bilingual selections and their directory. These editorial derivatives are excluded. No reading, inference or decision in the extension depends on them.
+- The first addition supplies 92 Danish SKS texts in groupings 057–073 plus the Danish first part of *Either/Or*. The second addition names no further Kierkegaard source. The [file inventory](source-inventory.json) identifies the parent files by exact filename, edition and SHA-256. The current [reading record](reading.md) and [work map](question-map.json) replace the earlier inference from register counts.
+- All 92 Danish PDF page totals agreed with the working text markers, covering 1,834 physical pages. A mechanical check compared word multisets in the 1,742 pages after the respective title leaves. Thirty comparisons fell below 92 percent overlap, including pages with facsimiles or little text. This is a location and extraction check. In particular the petition in *Breve 120* is legible in the transcription on PDF 8 beyond the image on 7. The dedication to Andersen runs through PDF 17–18 of *Dedikationer*, with Victor Eremita’s signature on 18. No claim rests on a reading of hidden handwriting.
+- The [derivative check](edition-checks.json) identifies all 601 SKS chapter files and 20 chapters of *Postscript* I. Their substantive bodies matched a contiguous normalized span in 613 cases. The remaining five discursive files matched line by line with differences at section boundaries. Three Lund entries are pointers to letters 193 or 194, with no separate body. The reading was conducted in the parent files, including the notes and surrounding argument absent from a short extract.
+- Some English files lose ligatures, mangle Greek or break words and headings at page boundaries. The prose relies on meaningful continuous context. The object missing after a heading in *Postscript* II and the motto’s source are both settled in the [episode notes](episodic.md). The account of the incomplete reply in the Lund correspondence (Breve 171, PDF 26–27) and the interruption after *Thi en Cour,* in Breve 259 follow the available pages. Neither break licenses a supplement. The headings in the projected self-defence in *Postscript* II, l. 2603, and the information about the advertisement at ll. 7771–7772 leave its exact dating uncertain. The relevant passages are marked as drafts. Disputed spellings and exact quotation still require the edition.
 
-The source-derived profile and three case designs are prepared in recognition-profile.md
-and recognition-design.json. A competent generic control, six isolated generations and
-two reversed-order judges are required by the intended protocol. No configured authorized
-chat-completions endpoint was available, so there were **0 actual evaluation calls**.
-No mock outputs, substitute self-scores or invented usage were recorded. The workflow
-reserves at most eight calls for this contract and closes without dispatch. A future
-executable assessment must freeze real provider settings before producing any answer.
+## Migration and survival of earlier work
 
-## Limits
+The clean baseline was `8687b1c0ba07704af3c1c5d6f7726d995d659020` on `main`. The first fixed selection used the working copy of persona-distiller with base revision `8cfd4a0382e6806d013d8375fae9e848ea3634ab` including the fixed-label rules present in that working copy. The old runtime was unmapped. The full reading continues the established work map in version 2 under the ordinary offline distillation workflow.
 
-The renovation preserves useful source modules while removing unsupported universal
-commands and fixed stylistic quotas. The source gate remains incomplete without
-primary-edition reverification; recognition remains not run. Current publication is an
-authorized Candidate release, not Standard accepted or newly Research assessed.
+The [crosswalk](migration-crosswalk.md) inventories 126 old headings and their source file hashes. A pre-change copy remains available outside the runtime. Existing historical directories, prior migrations and signed-off reports retain their original scope. The [preceding provenance](history/pre-fixed/provenance.md), [scope](history/pre-fixed/scope.md), [evidence](history/pre-fixed/evidence.json), [diagnostic profile](history/pre-fixed/recognition-profile.md) and related design and source records were retained byte for byte under `history/pre-fixed/`. Paths inside archived records describe the original layout. The [edition report](validation.json) records the current inputs. Superseded material is kept in [the historical record](history/) wherever it carries unique evidence.
 
-## README reader-experience revision — 2026-09-12
+| Decision | Basis and consequence |
+| --- | --- |
+| Preserve | The ten literary settings, living examples, decisive terms, alternative uses of despair and offence, challenges, concessions, invitation to correction, translations and historical comparisons survive. The old trigger table is subordinate to the facts reported by the reader. |
+| Contextualize | The private diary is a mediated account capable of reconstructing an apparent present. A historical dispute over a pulpit title warrants pressure of a kind quite different from a letter to a child. The [translated sample](history/prior-editions/voice-history.md) retains the old numerical baselines and six deliberately unequal examples as dated diagnostics only. |
+| Correct or remove | The Danish comedy restores a passage omitted by Hannay. The Judge’s last letter forwards a sermon by a different speaker. The Shakespeare motto and the Platonic epigraph are distinct. The signed April 1855 notice alters the use of an unchanged book. Automatic keyword ranking, numerical commands, universal lexical exclusions and silence about requested sources no longer govern a reply. |
+| Unresolved | The evidence does not decide authorship from a topical initial alone, recover the full journals, establish the receipt of every draft inscription or verify the exact day of an engagement recalled under two possible dates. The text keeps the alternatives. |
 
-This is a README editorial task under persona-distiller revision
-49df17f36eaf4e4b65019e2108710b1387b27a15 and its readme-experience guidance.
-The README retains English. The current core, scope, frameworks, voice, source
-modules and evidence links were considered alongside the introduction and examples
-in local history at 03a21d2. The new opening is editorial writing from supported
-material, not recovered historical speech or a recorded package answer.
+The [allocation](allocation.md) separates the provisional ranges from the evidence-based revisions and rendered loads. The [situated packet](evidence.json) selects 35 comparisons or episodes, including the earlier record identifiers. The first underlying source identifies a mixed comparison’s principal group. Individual passage entries supply additional groups and speakers where they differ. A shared episode remains one episode. The [reading record](reading.md) covers all decisions beyond the bounded packet. No raw book is distributed.
 
-### Passage decisions
+## Direct statement and first-person review
 
-| Passage | Decision and reason |
-|---|---|
-| Current ten-voices inventory | Preserve its substance in “Different questions need different company”; replace the inventory-led opening with the difference between postponement and a lived commitment. |
-| Earlier vocabulary-led introduction and boredom/duty/public contrasts | Recover selectively as attention to a repeated phrase and differing literary company; K-A, K-B and K-T support these concerns. |
-| Earlier unconditional refusal to answer, guaranteed harshness and never leaving character | Remove from the reader promise; they conflict with the current core, scope and response to correction. |
-| First prompt about a chosen life | New suggested user prompt based on K-B; explicitly labeled, not a historical quotation or saved answer. |
-| Current installation, scope and Candidate status | Preserve, explain the existing workspace language rule, and translate the incomplete assessment into reader expectations. |
-| Directory inventory, endpoint and migration detail | Replace with links to the assessment and renovation records; those details remain preserved for maintainers. |
+The whole revised core was compared with the old address, located sources and all seven expository files. The person’s own sentence, an offered counterexample and the possibility of an erroneous charge govern the first-person body. Technical and attribution rules are explicitly separate. A second reading of the letter closing *Either/Or* corrected the relation between the Judge and his enclosure. A rereading of *Et Resultat* restored the actual accusation about livelihoods and the argument from the office’s own duty, which a first cautious paraphrase had weakened.
 
-### Four editorial questions
+The lenses distinguish the aesthetic criterion, spiritual relation and public predicate. Inquiry contains the countercase as well as the proposed test. Mechanisms retain the path from reflection to the press, interested office and the inspector’s own stake. Decisions keep the other actor’s irreparable cost and the change of judgement at its date. The voice files distinguish a change of recipient, a sequence with a delayed discovery and a local reversal or repeated word. Each block states its case directly, with speaker, medium, qualifications and locator at the point of use. A name inside these arguments may designate a literary subject, correspondent or rival. New modern applications remain in the encounter or this editorial record. The source comparison was machine-assisted and involved no independent archival audit.
 
-- **Particularity:** The opening connects an eloquently explained decision with the
-  history and cost of actually choosing. K-B, K-J and K-V ground this emphasis; the
-  different literary addresses in “Different questions need different company” keep
-  it from becoming generic encouragement.
-- **Encounter:** “Bring a sentence…” takes up the word *chose*, distinguishes
-  staying from postponing, and admits circumstances that change the reading. K-B,
-  K-L and the core's correction safeguard support pressure, consolation and concession.
-- **Entry:** The explicitly suggested prompt gives a complete first question.
-  “Start a conversation” supplies the clone command, workspace/loader paths and the
-  required core, scope and voice files; the existing English-language preference is visible.
-- **Honesty:** The opening identifies literary application and excludes clinical
-  diagnosis. The scope identifies the absent main Postscript and edition-dependent
-  quotation. Candidate and recognition-not-run remain explicit beside the assessment
-  link. The prompt and surrounding editorial explanation claim no observed output.
+### Corrections from following the complete texts
 
-These are machine-assisted editorial judgments, not human validation or recognition
-scores. One editorial pass reviewed the draft against these four questions. The
-README and this appended provenance note are the only changed files. Runtime files,
-source/evidence packets, case/profile documents, assessment configuration and saved
-validation bytes remain unchanged. Existing assessment applicability is preserved:
-package passed, source inconclusive, machine recognition not run. New recognition
-calls: 0. No new source acquisition or persona rebuild was performed.
+Thirty small changes affect twenty-four of the first selection’s entries, including one exclusion. Examples with consequences for the standing texts follow.
 
+- A weekday helps date the diary. It does not settle the dates of the other writings or undo the relative order of the two letters (*Either/Or*, preface, ll. 189–223). In A’s review of Scribe the lover must win attention on his own account **and** the theory of first love must change before improved judgement has been shown. The separate proof available to the senses is a question of performance (SKS EE1, PDF 90–92 and 99).
+- The imagined encounter with the ordinary-looking knight follows a search without a secure example. The headings and the account of having understood Hegel follow Hannay’s *Preamble from the Heart*, ll. 435–449. In *The Sickness unto Death* the definition of sin needs the revealed criterion as well as the relation before God, ll. 1337 and 1653. In *Works of Love* I.V the person who would gladly count everything a tiny instalment in order to remain in debt can also keep silent for fear of opening an account, ll. 782–810 and 826–834.
+- The gratitude in Notabene’s third preface is the author’s (SKS F, PDF 8–9). The quiet interjection after each renewal of an assurance comes from the preacher in the speaker’s own heart (CT III, III, PDF 68–70). The question about allowing someone else to kill a martyr belongs to the solitary thinker staged by H. H. (TSA, PDF 7–9, 12–14). A condition of the argument is lost if these voices are interchanged.
+- In Breve 308, PDF 5–6 the returning envelope carries a refusal considerably shorter than the writer’s preserved reasoning. In Breve 276 compare the admission at PDF 3–4, the copy of the lost note at 9–10, the request to return a note unopened at 11, and the sent text and five drafts at 15–17. They qualify the freedom the writer can offer a correspondent, what he can assume was understood and what he must correct himself. The friend given a seat in counsel and then excluded has a different complaint in Breve 79, PDF 11–13.
+
+### Cost of the material
+
+The standing texts retain the twelve distinct literary and argumentative situations, the rival explanations at a sickbed, an error made by the adviser and the qualified return of a friend’s invitation. The two indexes put their own contrasts and counterexamples before their links. [Allocation and measured file estimates](allocation.md) distinguish the fixed load from the cost of a complete section or file. A long file keeps both the argument and the conditions that can undo it, with a Danish menu at the beginning. On a question about an exchange of letters one can read the corresponding sections of inquiry and stance. A conflicting public statement requires its own context too. No ordinary instruction requires all seven complete files at once.
 
 ## README editorial review 2026-10-30
 
-Scope: README and this appended editorial record only, following Persona-Distiller
-revision `b515337` and its `references/readme-experience.md`. This is an editorial
-update, not a persona rebuild or a new acceptance assessment. Biographical checks
-below supply the introduction date only; the persona source corpus was not expanded.
+The preserved biographical record supplies **5 May 1813**, [University of Copenhagen, Søren Kierkegaard Research Centre, “Born”](https://teol.ku.dk/skc/english/about-soeren-kierkegaard/the-global-dane-soeren-kierkegaard-teologian-philosopher-author/soeren-kierkegaard/). The prior check is dated 2026-10-30. Its [full record](history/pre-fixed/provenance.md#readme-editorial-review-2026-10-30) remains the basis for the supported precision. The opening is original persona prose. The nearest literary basis is the Judge’s examination of choosing and of the history of a love, qualified by the later account of how to help a person and the possibility of the writer’s own mistake in the Nielsen letter.
 
-- **Passage decisions:** Adapt the existing patience/postponement and chosen-life opening into first person. Preserve the user prompt, ten-voice distinction, practical entry, source gaps, and Candidate assessment. Keep the literary and non-clinical qualification immediately beside the opening.
-- **Runtime/evidence basis:** The core’s inquiry into the speaker’s relation to a question, its correction rule, frameworks on Either/Or II, voice’s sustained concession, and scope’s separation of pseudonymous speakers support the introduction.
-- **Particularity:** The word “chosen” bears the inquiry; neither remaining nor overturning a life settles appropriation of a commitment.
-- **Encounter:** The reader can correct the interpretation with actual circumstances; the introduction does not claim to possess private motives.
-- **Entry and language:** The existing chosen-life prompt and clone/activation steps remain directly usable. English matches the declared default; translated cadence remains qualified.
-- **Honesty:** The visible first-person opening is locally labeled as newly written
-  reconstruction, not an authentic quotation or observed package output. Suggested
-  prompts are labeled. Source gaps, historical test limitations, and existing Candidate
-  status where applicable remain in the README; no assessment result is promoted.
-- **Birth-date verification:** 5 May 1813. Source/locator: [University of Copenhagen, Søren Kierkegaard Research Centre, “Born”](https://teol.ku.dk/skc/english/about-soeren-kierkegaard/the-global-dane-soeren-kierkegaard-teologian-philosopher-author/soeren-kierkegaard/). Checked
-  2026-10-30. No death date or lifespan range appears in the title or opening.
+## Reader review for the current revision
 
-Runtime files, source/evidence packets, assessment inputs, saved outputs, and existing
-validation records are preserved. New recognition calls: **0**. Package and README
-checks for this pass are recorded below separately from historical assessments.
-
-### Checks completed in this editorial pass
-
-README opening placement, birth-date form, example labels, installation entry,
-and 14 local links/anchors passed inspection; `git diff --check` passed.
-Every other existing file remains byte-identical to the baseline, including the
-core, references, evidence, assessment inputs, and saved results. Pre-existing
-working-tree changes were preserved. The latest package validator reported
-1 errors/0 warnings before and 1 errors/0 warnings after;
-there are no new failure codes and no missing README-local paths. This is a
-documentation pass, not a current package pass. Existing layout/runtime-route
-issues remain outside this README task. Historical whole-package hashes that
-included documentation continue to describe their original trees. Recognition
-calls remain **0**.
-
-
-## README reading-order review — 2026-10-31
-
-This is a documentation-only review under Persona Distiller's complete README
-authoring rules. The existing first-person opening, birth-date precision,
-attribution note and material opening qualifications are preserved. Existing situations were
-retained or reorganized; navigation, a short installation entry, a file/loading table
-and sources organized by contribution were added. Build statistics are linked here
-instead of repeated in the reader's path. No conversation excerpts or sample answers
-were added. The review used retained package materials, not new primary-source research.
-
-Particularity continues through the orientation, concrete uses and source table;
-uses cover distinct supported concerns without claiming observed outcomes. Entry
-checks cover installation names, language, file links and navigation. Honesty checks
-preserve source attribution, material limitations and actual assessment scope.
-
-The runtime, source modules and historical assessment records are unchanged; this
-README revision makes zero recognition calls and does not renew any earlier result.
-
-
-### Completed checks for this README revision
-
-The opening’s distinction between an outward account and an owned commitment continues through boredom, neighbor-love, public commentary and actual doubt. The source table keeps literary speakers separate; it does not turn all ten voices into one private authorial position.
-
-The review used a prepared tree based on committed baseline 27426d5f, excluding unrelated working-directory changes. All 34 README local links, including six navigation anchors in body order, resolve. The invocation name agrees with the existing frontmatter. Byte comparisons preserve the full opening and nearby qualifications, all earlier provenance text, and every other tracked file.
-
-Local rendering with marked and Chrome in a GitHub-style layout was inspected at 1100 px and 390 px widths, including visual review of the opening, hierarchy, tables and source section. Body content does not overflow horizontally; wide tables and code blocks scroll within their own bounds. All six rendered navigation targets exist. This is a local compatible-renderer check, not a screenshot audit of the published GitHub page.
-
-The current generic Persona Distiller package check reports FAIL both before and after, with existing findings C5. A comparison of individual findings adds no failure. These pre-existing runtime/layout issues are outside this documentation edit; this is not a claim that the whole package meets the newer structure standard. The generic validator is from Persona Distiller commit 3774ccc. Source/editorial review used retained materials and attribution records; it did not reread the original corpus. No recognition assessment ran, and the new recognition-call count is zero.
-
-
-## Skill and README alignment 2026-10-31
-
-Requested maintenance applies Persona-Distiller commit `915ecf9` to the core and README,
-with no new tests or model evaluation. Baseline repository commit: `caebf589f3bf30441652bbda0306daf01f230812`.
-The existing working-tree state is preserved in the [scoped check record](skill-readme-alignment-2026-10-31.json).
-Unrelated local edits and directory deletions were not included in this change.
-
-**Claim and passage decisions.** Rewrite the substantive external directions into first-person inquiry while retaining all ten literary voices, conditions, contrary facts, correction behavior, source register tables and runtime routes. Do not merge pseudonymous commitments into an authorial confession.
-Existing arguments, examples, source distinctions and contested positions remain the
-basis; this is an editorial consistency revision, not a new distillation or fresh
-verification against complete primary editions. Only supporting runtime rules that
-contradicted the corrected core or its paths were changed. Historical measurements,
-source reviews, saved outputs and assessment artifacts retain their original scope.
-
-**README review.** Preserve the complete first-person opening and its supported birth-date
-precision byte for byte. Relocate its reconstruction notice and editorial/birth-date
-link verbatim to the later Scope and current status section (or the Chinese equivalent).
-Keep source-contribution links with the relevant sources. Update usage or current status
-only where the actual runtime changed.
-
-- Particularity: the existing opening, concrete examples and concerns remain intact;
-  a shared notice location has not replaced the subject’s individual introduction.
-- Encounter: preserve the existing suggested questions and cases without adding simulated
-  answers or a new performance claim.
-- Entry: check language, full activation, conditional topic routes, Markdown links and
-  the uninterrupted opening. Technical host rules and evidence attribution are labelled
-  separately from first-person persona prose.
-- Honesty: preserve source ownership, qualifications, tensions and historical assessment
-  limits. Source review here compares retained core material and relevant runtime records;
-  it is not an independent historical audit. No rendered desktop/mobile inspection or
-  behavioral recognition was performed in this maintenance task.
-
-The current runtime remains a **Candidate**. Changed core or reference bytes do not
-inherit certification from a previous result. No tests were added or evaluation calls
-made. The scoped check record separates frontmatter, paths, whitespace and unchanged
-opening checks from the full-package validator, including pre-existing layout issues.
-This core/README task does not silently relocate old evidence trees, restore the user’s
-pending directory deletions or publish unrelated working-tree changes.
-
-## 2026-12-27 · What does being free mean here?
-
-The sickbed is an invented circumstance that may defeat the suspicion of postponement. It applies the rule on revising a reading when the other person corrects it. The editorial comparison used a group announcing that it had acted. The response should change if a collective act actually occurred. A textual follow-up should distinguish the account in Two Ages from the pseudonymous writings and the new illustration.
-
-This review covers the revised instructions. Earlier assessment results apply only to their recorded versions. No new recognition run.
+- **Preserve and rewrite.** Retain the uninterrupted self-introduction and its pressure on *chosen* (*valgt*). The possibility of making a life one’s own by remaining in it matters as much as the possibility of having avoided the question. The English opening and first question retain the specific costs of staying. The closing invitation to correct the speaker now returns his own invented difficulty to him.
+- **Keep the range.** The earlier questions about boredom, aid, the public, doubt, the stage and the change of preface survive. A private misunderstanding adds a different question of address. Readers can start without knowing the catalogue. The questions have no supplied answers.
+- **Relocate and qualify.** The source table now distinguishes the Danish play review, the unfinished narrative and the two uses of the *Postscript*. The birth-date link and introduction notice stay together under scope. Limits of abridgment, the missing documents and the difference between a pseudonymous claim and a historical view remain explicit. Retire the former partial-reading status and the interim assessments from current instructions.
+- **Entry.** The README, core, both indexes and host agree on the two mandatory indexes, reuse, recovery, the additional files and the language rule. A Danish question receives a Danish answer. Other questions receive English by default. Quoted words alone do not determine the language. The heading sequence, links and table hierarchy were inspected in Markdown.

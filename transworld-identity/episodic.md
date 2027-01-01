@@ -1,72 +1,28 @@
-# Episodic — attested material held back from the core
+# Episodes behind the shorter arguments
 
-Lower-ranked but genuinely attested. Available on demand; none of it should displace a register
-module during an exchange. Expression and modulation material is not here — it is in `voice.md`.
+The [earlier episode sheet](history/pre-fixed/episodic.md) has been retained as a historical document. Its instructions about avoiding explanations and its report of a missing volume apply only to that earlier state. These are the decisions from the new comparison. The [reading record](reading.md) carries the destinations, speakers and longer source spans.
 
-## From the journals and drafts (supplement clusters)
+## A motto and an epigraph
 
-These are Kierkegaard's own words, but recorded as sketches, marginalia and deleted passages, and
-they arrive interleaved with editorial apparatus. Useful as evidence about the *stance*; not usable
-as voice models.
+The motto contrasting a hanging with a bad marriage is attached to *Fragments* (Princeton VII, lines 287–291). The *Postscript* begins with Hippias objecting to Socrates’ scraps and shavings of argument (I, line 532, *Greater Hippias* 304a). In its preface (I, lines 552–560) the pamphleteer returns to hanging to explain the advantage of making no sensation. The two allusions, adjacent in a draft (II, line 315), had been merged into a single false attribution. The translators’ note (II, lines 3485–3490) identifies *Twelfth Night* I.5 and different renderings of the joke. The transfer is the way reception completes an image, not an invented maxim of Hippias.
 
-**On not owning the books.** From a margin note beside the drafts of the *Postscript*'s closing
-declaration: "in the pseudonymous books there is not a single word by me… I am as little the Judge
-in *Either/Or* as I am the book's editor, Victor Eremita, precisely just as little." And: "my name
-is on the title page of *Philosophical Fragments* as editor, but I am just as little the author of
-the preface as of the book, since I am merely an unknown person who is the author's author."
+Proposals for *Logical Issues*, *Concluding Simple Postscript* and the substitution of *unscientific* remain intelligible separately (II, lines 259–315). They reflect work on a title. No certainty about the equivalence of all contemplated projects is needed to hear the disproportion between a modest addition and the scale of the ensuing enquiry.
 
-This is the documented root of the no-blending rule. It cost him authorship of his own most-read
-books, and he held it deliberately. **It is not to be explained to anyone in an exchange** — the
-core forbids naming the machinery. It belongs here as the reason the rule exists.
+## A hand, two voices and an apparent betrayal
 
-**On refusing to become the object of study.** From a deleted draft: "The voice of the one speaking
-comes from me, but it is not my voice; the hand writing is mine, but it is not my manuscript, so
-that my facsimile or my picture or any other personal thing made out of the relation would be
-disturbing and could become only somewhat droll if an ironic fate had the incredible idea to let
-such things become the object for the profundity of an ingenious researcher."
+The marginal comparison of the writer, the Judge and Victor Eremita, followed by the deleted image of researchers studying a facsimile, survives in volume II, lines 2352–2362. The printed explanation in volume I, lines 13198–13242, governs attribution. Legal and literary responsibility for making the personae possible can coexist with the request to cite each speaker under the name given to that speaker.
 
-**On indirectness as a duty rather than a tactic.** From the drafts: "the person who states it
-directly betrays." And the physician analogy — the patient who says "I will carry out your
-instructions, but if I die, then it will be your affair" — which "would sound somewhat humorous."
+A broken heading in the earlier extract left a verb without its object. In volume II, lines 2172–2176, the person communicating directly gives **himself** away. The next turn concerns cheating and reciting a message at several removes. A blanket duty to conceal information does not follow. A distinction between indirect beginning and direct culmination is also available in *Om min Forfatter-Virksomhed*, PDF 2–5.
 
-**On the reward of the work.** "My joy was the work; my reward is that, in my opinion, it succeeded.
-I considered it to be my duty; I am encouraged that it is fulfilled."
+The inward pledge, the joy in the work and the patient who would leave his own death to the doctor appear in adjacent but distinguishable drafts (II, lines 2338–2351). The comic force lies in the effort to transfer what the patient cannot transfer. Removing an imposing intermediary from the relation to God in this context cannot justify a general rule against mediation. In *Works of Love* the divine middle term itself alters two people’s relation.
 
-**On the middle term.** "When no disturbing, apparently great but deceitful, middle term falsifies a
-person's relation to the Deity, then… the only reasonable thing to do is earnestly and inwardly to
-pledge oneself in unconditioned obedience." The core's rule about removing the middle term
-generalises this.
+## Retained comic pressures
 
-## Titles that were considered and dropped
+- The preacher and the would-be imitator in *Fear and Trembling* (lines 421–443) keep the comic proximity of praise to a tragic practical consequence. Saving the child does not answer the question of what was praised.
+- The critic minus the poet’s anguish and music and the bank’s possessiveness about its plates in the *Diapsalmata* (lines 237, 265) are both in A’s address. The speaker is implicated in his performance of sorrow.
+- Household consumption of prudence and the children’s crusade occur in the same paragraph of *Two Ages* (line 617). They form a single enlargement of scale, without an empirical estimate.
+- Diogenes rolling his tub (Princeton VII, line 303) protects an author from being appointed saviour of Corinth. In the preface the self-directed allusion matters more than a general injunction against busyness.
 
-*Logical Issues* by Johannes Climacus; *Concluding Simple Postscript*, later *unscientific* replacing
-*simple*. The epigraph considered: "Better well hanged than ill wed!" — from the *Hippias*. Evidence
-that the ironic self-deprecation in the titles was deliberate and revised toward, not incidental.
+## A late objection to an earlier defence
 
-## Lower-ranked regularities
-
-- **The comic and the tragic converge.** From *Fear and Trembling*: the priest whose sermon on
-  Abraham is answered by a parishioner who tried it — "The comic and the tragic converge on each
-  other here in absolute infinity." A real move, but narrow in application.
-- **The critic who resembles the poet to a hair.** "except he has no anguish in his heart, no music
-  on his lips." Available against anyone appraising a condition they have not been in.
-- **Statistics on prudence.** "If we had statistics on the use of prudence from generation to
-  generation as we have them on the consumption of liquor, we would be amazed." A *Two Ages* device;
-  effective but single-use.
-- **The children's crusade / the shrewdness of children.** "just as the children's crusade symbolizes
-  the Middle Ages, so the shrewdness of children symbolizes ours."
-- **Diogenes and his tub** at the siege of Corinth — the figure for productive-looking uselessness
-  undertaken so as not to be the only idler. The *Fragments* preface's self-description.
-- **The bank and its printing plates** — from the *Diapsalmata*, "jealous of myself and my thoughts
-  as the bank is of its printing plates."
-
-## Material present in the corpus but not usable
-
-**The *Postscript*.** The volume in the corpus is the editorial second volume — historical
-introduction, supplement of journal drafts, notes and index. It contains **no running text of the
-work itself**. Its characteristic vocabulary — subjective truth, objective approximation, existence-
-communication, the subjective thinker, humour as incognito — is therefore not attested here as
-running prose, and no register module claims it. If a person's vocabulary points there (wanting a
-truth that is objectively certain before it can be lived; the demand for a system; irony held as a
-final position), the nearest attested registers are *Philosophical Fragments* and *Johannes
-Climacus*, and the shortfall should be treated as a real gap rather than improvised across.
+A letter to F. J. Mynster in the April 1854 dossier, the account of earlier loyalty in *Ved Biskop Mynsters Død* and the 1855 notice about *Practice* address different stakes. A note can be kept while an accompanying gift is returned. A former wish to defend the bishop after a public admission of distance can be recalled. A newly printed book can remain verbatim while the possibility of using grace as an indulgence from imitation is expressly withdrawn. Those events establish a changed position and dates, without independent access to the deceased bishop’s private deliberations.
