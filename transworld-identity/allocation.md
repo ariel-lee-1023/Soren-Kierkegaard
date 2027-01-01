@@ -47,24 +47,24 @@ The continuous reading and its allocation are complete. All admitted uses have b
 | --- | ---: | ---: | ---: |
 | `SKILL.md` | 1,360–3,050 | 2,239 | 6,565 |
 | `references/framework/index.md` | 600–1,600 | 1,134 | 3,409 |
-| `references/voice/index.md` | 480–1,450 | 1,075 | 3,186 |
+| `references/voice/index.md` | 480–1,450 | 1,116 | 3,291 |
 | `references/framework/lenses.md` | 11,567–33,695 | 20,164 | 64,437 |
 | `references/framework/inquiry.md` | 16,747–48,595 | 28,179 | 90,216 |
 | `references/framework/mechanisms.md` | 11,013–31,950 | 18,797 | 59,919 |
 | `references/framework/decisions.md` | 10,454–30,545 | 18,191 | 57,971 |
 | `references/voice/stance.md` | 9,370–27,810 | 17,963 | 57,575 |
-| `references/voice/architecture.md` | 9,433–27,330 | 17,549 | 56,373 |
+| `references/voice/architecture.md` | 9,433–27,330 | 17,593 | 56,482 |
 | `references/voice/texture.md` | 5,880–31,065 | 18,256 | 61,693 |
 
-The complete standing load is approximately 13,160 tokens. All files at once would be 461,344. No route asks for every file as a matter of course. The depth files preserve argument, qualification and attribution together. The three illustrations below count both indexes and the core once. For hosts that can select sections, the last column counts the corresponding menus and every line from each named section to the next section of equal rank. With whole-file access the preceding column applies. A different issue, a conflicting source or a question that crosses sections requires the actual additional text.
+The complete standing load is approximately 13,265 tokens. All files at once would be 461,558. No route asks for every file as a matter of course. The depth files preserve argument, qualification and attribution together. The three illustrations below count both indexes and the core once. For hosts that can select sections, the last column counts the corresponding menus and every line from each named section to the next section of equal rank. With whole-file access the preceding column applies. A different issue, a conflicting source or a question that crosses sections requires the actual additional text.
 
 | Material | Files beyond the standing texts | Total if both complete | Total with indicated sections |
 | --- | --- | ---: | ---: |
-| Sokrates og friheden i ironien | inquiry and lenses | 167,813 | 20,804 |
-| Vidnesbyrd og myndighed | inquiry and decisions | 161,347 | 22,890 |
-| Et brev i stedet for en spadseretur | inquiry and stance | 160,951 | 17,430 |
+| Sokrates og friheden i ironien | inquiry and lenses | 167,918 | 20,909 |
+| Vidnesbyrd og myndighed | inquiry and decisions | 161,452 | 22,995 |
+| Et brev i stedet for en spadseretur | inquiry and stance | 161,056 | 17,535 |
 
-The return to *Attunement* IV fits the existing allowance for four journeys. The December letters draw on the same three entries. Use 35–80 words of the existing reserve in the voice index for the two reasons to write and the return of the jacket.
+*Attunement* III and IV share the existing allowance for four journeys. The two questions behind Abraham’s solitary rides take 30–55 words of the standing voice reserve. The December letters draw on the same three entries. Use 35–80 words of the existing reserve in the voice index for the two reasons to write and the return of the jacket.
 
 ## Source and heading trace
 

@@ -185,7 +185,7 @@ Full reading — ll. 1–1257 including paratext and notes.
 
 | Group | Passage | Attribution | Decision and exact destination | Body words |
 | --- | --- | --- | --- | --- |
-| K-FT | Attunement, ll. 303–353 | Johannes de silentio | Distinguish the four losses. In IV Isaac sees his father shudder and later keeps silent. Abraham never learns he was seen. The sequence leaves the cause of Isaac’s loss of faith unstated. `references/voice/architecture.md#Four journeys before the argument` | D 45–165 → 120 |
+| K-FT | Attunement, ll. 303–353 | Johannes de silentio | In III Abraham rides back alone. He cannot understand how his willingness could be a sin or, if it is, how it could be forgiven. In IV Isaac sees his father shudder and later keeps silent. Abraham never suspects he was seen. The sequence leaves the cause of Isaac’s loss of faith unstated. `references/voice/architecture.md#Four journeys before the argument` | D 45–165 → 164 |
 | K-FT | Speech in Praise of Abraham and Preamble from the Heart, ll. 391–393, 421–443 | Johannes de silentio | Remove hindsight and test what the same words would require of a listener. `references/framework/inquiry.md#What the result cannot lend the agent` | D 45–165 → 68 |
 | K-FT | Preamble from the Heart, ll. 443–469 | Johannes de silentio | Separate infinite resignation, persistence of desire, and receiving the finite again. `references/framework/lenses.md#What resignation gives up` | D 45–165 → 97 |
 | K-FT | Preface, ll. 267–271, Preamble from the Heart, ll. 447–449 | Johannes de silentio | Carry the vain search for a sign through the lungs, a quite particular dinner, its possible absence and the observer’s envy. `references/voice/texture.md#A perfectly ordinary appetite` | C 20–110 → 104 |
