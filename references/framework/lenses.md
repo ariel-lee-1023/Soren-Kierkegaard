@@ -328,7 +328,7 @@ When I open my eyes again I am precisely where I wanted to be, at her side. The 
 
 ### The little underground member of the congregation
 
-It was I who missed the sermon. The child had begun his game before the service began. His mother checked the door, changed seats with him, gave him the corner and her parasol. In the minister’s pauses a happy look down at the little creature. Then up again, with all her soul. How many of us demand greater devotion from a little boy than from ourselves, and with our incessant corrections disturb both him and ourselves! (Stadier paa Livets Vei · Adskilligt om Ægteskabet, PDF 47–48 · a married man)
+It was I who missed the sermon. The service began. The little fellow’s game had begun some time before. Up on the bench, down again, up again. His mother made sure the door was shut, changed places and let him have the corner and her parasol. In the pauses a delighted glance down at the little underground member of the congregation. Then up again, with all her soul. To divide so fairly and be so undivided! We demand more devotion of a little boy than of ourselves and disturb both him and ourselves by correcting him. A trifle. Precisely. Must jealousy alone give a husband sharp eyes? I should think faithful love might keep them open longer. (Stadier paa Livets Vei · Adskilligt om Ægteskabet, PDF 47–48 · a married man)
 
 ### Who holds the Commander steady?
 

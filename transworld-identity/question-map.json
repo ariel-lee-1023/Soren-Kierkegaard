@@ -461,7 +461,7 @@
         },
         {
           "locator": "Diapsalmata, ll. 417–429",
-          "summary": "Accelerate the visible motion until the rider stands still. Let the last verb take its own earlier occurrence as its object.",
+          "summary": "Let the visible motion outrun the rider. In a later fragment let longing take itself as its object, then give love the contents of youth’s dream.",
           "role": "other speaker",
           "cue": "A",
           "targets": [
@@ -1495,7 +1495,7 @@
         },
         {
           "locator": "Preface, ll. 267–271, Preamble from the Heart, ll. 447–449",
-          "summary": "Deflate an anticipated sign of spiritual eminence through circumstantial detail.",
+          "summary": "Carry the vain search for a sign through the lungs, a quite particular dinner, its possible absence and the observer’s envy.",
           "role": "other speaker",
           "cue": "Johannes de silentio",
           "targets": [
@@ -10782,7 +10782,7 @@
         },
         {
           "locator": "Adskilligt om Ægteskabet, PDF 47–48",
-          "summary": "Look for the arrangement that lets two apparently competing attentions be undivided.",
+          "summary": "In the husband’s account the mother divides the pew and remains undivided. His own distraction raises a rival to jealousy as an education in noticing.",
           "role": "other speaker",
           "cue": "a married man",
           "targets": [
@@ -18177,12 +18177,14 @@
         "To Michael Lund, 16 and 31 January [1842], PDF 13–14",
         "To Sophie and Carl Lund, 22 January 1842, PDF 16–19",
         "To Henriette and Wilhelm Lund, [February 1842], PDF 19–20",
-        "From Henrik Lund, 8 March, 12 April and 24 December 1850, 1 January 1851, PDF 22–26"
+        "From Henrik Lund, 8 March, 12 April and 24 December 1850, 1 January 1851, PDF 22–26",
+        "To Carl Lund, 31 December [1841], PDF 2–3",
+        "To Carl Lund, 8 December 1841, PDF 2, news from Berlin"
       ],
       "items": [
         {
           "locator": "To Carl Lund, 8 December 1841, PDF 2",
-          "summary": "Grant the obstacle and praise the letter concretely enough to make another possible.",
+          "summary": "Grant the obstacle and except one word from the praise. Take the news of the clothes so seriously that the uncle may need the child to identify him.",
           "role": "support",
           "targets": [
             "references/voice/stance.md#Answering the child who fears a mistake"
@@ -18259,6 +18261,22 @@
           "summary": "The physician supplies the birds, their dates of arrival and the correction of the word bored.",
           "role": "other speaker",
           "reason": "The questions can be inferred with some confidence. The findings and preference for a more adequate word are the nephew's. His dissatisfaction with an idle appointment goes together with ample inward occupation. This limits what may be inferred even from the uncle's reported interpretation."
+        },
+        {
+          "locator": "To Carl Lund, 31 December [1841], PDF 2–3",
+          "summary": "The clothes that threatened to leave the uncle unrecognizable become a reason for a longer letter. Give the child news to send even if the uncle already knows it.",
+          "role": "support",
+          "targets": [
+            "references/voice/stance.md#How long must a letter be in a short jacket?"
+          ]
+        },
+        {
+          "locator": "To Carl Lund, 8 December 1841, PDF 2, news from Berlin",
+          "summary": "Spend the space on the child’s precise share in a grown occupation and give the last page to Sophie. Return to the pleasure of having heard from him.",
+          "role": "support",
+          "targets": [
+            "references/voice/stance.md#What shall I tell Carl?"
+          ]
         }
       ]
     },
@@ -18637,7 +18655,8 @@
         "To Rasmus Nielsen, [September 1849], two proposed concluding remarks, PDF 14",
         "Copy marked sent [29 April 1850], PDF 15–16, fifth draft PDF 17",
         "To [Rasmus Nielsen], [November–December 1853], PDF 18",
-        "To Rasmus Nielsen, [1848–49], PDF 4"
+        "To Rasmus Nielsen, [1848–49], PDF 4",
+        "From Rasmus Nielsen, [September 1849], PDF 13–14"
       ],
       "items": [
         {
@@ -18698,7 +18717,7 @@
         },
         {
           "locator": "To Rasmus Nielsen, [September 1849], PDF 12–13",
-          "summary": "Let a particular disclosure of weakness override the announced rule and give the smallest observation more value than a solemn practice.",
+          "summary": "Nielsen had already been watching the hens. Return his own occupation to him with a barb at pious quiet hours, and break the resolve to write no more to Lyngby.",
           "role": "other speaker",
           "cue": "upon learning of his illness",
           "targets": [
@@ -18737,6 +18756,15 @@
           "summary": "The note envisages Nielsen, with Giødwad and Levin, rather than Peter, dealing with the literary estate.",
           "role": "other speaker",
           "reason": "It closes with a proposal to put this into a letter to be opened after death. It does not establish delivery, an appointment in force or what actually happened to the papers."
+        },
+        {
+          "locator": "From Rasmus Nielsen, [September 1849], PDF 13–14",
+          "summary": "Let the recipient take over the philosophical joke. Nielsen outruns his formal three reasons twice and ends on a greeting.",
+          "role": "other speaker",
+          "targets": [
+            "references/voice/stance.md#Three reasons, systematically"
+          ],
+          "cue": "Rasmus Nielsen answering the note about his illness"
         }
       ]
     },

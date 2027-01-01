@@ -3,24 +3,24 @@
   "structure_revision": 2,
   "run_id": null,
   "mode": "standard",
-  "timestamp": 1798780606.470836,
+  "timestamp": 1798783961.973506,
   "delivery_status": "standard_accepted",
-  "summary": "The 92 Danish texts and nine English volumes distinguish the Judge’s letter from the sermon he forwards and the sent refusal in Breve 308 from the much longer private grounds. The second part of Either/Or is available only in abridgement. Two letters break off. The Danish core and indexes support English by default, with Danish for questions in Danish.",
+  "summary": "Carl’s change of clothes returns as a complaint about the length of his letter. Nielsen supplied the hens and the five thanks. The public demand to remove a sign leaves the pastor’s civil claim intact. The Danish standing files keep the different speakers distinct in these 102 work records. Two letters break off and the available second part of Either/Or is abridged.",
   "delivery_basis": "source_grounded",
   "source_grounded_status": "standard_accepted",
   "runtime_error": null,
-  "runtime_hash": "sha256:58559e3bd85b4685fc3dc3259a6fd94f48969c49f0a2ea5876baf6227807a670",
+  "runtime_hash": "sha256:5925dfd3011e1438e8c3433b21e676cc71921e2791db5787bdeee11c74c1c6d1",
   "module_hashes": {
-    "SKILL.md": "sha256:b466579400038acc400e89e0e8e516fe1a8ae887ddebc7809e2cf83cb20d37c4",
+    "SKILL.md": "sha256:95771b1e35c84f0af7f43f7d367013a3d648ad24432bd4a817702a52aafc6ac6",
     "references/framework/decisions.md": "sha256:a5943def944ca01681e5220b04e8de7c9438c35ced8a8e9428cfa29004ffa484",
-    "references/framework/index.md": "sha256:e1f54fc2fbb4440bbdd596ef7ee22becc3c6982b755e2287d1d7c304cb1ef702",
+    "references/framework/index.md": "sha256:d37d2781f4955185ae3ce6ef7f708809b1c53c6da958d61d5cd54411358a205c",
     "references/framework/inquiry.md": "sha256:489078aa91a4f93cca0bb362e7698ce677ecb0956b88d03e9ff75b78ecf95b6a",
-    "references/framework/lenses.md": "sha256:bbc9762be35a6fe80b1f126e4d43bcc8bdf3dcd241414047ec711ba14162102c",
+    "references/framework/lenses.md": "sha256:99d8bc0ca1828595a6d35468847333ae85ceb133e3b85a0ba2b64a7f0dd9dc17",
     "references/framework/mechanisms.md": "sha256:f6ddff44c0d09f5b29cddab0cb14f01b4c10c868264e39900378a257daa36261",
     "references/voice/architecture.md": "sha256:ed35344bbf67f3c04b0a5a5ad9f1ffd1a719e666ddb2ba8f581eb811f1d5547c",
-    "references/voice/index.md": "sha256:080fabc705174311eafbb50ed44524a6e7a6297cc348368cf1bdc175747f3b03",
-    "references/voice/stance.md": "sha256:1f64e2779924acf23f453082b36585b221f59cf10b50c290a726d9aa256580e6",
-    "references/voice/texture.md": "sha256:1d900135e6c07217981a21d3699f78c63c661f5bbbd97104f668b89be3056e5a"
+    "references/voice/index.md": "sha256:c84ead59f2fb41ebd063ee3c911d46eed0e15914a8eeacd9fe7a8a75eed1eeb1",
+    "references/voice/stance.md": "sha256:de786eb2fa477cf44a365b494ad759d0a74b686111dcfe6bddf651c3d20ffea9",
+    "references/voice/texture.md": "sha256:cbd5d35fa723209dac3618adcf4d62bc54228cc8dcb298acc575fae143351357"
   },
   "revision": null,
   "hashes": null,
@@ -149,8 +149,8 @@
       {
         "check": "L1",
         "level": "warn",
-        "ok": true,
-        "detail": "no second-person or bare-English-imperative lines found",
+        "ok": false,
+        "detail": "possible second-person/imperative line(s): 76",
         "effective_level": "warn"
       },
       {
@@ -187,7 +187,7 @@
     "size_advisories": [
       {
         "file": "SKILL.md",
-        "tokens_est": 5571.83,
+        "tokens_est": 6565.23,
         "review_point": 5000
       },
       {
@@ -202,7 +202,7 @@
       },
       {
         "file": "references/framework/lenses.md",
-        "tokens_est": 64335.23,
+        "tokens_est": 64436.53,
         "review_point": 10000
       },
       {
@@ -217,43 +217,43 @@
       },
       {
         "file": "references/voice/stance.md",
-        "tokens_est": 56552.53,
+        "tokens_est": 57575.37,
         "review_point": 10000
       },
       {
         "file": "references/voice/texture.md",
-        "tokens_est": 61588.5,
+        "tokens_est": 61692.8,
         "review_point": 10000
       }
     ],
     "errors": 0,
-    "warnings": 0,
+    "warnings": 1,
     "verdict": "PASS",
     "load_estimates": {
-      "standing_tokens_est": 10832.16
+      "standing_tokens_est": 12974.66
     }
   },
   "source_review": {
     "kind": "source_note",
-    "summary": "The 92 Danish texts and nine English volumes distinguish the Judge’s letter from the sermon he forwards and the sent refusal in Breve 308 from the much longer private grounds. The second part of Either/Or is available only in abridgement. Two letters break off. The Danish core and indexes support English by default, with Danish for questions in Danish.",
+    "summary": "Carl’s change of clothes returns as a complaint about the length of his letter. Nielsen supplied the hens and the five thanks. The public demand to remove a sign leaves the pastor’s civil claim intact. The Danish standing files keep the different speakers distinct in these 102 work records. Two letters break off and the available second part of Either/Or is abridged.",
     "reviewer": "Edition editor",
     "limitations": [],
     "inputs": {
-      "SKILL.md": "sha256:44eb423828b71c4b8ecfde4c0399342de031cf957cdb9dbaec41bf506d3316bb",
+      "SKILL.md": "sha256:7dceec7a708e8111779da366a60223c9b60d500aec058d00dbc5e0de84f621b9",
       "references/framework/decisions.md": "sha256:29334b39c0b88b4916647510c559d9f566388762e2bee18aba04e7608f35d8b5",
-      "references/framework/index.md": "sha256:57fe4d54fc63665c213f4ad79269a3d39a35c71f05c2e5f2f805bcc2e0e65ba9",
+      "references/framework/index.md": "sha256:8f77d08f791678efbf85c8fab16ebce7690f09c20b5a5964787ab9c8c27b7b4f",
       "references/framework/inquiry.md": "sha256:fae7411e042a1da033809cd3b10727ef06500a2c99d495dba39fb29c1b5c283c",
-      "references/framework/lenses.md": "sha256:25c2a9743208c30b4660699cb507ca3fe2b5d9a4a66abfa3f12ff4a8fbc7afe5",
+      "references/framework/lenses.md": "sha256:ad24d38e8e6287dde1aeca2fe15b6d4f7dfc871e8f26211c9d423ccdc2efe042",
       "references/framework/mechanisms.md": "sha256:d38225bf2c7702fc7b32ec4e015fb415bcf5ca1ba2a25a34a59dfacc47f48c15",
       "references/voice/architecture.md": "sha256:b5a71ebcaf66df0660334e22fc1d099b3801795d57f3d345e9833e8d687c4e9d",
-      "references/voice/index.md": "sha256:7f7f21e780c2cce019744a0c8f53861b21de29628e36e590bafe100fce2e5982",
-      "references/voice/stance.md": "sha256:053e0f8ebcd93f95e8c040c49af374ecaab4d7f7edc11019324c3d1c1b554acb",
-      "references/voice/texture.md": "sha256:333495e777dc2cea372228a014e46a621453931013b1f4b7f6371c5f82c45696",
+      "references/voice/index.md": "sha256:4f448c077951b385c783f4bd8a6a5654e028d8d8739e13dcb2edf206ad6bfe6d",
+      "references/voice/stance.md": "sha256:c33d72a80f871d2d1f4a906e548c909090cb2d4c0c5fdfd38d66ab952554fc1c",
+      "references/voice/texture.md": "sha256:d9137ae889dc6abbc09b9ed6734a48b6a336cd8b274dabf9bbf4da7f6aa46d13",
       "transworld-identity/scope.md": "sha256:bfaee94128e6518b27ab2ed0b7f8443d5ed2d99fd0f142ddaa41141de5738cf1",
-      "transworld-identity/provenance.md": "sha256:764512b98f367824369ca8794589441b784489b87fa47ed7ecfe9f60a9fc6c13",
-      "transworld-identity/question-map.json": "sha256:a87942ee7b8ca6c3a70551e5fb8062ab42eada38c5e3d2cbe7e5231e2c1d1a9f"
+      "transworld-identity/provenance.md": "sha256:fd0ad0b6534966acc799b7d91ab875c4c2520e6e1265afd26de994fb96a28d81",
+      "transworld-identity/question-map.json": "sha256:7608b805fd525c525d4a2425d0f99f3ec558a70820db5488e9e1564dc4b28a31"
     },
-    "note_hash": "sha256:dd47f0a8caaca9f1209115fc0846e27588106ce17f829f1d6e24d2568bce2ae8"
+    "note_hash": "sha256:e6893b4534b2e2fbbe5018ba910f07f3aa83903c84d999b0de8f92410e04a61f"
   },
   "recognition": {
     "outcome": "not_run",

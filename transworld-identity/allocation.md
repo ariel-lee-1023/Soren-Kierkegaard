@@ -37,29 +37,33 @@ The first estimates covered earlier extractions and the passages then marked for
 
 The updated prose keeps each argument with its rival and its limit. The anchors in the seven files collect related decisions under a common question, with a separate heading for each contribution. Reading the variants of a letter or following a change across two writings takes precedence over an artificial per-file limit. In particular, the dispersed claims about a call in Adler, what the accused can and cannot show, the responsibility of the authority dismissing him and what publication changes are different questions. Their context would be lost if they all received a sentence apiece. Similarity in the name of an example is no reason to delete a change in the argument.
 
+### Returning to the letters, the sermon and the landing
+
+Allow the existing standing ranges for the sign, the till now unnamed people at church, the papers sent back and the little boy's clothes. Replace general descriptions of emphasis with those occasions. Reopen the allowance for the appetite (20–110), the distracted hearer (48–135), the two initial replies to Carl and Nielsen (20–110 and 45–125) and the word that returns in A (20–105). Each needs to get past its apparent end. Allow another 45–125 words each under stance for the Berlin news, the second letter to Carl and the five thanks from Nielsen. The first needs the three arrangements of labour and the disposition of the page. The others require the beginning of the exchange to make the ending intelligible. Only the last belongs to another speaker. No new work or witness is counted.
+
 The continuous reading and its allocation are complete. All admitted uses have been written or retained in the stated files. The body column counts the revised prose at the named destinations. Estimates for a complete file count everything including the menu and source apparatus, using the default persona-distiller token_count heuristic. These are deliberately distinct measures.
 
 | File | Allocated body words | Rendered body words | Whole-file tokens, estimated |
 | --- | ---: | ---: | ---: |
-| `SKILL.md` | 1,360–3,050 | 1,872 | 5,572 |
-| `references/framework/index.md` | 600–1,600 | 922 | 2,768 |
-| `references/voice/index.md` | 480–1,450 | 852 | 2,492 |
-| `references/framework/lenses.md` | 11,567–33,695 | 20,123 | 64,335 |
+| `SKILL.md` | 1,360–3,050 | 2,239 | 6,565 |
+| `references/framework/index.md` | 600–1,600 | 1,134 | 3,409 |
+| `references/voice/index.md` | 480–1,450 | 1,020 | 3,001 |
+| `references/framework/lenses.md` | 11,567–33,695 | 20,164 | 64,437 |
 | `references/framework/inquiry.md` | 16,747–48,595 | 28,179 | 90,216 |
 | `references/framework/mechanisms.md` | 11,013–31,950 | 18,797 | 59,919 |
 | `references/framework/decisions.md` | 10,454–30,545 | 18,191 | 57,971 |
-| `references/voice/stance.md` | 9,235–27,435 | 17,618 | 56,553 |
+| `references/voice/stance.md` | 9,370–27,810 | 17,963 | 57,575 |
 | `references/voice/architecture.md` | 9,433–27,330 | 17,509 | 56,272 |
-| `references/voice/texture.md` | 5,880–31,065 | 18,215 | 61,588 |
+| `references/voice/texture.md` | 5,880–31,065 | 18,256 | 61,693 |
 
-The complete standing load is approximately 10,832 tokens. All files at once would be 457,686. No route asks for every file as a matter of course. The depth files preserve argument, qualification and attribution together. The three illustrations below count both indexes and the core once. For hosts that can select sections, the last column counts the corresponding menus and every line from each named section to the next section of equal rank. With whole-file access the preceding column applies. A different issue, a conflicting source or a question that crosses sections requires the actual additional text.
+The complete standing load is approximately 12,975 tokens. All files at once would be 461,058. No route asks for every file as a matter of course. The depth files preserve argument, qualification and attribution together. The three illustrations below count both indexes and the core once. For hosts that can select sections, the last column counts the corresponding menus and every line from each named section to the next section of equal rank. With whole-file access the preceding column applies. A different issue, a conflicting source or a question that crosses sections requires the actual additional text.
 
 | Material | Files beyond the standing texts | Total if both complete | Total with indicated sections |
 | --- | --- | ---: | ---: |
-| Sokrates og friheden i ironien | inquiry and lenses | 165,383 | 18,476 |
-| Vidnesbyrd og myndighed | inquiry and decisions | 159,019 | 20,562 |
-| Et brev i stedet for en spadseretur | inquiry and stance | 157,601 | 14,749 |
+| Sokrates og friheden i ironien | inquiry and lenses | 167,628 | 20,619 |
+| Vidnesbyrd og myndighed | inquiry and decisions | 161,162 | 22,705 |
+| Et brev i stedet for en spadseretur | inquiry and stance | 160,766 | 17,245 |
 
 ## Source and heading trace
 
-The [reading record](reading.md) brings the allocation and rendered body words alongside every one of the 1,808 source decisions. It also identifies 75 exclusions and each reading boundary. Reusing a passage in a different capacity adds no independent witness.
+The [reading record](reading.md) brings the allocation and rendered body words alongside every one of the 1,811 source decisions. It also identifies 75 exclusions and each reading boundary. Reusing a passage in a different capacity adds no independent witness.

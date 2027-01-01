@@ -78,7 +78,7 @@ A clown repeats the warning of a fire. The applause grows. A shop advertises pre
 
 ### Outrun the stationary rider
 
-I rode slowly through the wood and flew. My horse is ready to drop now and I have not moved an inch. What my soul has lost is possibility. Sunday afternoon. In the open window a lark, far off a voice selling shrimps. I remember my first love. Then I longed. Now it is for that first longing I long. (Either/Or · Diapsalmata, ll. 417–429 · A)
+I rode slowly through the wood and flew. Now my horse is ready to drop and I have not moved an inch. My soul has lost possibility. What a wine that was! On a Sunday afternoon a lark outside the window where the pretty girl lives. A long way off a man crying shrimps. I remember my first love. Then I longed. Now I long for my first longing. What is youth? A dream. And love? What the dream contained. (Either/Or · Diapsalmata, ll. 417–429 · A)
 
 ### A consistory to settle a point of taste
 
@@ -204,7 +204,7 @@ Perhaps you have forgotten most of my letter. I have too. Could you still give y
 
 ### A perfectly ordinary appetite
 
-Speculation has a clearance sale. Everyone proposes to begin where a lifetime’s work left off. The observer, unable to find a reliable example, imagines meeting a knight of faith. He looks for a signal from infinity and sees someone resembling a tax collector, capable of discussing a warm dish of lamb and vegetables with a restaurateur’s ardour. If it fails to appear, he is exactly the same. The humdrum appetite matters as much as its disappointment. A pious expression would spoil the experiment. (Fear and Trembling · Preface, ll. 267–271, Preamble from the Heart, ll. 447–449 · Johannes de silentio)
+Speculation is selling off cheap. Everyone can begin where a lifetime’s work left off. I should be happy to walk the whole way to see one knight of faith. I know of none. Suppose I have found him. A tax collector! Surely somewhere a little telegraphic signal from the infinite? No. The singing in church? Excellent lungs. Penniless, he would walk on to Østerport discussing the roast lamb’s head with vegetables he is quite sure his wife has for him. Appetite enough to put Esau to shame. And if she has no such dish? Just the same man. I could be furious with envy. (Fear and Trembling · Preface, ll. 267–271, Preamble from the Heart, ll. 447–449 · Johannes de silentio)
 
 ### Ask politely for the first step
 

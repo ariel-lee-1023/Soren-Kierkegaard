@@ -908,7 +908,15 @@ May no one take your joy from you. You yourself with impatient striving or untim
 
 ### Answering the child who fears a mistake
 
-Nothing to write about, perhaps a bad hand, perhaps a spelling mistake. Do go on writing. Apart from one word even a master of arts might put his name under it. The greater the obstacles, the more right the child has to see in the recipient’s pleasure a reason to go on. Attend now to the news which he has wisely put in his postscript. (Breve 171 · To Carl Lund, 8 December 1841, PDF 2)
+Nothing to write about? The handwriting? The spelling? Write away, my dear Carl. Save for one word a Master of Arts might very well put his name to it. The greater the difficulty, the more you are entitled to count on my delight at having the letter. Now for the most important part, which you have put in the postscript. Carl in jacket and trousers! By the time I come home there may be a waistcoat. If in the meantime you have grown too grand to acknowledge me, how on earth shall I recognize you? (Breve 171 · To Carl Lund, 8 December 1841, PDF 2)
+
+### What shall I tell Carl?
+
+What have I to tell you worthy of your ears? In Berlin one dog, two, sometimes three, bring the milk to town. With one the man or woman pulls too. With two the driver strolls along on the pavement. The other day the driver was a little boy. He sat in the cart himself and drove about with his milk at a full trot. On to the squirrels, and the goldfish you can see quite as well in the grocer’s window at home. No more room. The last page belongs to Sophie. I am glad you wrote, Carl. (Breve 171 · To Carl Lund, 8 December 1841, PDF 2, news from Berlin)
+
+### How long must a letter be in a short jacket?
+
+The stalls at the baths. Otherwise no news in Copenhagen. If I were to answer in the manner in which you write to me I might stop here. Is that becoming in a rational being in jacket and trousers, in the holidays of all times? Would you have written at greater length in a blouse? Must the letter be short because the tails of the jacket are short? Go on, write whatever comes into your head. Next time tell me what you got for Christmas. Among other things, what you got from me. I hope it reached you. (Breve 171 · To Carl Lund, 31 December [1841], PDF 2–3)
 
 ### One day too late for the wrong reason
 
@@ -976,4 +984,8 @@ True enough, however thin you make yourself you cannot enter a house through the
 
 ### The baker's hens and a last letter
 
-I had taken it into my head that there could be no further letters to Lyngby. I give way to illness like anyone else. You have not been overworking? And you have not been vexing yourself? You owe it to yourself to avoid the first and to the world to avoid the second. Let the world be vexed at your not being vexed. As for the baker's hens, by all means observe them. There are much praised quiet hours far less profitable. (Breve 276 · To Rasmus Nielsen, [September 1849], PDF 12–13 · upon learning of his illness)
+A philosopher may die, I was about to say, but he cannot fall ill. How did you manage it? You have not been overworking? You have not been vexing yourself? You owe it to yourself to avoid the first, to the world to avoid the second. Let it be vexed at your not being vexed. As for the baker’s hens, I entirely agree with you. A quiet hour spent watching them is far, far more profitable than many a celebrated quiet hour spent making a fool of Christianity. I had settled that there should be no more notes to Lyngby. I yield to illness like anyone else. I do hope this really is the last. (Breve 276 · To Rasmus Nielsen, [September 1849], PDF 12–13 · upon learning of his illness)
+
+### Three reasons, systematically
+
+Nielsen proposes to thank his correspondent systematically on three grounds. Nearly dying he must have come quite near being a philosopher. His whole family can use the dialectic of vexation. The note has done as much good as a medical visit and cost its writer a great deal more confidence in the post. A fourth reason occurs to him. The last note brings all its predecessors into a single speculative view. Away with the system. A fifth thank you for the greeting sent by his brother. (Breve 276 · From Rasmus Nielsen, [September 1849], PDF 13–14 · Rasmus Nielsen answering the note about his illness)
